@@ -1,0 +1,33 @@
+{
+  "since": "2026-11-28T16:31:03Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46166871648,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-11-28T16:45:44Z",
+      "updated_at": "2026-11-28T16:45:47Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46166871648",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "devex-metrics/github-community-analysis",
+      "id": 46165832638,
+      "name": "Analyze GitHub Discussions",
+      "workflow_id": 356584828,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-28T16:33:56Z",
+      "updated_at": "2026-11-28T16:34:20Z",
+      "html_url": "https://github.com/devex-metrics/github-community-analysis/actions/runs/46165832638",
+      "actor_login": "rajbos"
+    }
+  ]
+}
