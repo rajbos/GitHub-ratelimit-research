@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-11-29T04:01:55Z",
+  "last_updated": "2026-11-29T04:19:30Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 14664,
+      "run_count": 14665,
       "total_minutes": 1546,
       "seen_run_ids": [
-        45924390337,
         45925898466,
         45927827927,
         45928911660,
@@ -206,7 +205,8 @@
         46219831975,
         46220764793,
         46221806592,
-        46222939520
+        46222939520,
+        46224254590
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -4484,19 +4484,9 @@
     "devops-actions/actionlint": {
       "full_name": "devops-actions/actionlint",
       "html_url": "https://github.com/devops-actions/actionlint",
-      "run_count": 401,
+      "run_count": 411,
       "total_minutes": 69,
       "seen_run_ids": [
-        44426113475,
-        44475648656,
-        44475648947,
-        44475648473,
-        44475648570,
-        44475648660,
-        44475648675,
-        44475648921,
-        44475646603,
-        45240122915,
         45240122305,
         45240122432,
         45240121533,
@@ -4686,7 +4676,17 @@
         45600243413,
         45600243846,
         45600241609,
-        45600241389
+        45600241389,
+        46223880651,
+        46223880914,
+        46223881084,
+        46223880671,
+        46223880628,
+        46223880917,
+        46223880961,
+        46223881026,
+        46223879322,
+        46223848795
       ]
     },
     "rajbos/github-copilot-model-notifier": {

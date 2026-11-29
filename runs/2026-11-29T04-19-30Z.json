@@ -1,0 +1,153 @@
+{
+  "since": "2026-11-29T03:59:55Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "devops-actions/actionlint",
+      "id": 46223880651,
+      "name": "Auto Assign",
+      "workflow_id": 59277259,
+      "status": "completed",
+      "conclusion": "action_required",
+      "created_at": "2026-11-29T04:13:59Z",
+      "updated_at": "2026-11-29T04:13:59Z",
+      "html_url": "https://github.com/devops-actions/actionlint/actions/runs/46223880651",
+      "actor_login": "github-actions[bot]"
+    },
+    {
+      "repo": "devops-actions/actionlint",
+      "id": 46223880914,
+      "name": "Dependency Review",
+      "workflow_id": 144031004,
+      "status": "completed",
+      "conclusion": "action_required",
+      "created_at": "2026-11-29T04:13:59Z",
+      "updated_at": "2026-11-29T04:13:59Z",
+      "html_url": "https://github.com/devops-actions/actionlint/actions/runs/46223880914",
+      "actor_login": "github-actions[bot]"
+    },
+    {
+      "repo": "devops-actions/actionlint",
+      "id": 46223881084,
+      "name": "Validate Action Examples",
+      "workflow_id": 259363883,
+      "status": "completed",
+      "conclusion": "action_required",
+      "created_at": "2026-11-29T04:13:59Z",
+      "updated_at": "2026-11-29T04:13:59Z",
+      "html_url": "https://github.com/devops-actions/actionlint/actions/runs/46223881084",
+      "actor_login": "github-actions[bot]"
+    },
+    {
+      "repo": "devops-actions/actionlint",
+      "id": 46223880671,
+      "name": "Test local action",
+      "workflow_id": 51015904,
+      "status": "completed",
+      "conclusion": "action_required",
+      "created_at": "2026-11-29T04:13:59Z",
+      "updated_at": "2026-11-29T04:13:59Z",
+      "html_url": "https://github.com/devops-actions/actionlint/actions/runs/46223880671",
+      "actor_login": "github-actions[bot]"
+    },
+    {
+      "repo": "devops-actions/actionlint",
+      "id": 46223880628,
+      "name": ".github/workflows/issue-pr-create.yml",
+      "workflow_id": 59524361,
+      "status": "completed",
+      "conclusion": "action_required",
+      "created_at": "2026-11-29T04:13:59Z",
+      "updated_at": "2026-11-29T04:13:59Z",
+      "html_url": "https://github.com/devops-actions/actionlint/actions/runs/46223880628",
+      "actor_login": "github-actions[bot]"
+    },
+    {
+      "repo": "devops-actions/actionlint",
+      "id": 46223880917,
+      "name": "Issue/PR Tag",
+      "workflow_id": 213582815,
+      "status": "completed",
+      "conclusion": "action_required",
+      "created_at": "2026-11-29T04:13:59Z",
+      "updated_at": "2026-11-29T04:13:59Z",
+      "html_url": "https://github.com/devops-actions/actionlint/actions/runs/46223880917",
+      "actor_login": "github-actions[bot]"
+    },
+    {
+      "repo": "devops-actions/actionlint",
+      "id": 46223880961,
+      "name": "Secure Input Scan",
+      "workflow_id": 282184466,
+      "status": "completed",
+      "conclusion": "action_required",
+      "created_at": "2026-11-29T04:13:59Z",
+      "updated_at": "2026-11-29T04:13:59Z",
+      "html_url": "https://github.com/devops-actions/actionlint/actions/runs/46223880961",
+      "actor_login": "github-actions[bot]"
+    },
+    {
+      "repo": "devops-actions/actionlint",
+      "id": 46223881026,
+      "name": "Approve Dependabot PR's",
+      "workflow_id": 219687196,
+      "status": "completed",
+      "conclusion": "action_required",
+      "created_at": "2026-11-29T04:13:59Z",
+      "updated_at": "2026-11-29T04:13:59Z",
+      "html_url": "https://github.com/devops-actions/actionlint/actions/runs/46223881026",
+      "actor_login": "github-actions[bot]"
+    },
+    {
+      "repo": "devops-actions/actionlint",
+      "id": 46223879322,
+      "name": "PR #235",
+      "workflow_id": 144037513,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-29T04:13:58Z",
+      "updated_at": "2026-11-29T04:14:35Z",
+      "html_url": "https://github.com/devops-actions/actionlint/actions/runs/46223879322",
+      "actor_login": "github-actions[bot]"
+    },
+    {
+      "repo": "devops-actions/actionlint",
+      "id": 46223848795,
+      "name": "Update the actionlint reference",
+      "workflow_id": 59410259,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-29T04:13:33Z",
+      "updated_at": "2026-11-29T04:13:59Z",
+      "html_url": "https://github.com/devops-actions/actionlint/actions/runs/46223848795",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46224254590,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-11-29T04:18:58Z",
+      "updated_at": "2026-11-29T04:19:02Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46224254590",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46222939520,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-29T04:01:24Z",
+      "updated_at": "2026-11-29T04:02:30Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46222939520",
+      "actor_login": "rajbos"
+    }
+  ]
+}
