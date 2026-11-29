@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-11-29T16:34:17Z",
+  "last_updated": "2026-11-29T16:47:30Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 14714,
-      "total_minutes": 1551,
+      "run_count": 14715,
+      "total_minutes": 1552,
       "seen_run_ids": [
-        46014483380,
         46016585486,
         46018827601,
         46021070489,
@@ -206,7 +205,8 @@
         46280215773,
         46281623164,
         46283082102,
-        46284419604
+        46284419604,
+        46285820543
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -6511,31 +6511,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 14847,
-      "total_minutes": 14257,
+      "run_count": 14869,
+      "total_minutes": 14371,
       "seen_run_ids": [
-        46274770910,
-        46274771277,
-        46274770875,
-        46274770863,
-        46274770959,
-        46274770841,
-        46274770897,
-        46277325260,
-        46276760912,
-        46276674251,
-        46276654898,
-        46276649798,
-        46276649726,
-        46276649680,
-        46276649846,
-        46276649901,
-        46276649708,
-        46276649739,
-        46276649702,
-        46276649713,
-        46276649698,
-        46276645851,
         46276568037,
         46278622917,
         46278617140,
@@ -6713,7 +6691,29 @@
         46283363643,
         46283363698,
         46283363690,
-        46283328647
+        46283328647,
+        46285213382,
+        46285210783,
+        46285210816,
+        46285210890,
+        46285210809,
+        46285210866,
+        46285210911,
+        46285210780,
+        46285142477,
+        46284863337,
+        46284860699,
+        46284860800,
+        46284860686,
+        46284860713,
+        46284860714,
+        46284860796,
+        46284860786,
+        46284860835,
+        46284860712,
+        46284860687,
+        46284855966,
+        46284855357
       ]
     },
     "rajbos-actions/github-show-actions": {
@@ -7168,7 +7168,7 @@
     "devex-metrics/github-community-analysis": {
       "full_name": "devex-metrics/github-community-analysis",
       "html_url": "https://github.com/devex-metrics/github-community-analysis",
-      "run_count": 33,
+      "run_count": 34,
       "total_minutes": 7,
       "seen_run_ids": [
         34702255753,
@@ -7203,7 +7203,8 @@
         34778516382,
         38058506759,
         44921437811,
-        46165832638
+        46165832638,
+        46285323731
       ]
     },
     "rajbos/mcp-registry-demo": {
