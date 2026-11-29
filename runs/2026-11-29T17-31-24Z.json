@@ -1,0 +1,45 @@
+{
+  "since": "2026-11-29T17:14:23Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46290001714,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-11-29T17:30:47Z",
+      "updated_at": "2026-11-29T17:30:50Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46290001714",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46288605694,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-29T17:15:45Z",
+      "updated_at": "2026-11-29T17:17:11Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46288605694",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/ai-engineering-fluency",
+      "id": 46288849878,
+      "name": "UI checks comment",
+      "workflow_id": 381295949,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-29T17:18:23Z",
+      "updated_at": "2026-11-29T17:18:49Z",
+      "html_url": "https://github.com/rajbos/ai-engineering-fluency/actions/runs/46288849878",
+      "actor_login": "rajbos"
+    }
+  ]
+}
