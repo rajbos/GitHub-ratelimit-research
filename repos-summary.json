@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-11-30T06:35:43Z",
+  "last_updated": "2026-11-30T06:59:51Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 14768,
+      "run_count": 14769,
       "total_minutes": 1557,
       "seen_run_ids": [
-        46105554293,
         46106886705,
         46107901916,
         46109028911,
@@ -206,7 +205,8 @@
         46360296453,
         46361738427,
         46363652229,
-        46367381104
+        46367381104,
+        46370299816
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,13 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1024,
-      "total_minutes": 904,
+      "run_count": 1028,
+      "total_minutes": 905,
       "seen_run_ids": [
-        38865838107,
-        38865827841,
-        38865827814,
-        38865827870,
         38865827855,
         38865817592,
         38865817590,
@@ -622,7 +618,11 @@
         46359510167,
         46360899600,
         46367490029,
-        46366924671
+        46366924671,
+        46370076607,
+        46369611676,
+        46368526054,
+        46367611667
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -6517,10 +6517,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 15499,
-      "total_minutes": 14801,
+      "run_count": 15500,
+      "total_minutes": 14803,
       "seen_run_ids": [
-        46316860460,
         46316853449,
         46316621000,
         46316277902,
@@ -6719,7 +6718,8 @@
         46352473168,
         46352008302,
         46359952586,
-        46366100477
+        46366100477,
+        46367582217
       ]
     },
     "rajbos-actions/github-show-actions": {
