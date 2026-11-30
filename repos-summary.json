@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-11-30T05:01:57Z",
+  "last_updated": "2026-11-30T05:19:54Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 14763,
+      "run_count": 14764,
       "total_minutes": 1557,
       "seen_run_ids": [
-        46099634143,
         46100813507,
         46102187671,
         46103211004,
@@ -206,7 +205,8 @@
         46352673471,
         46354091171,
         46355311729,
-        46356850262
+        46356850262,
+        46358788261
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,10 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1019,
+      "run_count": 1020,
       "total_minutes": 904,
       "seen_run_ids": [
-        35579758749,
         35579052391,
         38866760431,
         38866154700,
@@ -622,7 +621,8 @@
         46352250539,
         46353360902,
         46354619892,
-        46356155164
+        46356155164,
+        46358381545
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -1813,13 +1813,9 @@
     "devops-actions/alternative-github-actions-marketplace": {
       "full_name": "devops-actions/alternative-github-actions-marketplace",
       "html_url": "https://github.com/devops-actions/alternative-github-actions-marketplace",
-      "run_count": 817,
-      "total_minutes": 380,
+      "run_count": 821,
+      "total_minutes": 382,
       "seen_run_ids": [
-        37277106804,
-        37277106770,
-        37277106352,
-        38360468500,
         38360468496,
         38360468519,
         38360468111,
@@ -2015,7 +2011,11 @@
         45882902308,
         45882902386,
         45882902314,
-        45882902099
+        45882902099,
+        46358881921,
+        46358481664,
+        46358456074,
+        46358390511
       ]
     },
     "rajbos/github-fork-updater": {
