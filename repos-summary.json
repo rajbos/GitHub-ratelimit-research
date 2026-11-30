@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-11-30T12:03:11Z",
+  "last_updated": "2026-11-30T12:23:40Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 14789,
+      "run_count": 14790,
       "total_minutes": 1557,
       "seen_run_ids": [
-        46129689468,
         46130814179,
         46131989184,
         46133141180,
@@ -206,7 +205,8 @@
         46407898330,
         46409998889,
         46412259552,
-        46414796709
+        46414796709,
+        46418102936
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -4985,21 +4985,9 @@
     "rajbos/Jarvis": {
       "full_name": "rajbos/Jarvis",
       "html_url": "https://github.com/rajbos/Jarvis",
-      "run_count": 2049,
-      "total_minutes": 1829,
+      "run_count": 2061,
+      "total_minutes": 1838,
       "seen_run_ids": [
-        44415843111,
-        44415837428,
-        44415516771,
-        44415487087,
-        44415487471,
-        44444322544,
-        44484023819,
-        44483962054,
-        44483961049,
-        44483960810,
-        44492549060,
-        44498539197,
         44498198736,
         44498198899,
         44498198829,
@@ -5187,7 +5175,19 @@
         46312255704,
         46312255659,
         46312251852,
-        46341142623
+        46341142623,
+        46418098657,
+        46418098392,
+        46418099435,
+        46418078811,
+        46418078537,
+        46418079125,
+        46415496384,
+        46415495562,
+        46415495924,
+        46415480861,
+        46415480241,
+        46415480173
       ]
     },
     "GH-Action-workshop/rob-skills-hello-github-actions": {
@@ -6517,10 +6517,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 15502,
+      "run_count": 15503,
       "total_minutes": 14803,
       "seen_run_ids": [
-        46316277902,
         46316274754,
         46316274616,
         46316274828,
@@ -6719,7 +6718,8 @@
         46366100477,
         46367582217,
         46380362200,
-        46381702050
+        46381702050,
+        46415108295
       ]
     },
     "rajbos-actions/github-show-actions": {
