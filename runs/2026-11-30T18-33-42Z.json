@@ -1,0 +1,129 @@
+{
+  "since": "2026-11-30T18:19:30Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "devops-actions/alternative-github-actions-marketplace",
+      "id": 46484583886,
+      "name": "Lint GitHub Actions workflows",
+      "workflow_id": 279302580,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-30T18:27:58Z",
+      "updated_at": "2026-11-30T18:28:06Z",
+      "html_url": "https://github.com/devops-actions/alternative-github-actions-marketplace/actions/runs/46484583886",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "devops-actions/alternative-github-actions-marketplace",
+      "id": 46484585510,
+      "name": "Secure Input Scan",
+      "workflow_id": 282184534,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-30T18:27:58Z",
+      "updated_at": "2026-11-30T18:28:11Z",
+      "html_url": "https://github.com/devops-actions/alternative-github-actions-marketplace/actions/runs/46484585510",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "devops-actions/alternative-github-actions-marketplace",
+      "id": 46484583981,
+      "name": "Staged Deploy",
+      "workflow_id": 264621806,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-30T18:27:58Z",
+      "updated_at": "2026-11-30T18:28:24Z",
+      "html_url": "https://github.com/devops-actions/alternative-github-actions-marketplace/actions/runs/46484583981",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "devops-actions/alternative-github-actions-marketplace",
+      "id": 46484583850,
+      "name": "swa-test",
+      "workflow_id": 264621410,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-30T18:27:58Z",
+      "updated_at": "2026-11-30T18:28:20Z",
+      "html_url": "https://github.com/devops-actions/alternative-github-actions-marketplace/actions/runs/46484583850",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "devops-actions/alternative-github-actions-marketplace",
+      "id": 46484585009,
+      "name": "Approve Dependabot PR's",
+      "workflow_id": 428372714,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-30T18:27:58Z",
+      "updated_at": "2026-11-30T18:28:28Z",
+      "html_url": "https://github.com/devops-actions/alternative-github-actions-marketplace/actions/runs/46484585009",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "devops-actions/alternative-github-actions-marketplace",
+      "id": 46484579166,
+      "name": "PR #398",
+      "workflow_id": 220479523,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-30T18:27:56Z",
+      "updated_at": "2026-11-30T18:29:03Z",
+      "html_url": "https://github.com/devops-actions/alternative-github-actions-marketplace/actions/runs/46484579166",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "devops-actions/alternative-github-actions-marketplace",
+      "id": 46484576728,
+      "name": "Lint GitHub Actions workflows",
+      "workflow_id": 279302580,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-30T18:27:55Z",
+      "updated_at": "2026-11-30T18:28:03Z",
+      "html_url": "https://github.com/devops-actions/alternative-github-actions-marketplace/actions/runs/46484576728",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "devops-actions/alternative-github-actions-marketplace",
+      "id": 46484576597,
+      "name": "swa-test",
+      "workflow_id": 264621410,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-30T18:27:55Z",
+      "updated_at": "2026-11-30T18:28:13Z",
+      "html_url": "https://github.com/devops-actions/alternative-github-actions-marketplace/actions/runs/46484576597",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46485523443,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-11-30T18:33:06Z",
+      "updated_at": "2026-11-30T18:33:09Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46485523443",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46483298434,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-30T18:20:58Z",
+      "updated_at": "2026-11-30T18:22:21Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46483298434",
+      "actor_login": "rajbos"
+    }
+  ]
+}
