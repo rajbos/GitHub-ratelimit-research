@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-11-30T07:46:18Z",
+  "last_updated": "2026-11-30T08:03:09Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 14772,
+      "run_count": 14773,
       "total_minutes": 1557,
       "seen_run_ids": [
-        46110151349,
         46111326410,
         46112442961,
         46113566023,
@@ -206,7 +205,8 @@
         46370299816,
         46372618447,
         46374679110,
-        46376241482
+        46376241482,
+        46378353534
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -7501,14 +7501,15 @@
     "gh-actions-governance/actions-marketplace": {
       "full_name": "gh-actions-governance/actions-marketplace",
       "html_url": "https://github.com/gh-actions-governance/actions-marketplace",
-      "run_count": 5,
+      "run_count": 6,
       "total_minutes": 0,
       "seen_run_ids": [
         45089773687,
         45367402345,
         45574235709,
         45779449297,
-        45962676839
+        45962676839,
+        46377182186
       ]
     },
     "devops-actions/actionlint-testing-repo": {
