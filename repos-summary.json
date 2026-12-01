@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-01T08:44:55Z",
+  "last_updated": "2026-12-01T08:54:09Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 14866,
+      "run_count": 14867,
       "total_minutes": 1560,
       "seen_run_ids": [
-        46226208416,
         46227288850,
         46228427603,
         46229473084,
@@ -206,7 +205,8 @@
         46602147082,
         46603310858,
         46607228964,
-        46609682278
+        46609682278,
+        46611125873
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -2802,8 +2802,8 @@
     "rajbos/github-azure-devops-marketplace-extension-news": {
       "full_name": "rajbos/github-azure-devops-marketplace-extension-news",
       "html_url": "https://github.com/rajbos/github-azure-devops-marketplace-extension-news",
-      "run_count": 193,
-      "total_minutes": 185,
+      "run_count": 196,
+      "total_minutes": 187,
       "seen_run_ids": [
         22539829530,
         22539829516,
@@ -2997,7 +2997,10 @@
         45740002647,
         45798321690,
         45798320229,
-        45857953666
+        45857953666,
+        46610819187,
+        46610233100,
+        46610223358
       ]
     },
     "actions-marketplace-validations/devops-actions_azure-appservice-settings": {
