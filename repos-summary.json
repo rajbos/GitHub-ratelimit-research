@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-01T15:36:10Z",
+  "last_updated": "2026-12-01T15:48:58Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 14893,
+      "run_count": 14894,
       "total_minutes": 1560,
       "seen_run_ids": [
-        46257601412,
         46258823419,
         46260102729,
         46261798778,
@@ -206,7 +205,8 @@
         46671172720,
         46674191567,
         46678121523,
-        46680918870
+        46680918870,
+        46683523915
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -1460,12 +1460,9 @@
     "devops-actions/github-copilot-pr-analysis": {
       "full_name": "devops-actions/github-copilot-pr-analysis",
       "html_url": "https://github.com/devops-actions/github-copilot-pr-analysis",
-      "run_count": 346,
-      "total_minutes": 137,
+      "run_count": 349,
+      "total_minutes": 140,
       "seen_run_ids": [
-        26080270958,
-        26342444954,
-        26342444960,
         26342444974,
         26342444940,
         26342444962,
@@ -1662,7 +1659,10 @@
         45479476390,
         45479476402,
         45479476110,
-        46448255561
+        46448255561,
+        46683560324,
+        46683374809,
+        46682998745
       ]
     },
     "actions-marketplace-validations/jessehouwing_actions-semver-checker": {
@@ -5719,7 +5719,7 @@
     "devops-actions/action-get-tag": {
       "full_name": "devops-actions/action-get-tag",
       "html_url": "https://github.com/devops-actions/action-get-tag",
-      "run_count": 167,
+      "run_count": 179,
       "total_minutes": 39,
       "seen_run_ids": [
         23752682232,
@@ -5888,7 +5888,19 @@
         45471761064,
         45471760953,
         45471760910,
-        45471760971
+        45471760971,
+        46683700730,
+        46683699012,
+        46683699556,
+        46683699197,
+        46683701262,
+        46683701679,
+        46683700733,
+        46683701678,
+        46683701809,
+        46683659679,
+        46683660551,
+        46683660274
       ]
     },
     "devops-actions/load-dependents-count": {
@@ -7512,7 +7524,7 @@
     "gh-actions-governance/actions-marketplace": {
       "full_name": "gh-actions-governance/actions-marketplace",
       "html_url": "https://github.com/gh-actions-governance/actions-marketplace",
-      "run_count": 6,
+      "run_count": 7,
       "total_minutes": 0,
       "seen_run_ids": [
         45089773687,
@@ -7520,7 +7532,8 @@
         45574235709,
         45779449297,
         45962676839,
-        46377182186
+        46377182186,
+        46683550882
       ]
     },
     "devops-actions/actionlint-testing-repo": {
