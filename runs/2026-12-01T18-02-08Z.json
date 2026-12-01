@@ -1,0 +1,57 @@
+{
+  "since": "2026-12-01T17:45:45Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46709935680,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-01T18:01:36Z",
+      "updated_at": "2026-12-01T18:01:40Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46709935680",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46707178175,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T17:47:07Z",
+      "updated_at": "2026-12-01T17:48:35Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46707178175",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "devex-metrics/devex-metrics",
+      "id": 46707046829,
+      "name": "UI checks comment",
+      "workflow_id": 410465030,
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2026-12-01T17:46:26Z",
+      "updated_at": "2026-12-01T17:46:34Z",
+      "html_url": "https://github.com/devex-metrics/devex-metrics/actions/runs/46707046829",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "devex-metrics/devex-metrics",
+      "id": 46706941091,
+      "name": "UI checks comment",
+      "workflow_id": 410465030,
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2026-12-01T17:45:53Z",
+      "updated_at": "2026-12-01T17:45:54Z",
+      "html_url": "https://github.com/devex-metrics/devex-metrics/actions/runs/46706941091",
+      "actor_login": "dependabot[bot]"
+    }
+  ]
+}
