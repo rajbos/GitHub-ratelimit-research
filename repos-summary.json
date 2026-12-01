@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-01T22:46:23Z",
+  "last_updated": "2026-12-01T23:01:43Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 14922,
+      "run_count": 14923,
       "total_minutes": 1563,
       "seen_run_ids": [
-        46297040439,
         46298429846,
         46299882203,
         46301305079,
@@ -206,7 +205,8 @@
         46755312526,
         46758826354,
         46760819305,
-        46763135487
+        46763135487,
+        46765663025
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,10 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1038,
+      "run_count": 1039,
       "total_minutes": 905,
       "seen_run_ids": [
-        39126652966,
         39126653031,
         39126652976,
         39128628158,
@@ -622,7 +621,8 @@
         46751370052,
         46757984469,
         46759940111,
-        46761790391
+        46761790391,
+        46764587500
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -1252,11 +1252,9 @@
     "devops-actions/github-actions-marketplace-news": {
       "full_name": "devops-actions/github-actions-marketplace-news",
       "html_url": "https://github.com/devops-actions/github-actions-marketplace-news",
-      "run_count": 302,
-      "total_minutes": 865,
+      "run_count": 304,
+      "total_minutes": 866,
       "seen_run_ids": [
-        24276658564,
-        24283688345,
         24292328718,
         24300455287,
         24317430188,
@@ -1454,7 +1452,9 @@
         45719778352,
         45798131585,
         45798131727,
-        46715627137
+        46715627137,
+        46764274350,
+        46764274285
       ]
     },
     "devops-actions/github-copilot-pr-analysis": {
