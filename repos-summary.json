@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-01T17:21:01Z",
+  "last_updated": "2026-12-01T17:34:38Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 14900,
+      "run_count": 14901,
       "total_minutes": 1563,
       "seen_run_ids": [
-        46266503727,
         46267823148,
         46269148603,
         46270496390,
@@ -206,7 +205,8 @@
         46693165347,
         46695514321,
         46698244312,
-        46702005048
+        46702005048,
+        46704669101
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -645,11 +645,9 @@
     "devops-actions/load-available-actions": {
       "full_name": "devops-actions/load-available-actions",
       "html_url": "https://github.com/devops-actions/load-available-actions",
-      "run_count": 460,
+      "run_count": 462,
       "total_minutes": 311,
       "seen_run_ids": [
-        43826077975,
-        43826077897,
         43826077787,
         43826077627,
         43826051524,
@@ -847,7 +845,9 @@
         45600188813,
         45600187784,
         45600188765,
-        45600187711
+        45600187711,
+        46704773011,
+        46704773762
       ]
     },
     "rajbos/GHAzDo-widget": {
@@ -5719,19 +5719,9 @@
     "devops-actions/action-get-tag": {
       "full_name": "devops-actions/action-get-tag",
       "html_url": "https://github.com/devops-actions/action-get-tag",
-      "run_count": 210,
-      "total_minutes": 42,
+      "run_count": 220,
+      "total_minutes": 44,
       "seen_run_ids": [
-        26080554910,
-        26080555227,
-        26080555164,
-        26080555205,
-        26080555207,
-        26080552739,
-        26080552737,
-        26080552752,
-        26080552790,
-        26083936904,
         26083936968,
         26083936936,
         26083936969,
@@ -5921,7 +5911,17 @@
         46701691891,
         46701692062,
         46701691126,
-        46701691092
+        46701691092,
+        46704524466,
+        46704525217,
+        46704525303,
+        46704525002,
+        46704525233,
+        46704524515,
+        46704525041,
+        46704517036,
+        46704516991,
+        46704516263
       ]
     },
     "devops-actions/load-dependents-count": {
@@ -6558,10 +6558,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 16648,
+      "run_count": 16649,
       "total_minutes": 15765,
       "seen_run_ids": [
-        46615440882,
         46614122887,
         46612993680,
         46612765064,
@@ -6760,7 +6759,8 @@
         46701477167,
         46701477200,
         46701475332,
-        46701370780
+        46701370780,
+        46703006549
       ]
     },
     "rajbos-actions/github-show-actions": {
