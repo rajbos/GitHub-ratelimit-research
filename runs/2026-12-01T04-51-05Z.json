@@ -1,0 +1,141 @@
+{
+  "since": "2026-12-01T04:36:30Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46578658966,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-01T04:50:42Z",
+      "updated_at": "2026-12-01T04:50:45Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46578658966",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46577133404,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T04:38:05Z",
+      "updated_at": "2026-12-01T04:39:14Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46577133404",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "private-8577e13b33bb",
+      "id": 46578180849,
+      "name": "workflow-82f7d898302f",
+      "workflow_id": "82f7d898302f",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T04:46:43Z",
+      "updated_at": "2026-12-01T04:47:19Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-8577e13b33bb",
+      "id": 46578148894,
+      "name": "workflow-82f7d898302f",
+      "workflow_id": "82f7d898302f",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-12-01T04:46:27Z",
+      "updated_at": "2026-12-01T04:46:53Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-8577e13b33bb",
+      "id": 46578129489,
+      "name": "workflow-00c4e1bd9f50",
+      "workflow_id": "00c4e1bd9f50",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T04:46:17Z",
+      "updated_at": "2026-12-01T04:46:24Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-8577e13b33bb",
+      "id": 46577573347,
+      "name": "workflow-82f7d898302f",
+      "workflow_id": "82f7d898302f",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-01T04:41:42Z",
+      "updated_at": "2026-12-01T04:42:06Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-8577e13b33bb",
+      "id": 46577482665,
+      "name": "workflow-82f7d898302f",
+      "workflow_id": "82f7d898302f",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-01T04:40:57Z",
+      "updated_at": "2026-12-01T04:41:26Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-8577e13b33bb",
+      "id": 46577445480,
+      "name": "workflow-82f7d898302f",
+      "workflow_id": "82f7d898302f",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-12-01T04:40:39Z",
+      "updated_at": "2026-12-01T04:41:01Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-8577e13b33bb",
+      "id": 46577423914,
+      "name": "workflow-82f7d898302f",
+      "workflow_id": "82f7d898302f",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-12-01T04:40:29Z",
+      "updated_at": "2026-12-01T04:40:51Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-8577e13b33bb",
+      "id": 46577423012,
+      "name": "workflow-00c4e1bd9f50",
+      "workflow_id": "00c4e1bd9f50",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T04:40:28Z",
+      "updated_at": "2026-12-01T04:40:36Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-8577e13b33bb",
+      "id": 46577401300,
+      "name": "workflow-00c4e1bd9f50",
+      "workflow_id": "00c4e1bd9f50",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T04:40:18Z",
+      "updated_at": "2026-12-01T04:40:26Z",
+      "html_url": null,
+      "actor_login": ""
+    }
+  ]
+}
