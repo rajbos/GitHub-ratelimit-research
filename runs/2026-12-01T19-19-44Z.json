@@ -1,0 +1,93 @@
+{
+  "since": "2026-12-01T19:00:00Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "devex-metrics/devex-metrics",
+      "id": 46722446123,
+      "name": "UI checks comment",
+      "workflow_id": 410465030,
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2026-12-01T19:06:13Z",
+      "updated_at": "2026-12-01T19:06:15Z",
+      "html_url": "https://github.com/devex-metrics/devex-metrics/actions/runs/46722446123",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "devex-metrics/devex-metrics",
+      "id": 46722287601,
+      "name": "npm_and_yarn in /. for cross-spawn, minimatch, qs - Update #1745335776",
+      "workflow_id": 259184725,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T19:05:23Z",
+      "updated_at": "2026-12-01T19:06:08Z",
+      "html_url": "https://github.com/devex-metrics/devex-metrics/actions/runs/46722287601",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "devex-metrics/devex-metrics",
+      "id": 46722252904,
+      "name": "CodeQL",
+      "workflow_id": 357341985,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T19:05:12Z",
+      "updated_at": "2026-12-01T19:06:21Z",
+      "html_url": "https://github.com/devex-metrics/devex-metrics/actions/runs/46722252904",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "devex-metrics/devex-metrics",
+      "id": 46722252824,
+      "name": "CI",
+      "workflow_id": 259353175,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T19:05:12Z",
+      "updated_at": "2026-12-01T19:06:08Z",
+      "html_url": "https://github.com/devex-metrics/devex-metrics/actions/runs/46722252824",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "private-147c7c57786f",
+      "id": 46722267095,
+      "name": "workflow-3db1cda3e574",
+      "workflow_id": "3db1cda3e574",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-01T19:05:17Z",
+      "updated_at": "2026-12-01T19:06:34Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46724921655,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-01T19:19:06Z",
+      "updated_at": "2026-12-01T19:19:09Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46724921655",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46721528808,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T19:01:26Z",
+      "updated_at": "2026-12-01T19:02:55Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46721528808",
+      "actor_login": "rajbos"
+    }
+  ]
+}
