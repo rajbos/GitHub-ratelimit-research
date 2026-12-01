@@ -1,0 +1,69 @@
+{
+  "since": "2026-12-01T04:23:42Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "private-8577e13b33bb",
+      "id": 46576544741,
+      "name": "workflow-82f7d898302f",
+      "workflow_id": "82f7d898302f",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-01T04:33:07Z",
+      "updated_at": "2026-12-01T04:33:26Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-8577e13b33bb",
+      "id": 46576172262,
+      "name": "workflow-380372ed52c0",
+      "workflow_id": "380372ed52c0",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-01T04:30:06Z",
+      "updated_at": "2026-12-01T04:33:04Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-8577e13b33bb",
+      "id": 46576170694,
+      "name": "workflow-82f7d898302f",
+      "workflow_id": "82f7d898302f",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-01T04:30:05Z",
+      "updated_at": "2026-12-01T04:30:25Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46577133404,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-01T04:38:05Z",
+      "updated_at": "2026-12-01T04:38:08Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46577133404",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46575574587,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T04:25:04Z",
+      "updated_at": "2026-12-01T04:26:23Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46575574587",
+      "actor_login": "rajbos"
+    }
+  ]
+}
