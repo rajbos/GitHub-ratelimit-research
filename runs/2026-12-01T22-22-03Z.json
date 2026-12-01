@@ -1,0 +1,93 @@
+{
+  "since": "2026-12-01T22:00:16Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "private-1a7f33577d77",
+      "id": 46757176328,
+      "name": "workflow-a8655d8468e7",
+      "workflow_id": "a8655d8468e7",
+      "status": "queued",
+      "conclusion": null,
+      "created_at": "2026-12-01T22:12:04Z",
+      "updated_at": "2026-12-01T22:22:39Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-1a7f33577d77",
+      "id": 46756972271,
+      "name": "workflow-f23b268626ee",
+      "workflow_id": "f23b268626ee",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T22:10:54Z",
+      "updated_at": "2026-12-01T22:11:06Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-1a7f33577d77",
+      "id": 46756972036,
+      "name": "workflow-a19f6da367df",
+      "workflow_id": "a19f6da367df",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T22:10:54Z",
+      "updated_at": "2026-12-01T22:11:26Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46758826354,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-01T22:21:23Z",
+      "updated_at": "2026-12-01T22:21:27Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46758826354",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46755312526,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T22:01:38Z",
+      "updated_at": "2026-12-01T22:03:00Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46755312526",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 46757984469,
+      "name": "Analyze",
+      "workflow_id": 42674550,
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-01T22:16:43Z",
+      "updated_at": "2026-12-01T22:17:12Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/46757984469",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "devex-metrics/devex-metrics",
+      "id": 46755449514,
+      "name": "Mutation testing",
+      "workflow_id": 370121382,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-01T22:02:24Z",
+      "updated_at": "2026-12-01T22:02:32Z",
+      "html_url": "https://github.com/devex-metrics/devex-metrics/actions/runs/46755449514",
+      "actor_login": "rajbos"
+    }
+  ]
+}
