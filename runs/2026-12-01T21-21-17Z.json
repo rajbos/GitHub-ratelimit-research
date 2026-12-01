@@ -1,0 +1,153 @@
+{
+  "since": "2026-12-01T20:59:47Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "private-4907642deb34",
+      "id": 46746973726,
+      "name": "workflow-76eb21f14333",
+      "workflow_id": "76eb21f14333",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T21:16:17Z",
+      "updated_at": "2026-12-01T21:17:15Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-4907642deb34",
+      "id": 46746963711,
+      "name": "workflow-43400d97cf0a",
+      "workflow_id": "43400d97cf0a",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T21:16:14Z",
+      "updated_at": "2026-12-01T21:17:37Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46747794866,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-01T21:20:44Z",
+      "updated_at": "2026-12-01T21:20:48Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46747794866",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46744215062,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T21:01:19Z",
+      "updated_at": "2026-12-01T21:02:37Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46744215062",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 46746838757,
+      "name": "Analyze",
+      "workflow_id": 42674550,
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-01T21:15:34Z",
+      "updated_at": "2026-12-01T21:16:17Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/46746838757",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 46744112702,
+      "name": "Run Pester tests",
+      "workflow_id": 41583831,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T21:00:47Z",
+      "updated_at": "2026-12-01T21:01:04Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/46744112702",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 46744112915,
+      "name": "Validate Blob Token",
+      "workflow_id": 212330229,
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-01T21:00:47Z",
+      "updated_at": "2026-12-01T21:01:06Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/46744112915",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 46744112780,
+      "name": "Validate workflow PowerShell",
+      "workflow_id": 220484585,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T21:00:47Z",
+      "updated_at": "2026-12-01T21:01:07Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/46744112780",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 46744112924,
+      "name": "Validate Node Versions",
+      "workflow_id": 217825870,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T21:00:47Z",
+      "updated_at": "2026-12-01T21:01:10Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/46744112924",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 46744087377,
+      "name": "Validate workflow PowerShell",
+      "workflow_id": 220484585,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T21:00:40Z",
+      "updated_at": "2026-12-01T21:01:01Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/46744087377",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 46744087358,
+      "name": "Scan Organizations",
+      "workflow_id": 219904145,
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-01T21:00:40Z",
+      "updated_at": "2026-12-01T21:01:17Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/46744087358",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 46743929203,
+      "name": "github_actions in /. - Update #1745792234",
+      "workflow_id": 110471279,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T20:59:51Z",
+      "updated_at": "2026-12-01T21:00:44Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/46743929203",
+      "actor_login": "dependabot[bot]"
+    }
+  ]
+}
