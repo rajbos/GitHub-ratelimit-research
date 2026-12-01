@@ -1,0 +1,69 @@
+{
+  "since": "2026-12-01T21:32:17Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46752444164,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-01T21:45:47Z",
+      "updated_at": "2026-12-01T21:45:50Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46752444164",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46750219846,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T21:33:44Z",
+      "updated_at": "2026-12-01T21:35:03Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46750219846",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 46751370052,
+      "name": "Update Mirrors",
+      "workflow_id": 220063788,
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-01T21:39:59Z",
+      "updated_at": "2026-12-01T21:40:32Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/46751370052",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "devex-metrics/devex-metrics",
+      "id": 46752013051,
+      "name": "github_actions in /. - Update #1745945615",
+      "workflow_id": 259184725,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T21:43:29Z",
+      "updated_at": "2026-12-01T21:44:13Z",
+      "html_url": "https://github.com/devex-metrics/devex-metrics/actions/runs/46752013051",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "devex-metrics/devex-metrics",
+      "id": 46752012852,
+      "name": "npm_and_yarn in /. - Update #1745945614",
+      "workflow_id": 259184725,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T21:43:28Z",
+      "updated_at": "2026-12-01T21:44:33Z",
+      "html_url": "https://github.com/devex-metrics/devex-metrics/actions/runs/46752012852",
+      "actor_login": "dependabot[bot]"
+    }
+  ]
+}
