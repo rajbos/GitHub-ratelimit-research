@@ -1,0 +1,57 @@
+{
+  "since": "2026-12-01T22:59:43Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46768540632,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-01T23:18:51Z",
+      "updated_at": "2026-12-01T23:18:55Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46768540632",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46765663025,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T23:01:07Z",
+      "updated_at": "2026-12-01T23:02:30Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46765663025",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 46767831416,
+      "name": "Analyze",
+      "workflow_id": 42674550,
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-01T23:14:29Z",
+      "updated_at": "2026-12-01T23:15:06Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/46767831416",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "devex-metrics/repo-landscape-template",
+      "id": 46765843394,
+      "name": "github_actions in /. - Update #1746245857",
+      "workflow_id": 368554855,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T23:02:10Z",
+      "updated_at": "2026-12-01T23:02:49Z",
+      "html_url": "https://github.com/devex-metrics/repo-landscape-template/actions/runs/46765843394",
+      "actor_login": "dependabot[bot]"
+    }
+  ]
+}
