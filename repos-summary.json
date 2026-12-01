@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-01T17:34:38Z",
+  "last_updated": "2026-12-01T17:47:45Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 14901,
+      "run_count": 14902,
       "total_minutes": 1563,
       "seen_run_ids": [
-        46267823148,
         46269148603,
         46270496390,
         46271870439,
@@ -206,7 +205,8 @@
         46695514321,
         46698244312,
         46702005048,
-        46704669101
+        46704669101,
+        46707178175
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -645,11 +645,9 @@
     "devops-actions/load-available-actions": {
       "full_name": "devops-actions/load-available-actions",
       "html_url": "https://github.com/devops-actions/load-available-actions",
-      "run_count": 462,
-      "total_minutes": 311,
+      "run_count": 464,
+      "total_minutes": 313,
       "seen_run_ids": [
-        43826077787,
-        43826077627,
         43826051524,
         43826051564,
         43826051439,
@@ -847,7 +845,9 @@
         45600188765,
         45600187711,
         46704773011,
-        46704773762
+        46704773762,
+        46704933448,
+        46704932771
       ]
     },
     "rajbos/GHAzDo-widget": {
@@ -5487,21 +5487,9 @@
     "devex-metrics/devex-metrics": {
       "full_name": "devex-metrics/devex-metrics",
       "html_url": "https://github.com/devex-metrics/devex-metrics",
-      "run_count": 1137,
-      "total_minutes": 1604,
+      "run_count": 1149,
+      "total_minutes": 1605,
       "seen_run_ids": [
-        38088896065,
-        38088890319,
-        38090732579,
-        38090726206,
-        38423150476,
-        40376810001,
-        40376669179,
-        40566926858,
-        40566916465,
-        40566673722,
-        40566647679,
-        41928997474,
         41928623063,
         41928537074,
         41928457834,
@@ -5689,7 +5677,19 @@
         46145218889,
         46157016609,
         46263966119,
-        46275262373
+        46275262373,
+        46705841886,
+        46705783851,
+        46705753967,
+        46705715863,
+        46705685659,
+        46705625857,
+        46705594020,
+        46705556573,
+        46705552769,
+        46705531499,
+        46705493633,
+        46705362723
       ]
     },
     "rajbos/demo-repo-march": {
@@ -5719,15 +5719,9 @@
     "devops-actions/action-get-tag": {
       "full_name": "devops-actions/action-get-tag",
       "html_url": "https://github.com/devops-actions/action-get-tag",
-      "run_count": 220,
-      "total_minutes": 44,
+      "run_count": 226,
+      "total_minutes": 46,
       "seen_run_ids": [
-        26083936968,
-        26083936936,
-        26083936969,
-        26083936524,
-        26083936552,
-        26083935042,
         26083934884,
         26083935005,
         26083829928,
@@ -5921,7 +5915,13 @@
         46704525041,
         46704517036,
         46704516991,
-        46704516263
+        46704516263,
+        46705017687,
+        46705017672,
+        46705016630,
+        46705017247,
+        46705017244,
+        46705016934
       ]
     },
     "devops-actions/load-dependents-count": {
@@ -7271,7 +7271,7 @@
     "devex-metrics/repo-landscape-template": {
       "full_name": "devex-metrics/repo-landscape-template",
       "html_url": "https://github.com/devex-metrics/repo-landscape-template",
-      "run_count": 24,
+      "run_count": 25,
       "total_minutes": 0,
       "seen_run_ids": [
         36143027501,
@@ -7297,7 +7297,8 @@
         42180771393,
         42180765778,
         42180043169,
-        42179999387
+        42179999387,
+        46705332119
       ]
     },
     "devex-metrics/repo-landscape-cli": {
