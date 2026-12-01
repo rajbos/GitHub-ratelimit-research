@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-01T15:48:58Z",
+  "last_updated": "2026-12-01T16:02:07Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 14894,
+      "run_count": 14895,
       "total_minutes": 1560,
       "seen_run_ids": [
-        46258823419,
         46260102729,
         46261798778,
         46262810393,
@@ -206,7 +205,8 @@
         46674191567,
         46678121523,
         46680918870,
-        46683523915
+        46683523915,
+        46686154571
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -5719,8 +5719,8 @@
     "devops-actions/action-get-tag": {
       "full_name": "devops-actions/action-get-tag",
       "html_url": "https://github.com/devops-actions/action-get-tag",
-      "run_count": 179,
-      "total_minutes": 39,
+      "run_count": 192,
+      "total_minutes": 40,
       "seen_run_ids": [
         23752682232,
         23752682185,
@@ -5900,7 +5900,20 @@
         46683701809,
         46683659679,
         46683660551,
-        46683660274
+        46683660274,
+        46683969329,
+        46683969368,
+        46683968320,
+        46683968220,
+        46683969755,
+        46683968413,
+        46683969076,
+        46683969204,
+        46683969435,
+        46683926671,
+        46683926913,
+        46683926483,
+        46683926382
       ]
     },
     "devops-actions/load-dependents-count": {
@@ -6537,19 +6550,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 16628,
-      "total_minutes": 15759,
+      "run_count": 16638,
+      "total_minutes": 15764,
       "seen_run_ids": [
-        46615740802,
-        46615674243,
-        46615667381,
-        46615668111,
-        46615667514,
-        46615667453,
-        46615667939,
-        46615667450,
-        46615667701,
-        46615667649,
         46615647589,
         46615567552,
         46615465865,
@@ -6739,7 +6742,17 @@
         46632538704,
         46637815814,
         46637647274,
-        46652334158
+        46652334158,
+        46685497295,
+        46685489876,
+        46685491503,
+        46685489586,
+        46685489802,
+        46685489883,
+        46685489873,
+        46685489810,
+        46685489884,
+        46685467187
       ]
     },
     "rajbos-actions/github-show-actions": {
