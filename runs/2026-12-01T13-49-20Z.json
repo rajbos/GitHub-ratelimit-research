@@ -1,0 +1,81 @@
+{
+  "since": "2026-12-01T13:34:47Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46660320036,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-01T13:48:42Z",
+      "updated_at": "2026-12-01T13:48:46Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46660320036",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46658101547,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T13:36:22Z",
+      "updated_at": "2026-12-01T13:37:37Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46658101547",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46657987770,
+      "name": "github_actions in /. - Update #1744240818",
+      "workflow_id": 253687506,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T13:35:43Z",
+      "updated_at": "2026-12-01T13:36:17Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46657987770",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "private-26d7aff4b441",
+      "id": 46658167329,
+      "name": "workflow-918d3d43f248",
+      "workflow_id": "918d3d43f248",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-01T13:36:44Z",
+      "updated_at": "2026-12-01T13:37:26Z",
+      "html_url": null,
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "devops-actions/variable-substitution",
+      "id": 46658006585,
+      "name": "npm_and_yarn in /. for serialize-javascript - Update #1744241254",
+      "workflow_id": 110374624,
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-01T13:35:49Z",
+      "updated_at": "2026-12-01T13:36:35Z",
+      "html_url": "https://github.com/devops-actions/variable-substitution/actions/runs/46658006585",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "devops-actions/variable-substitution",
+      "id": 46658003969,
+      "name": "npm_and_yarn in /. for glob - Update #1744241197",
+      "workflow_id": 110374624,
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-01T13:35:49Z",
+      "updated_at": "2026-12-01T13:36:28Z",
+      "html_url": "https://github.com/devops-actions/variable-substitution/actions/runs/46658003969",
+      "actor_login": "dependabot[bot]"
+    }
+  ]
+}
