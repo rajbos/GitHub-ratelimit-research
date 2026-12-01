@@ -1,0 +1,57 @@
+{
+  "since": "2026-12-01T18:00:08Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46714629225,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-01T18:25:50Z",
+      "updated_at": "2026-12-01T18:25:53Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46714629225",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 46709935680,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T18:01:36Z",
+      "updated_at": "2026-12-01T18:02:58Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/46709935680",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "githubpartners/microsoft-learn",
+      "id": 46711666647,
+      "name": "Issue Triage Agent (Agentic)",
+      "workflow_id": 343853034,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T18:10:36Z",
+      "updated_at": "2026-12-01T18:10:57Z",
+      "html_url": "https://github.com/githubpartners/microsoft-learn/actions/runs/46711666647",
+      "actor_login": "v-chukslord1"
+    },
+    {
+      "repo": "githubpartners/microsoft-learn",
+      "id": 46711488227,
+      "name": "Issue Triage Agent (Agentic)",
+      "workflow_id": 343853034,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T18:09:42Z",
+      "updated_at": "2026-12-01T18:09:58Z",
+      "html_url": "https://github.com/githubpartners/microsoft-learn/actions/runs/46711488227",
+      "actor_login": "kerolon"
+    }
+  ]
+}

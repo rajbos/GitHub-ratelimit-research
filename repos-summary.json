@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-01T18:02:08Z",
+  "last_updated": "2026-12-01T18:26:25Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 14903,
+      "run_count": 14904,
       "total_minutes": 1563,
       "seen_run_ids": [
-        46270496390,
         46271870439,
         46273216366,
         46274598543,
@@ -206,7 +205,8 @@
         46702005048,
         46704669101,
         46707178175,
-        46709935680
+        46709935680,
+        46714629225
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -7452,12 +7452,14 @@
     "githubpartners/microsoft-learn": {
       "full_name": "githubpartners/microsoft-learn",
       "html_url": "https://github.com/githubpartners/microsoft-learn",
-      "run_count": 3,
+      "run_count": 5,
       "total_minutes": 0,
       "seen_run_ids": [
         40685706974,
         43376887841,
-        44366199177
+        44366199177,
+        46711666647,
+        46711488227
       ]
     },
     "xebia/github-agentic-workflows-demo": {
