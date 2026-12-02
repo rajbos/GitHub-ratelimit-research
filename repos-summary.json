@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-02T00:47:33Z",
+  "last_updated": "2026-12-02T01:13:38Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 14928,
+      "run_count": 14929,
       "total_minutes": 1563,
       "seen_run_ids": [
-        46305561025,
         46306925859,
         46308333089,
         46309725985,
@@ -206,7 +205,8 @@
         46770542361,
         46772802343,
         46775624826,
-        46781788523
+        46781788523,
+        46785411999
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,15 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1043,
-      "total_minutes": 905,
+      "run_count": 1049,
+      "total_minutes": 909,
       "seen_run_ids": [
-        39127630575,
-        39129728989,
-        39129721230,
-        39129721374,
-        39129721520,
-        39129721212,
         39129721197,
         39129718130,
         39129718184,
@@ -622,7 +616,13 @@
         46767831416,
         46769555394,
         46771638267,
-        46781057544
+        46781057544,
+        46785107153,
+        46784366126,
+        46784001972,
+        46782878976,
+        46782056454,
+        46781977876
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -5487,10 +5487,9 @@
     "devex-metrics/devex-metrics": {
       "full_name": "devex-metrics/devex-metrics",
       "html_url": "https://github.com/devex-metrics/devex-metrics",
-      "run_count": 1152,
+      "run_count": 1153,
       "total_minutes": 1605,
       "seen_run_ids": [
-        41928405459,
         41928212436,
         41927998088,
         41993964930,
@@ -5689,7 +5688,8 @@
         46705362723,
         46722446123,
         46722252824,
-        46755449514
+        46755449514,
+        46782716111
       ]
     },
     "rajbos/demo-repo-march": {
