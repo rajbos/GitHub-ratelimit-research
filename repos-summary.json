@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-02T06:04:09Z",
+  "last_updated": "2026-12-02T06:34:38Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 14947,
+      "run_count": 14948,
       "total_minutes": 1563,
       "seen_run_ids": [
-        46334145951,
         46335359479,
         46336796450,
         46338382202,
@@ -206,7 +205,8 @@
         46816648927,
         46818408502,
         46819953378,
-        46821684663
+        46821684663,
+        46825644559
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,11 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1070,
+      "run_count": 1072,
       "total_minutes": 909,
       "seen_run_ids": [
-        39269658035,
-        39278781066,
         39278769863,
         39278769821,
         39278769839,
@@ -622,7 +620,9 @@
         46813486428,
         46816041085,
         46817525590,
-        46819115638
+        46819115638,
+        46825796843,
+        46824985538
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -7452,7 +7452,7 @@
     "githubpartners/microsoft-learn": {
       "full_name": "githubpartners/microsoft-learn",
       "html_url": "https://github.com/githubpartners/microsoft-learn",
-      "run_count": 6,
+      "run_count": 7,
       "total_minutes": 0,
       "seen_run_ids": [
         40685706974,
@@ -7460,7 +7460,8 @@
         44366199177,
         46711666647,
         46711488227,
-        46778018679
+        46778018679,
+        46823188834
       ]
     },
     "xebia/github-agentic-workflows-demo": {
