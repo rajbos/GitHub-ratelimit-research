@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-02T02:04:02Z",
+  "last_updated": "2026-12-02T02:30:10Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 14932,
+      "run_count": 14933,
       "total_minutes": 1563,
       "seen_run_ids": [
-        46311142320,
         46312545607,
         46313943935,
         46315363148,
@@ -206,7 +205,8 @@
         46785411999,
         46788037455,
         46790852556,
-        46792136159
+        46792136159,
+        46795450914
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,11 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1053,
+      "run_count": 1055,
       "total_minutes": 909,
       "seen_run_ids": [
-        39129718109,
-        39130787886,
         39131511479,
         39132402143,
         39135253411,
@@ -622,7 +620,9 @@
         46787069302,
         46786382686,
         46790272550,
-        46788571277
+        46788571277,
+        46794791597,
+        46793110975
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -6558,10 +6558,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 16649,
-      "total_minutes": 15765,
+      "run_count": 16650,
+      "total_minutes": 15767,
       "seen_run_ids": [
-        46614122887,
         46612993680,
         46612765064,
         46618224346,
@@ -6760,7 +6759,8 @@
         46701477200,
         46701475332,
         46701370780,
-        46703006549
+        46703006549,
+        46792058777
       ]
     },
     "rajbos-actions/github-show-actions": {
