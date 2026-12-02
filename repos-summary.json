@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-02T07:46:07Z",
+  "last_updated": "2026-12-02T08:02:17Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 14951,
+      "run_count": 14952,
       "total_minutes": 1563,
       "seen_run_ids": [
-        46340531673,
         46341587864,
         46342859132,
         46344508784,
@@ -206,7 +205,8 @@
         46825644559,
         46829266730,
         46832938366,
-        46835306565
+        46835306565,
+        46837577529
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -7606,6 +7606,15 @@
         45669656463,
         45669656316,
         45669655501
+      ]
+    },
+    "xebia/workshop-copilot-from-zero-to-control": {
+      "full_name": "xebia/workshop-copilot-from-zero-to-control",
+      "html_url": "https://github.com/xebia/workshop-copilot-from-zero-to-control",
+      "run_count": 1,
+      "total_minutes": 0,
+      "seen_run_ids": [
+        46836148916
       ]
     }
   }
