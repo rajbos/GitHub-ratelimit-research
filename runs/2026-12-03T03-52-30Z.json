@@ -1,0 +1,129 @@
+{
+  "since": "2026-12-03T03:39:02Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GHAzDo-widget",
+      "id": 47030911830,
+      "name": "CI",
+      "workflow_id": 69784537,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T03:52:04Z",
+      "updated_at": "2026-12-03T03:52:40Z",
+      "html_url": "https://github.com/rajbos/GHAzDo-widget/actions/runs/47030911830",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "rajbos/GHAzDo-widget",
+      "id": 47030911854,
+      "name": "Dependency Review",
+      "workflow_id": 78182333,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T03:52:04Z",
+      "updated_at": "2026-12-03T03:52:21Z",
+      "html_url": "https://github.com/rajbos/GHAzDo-widget/actions/runs/47030911854",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "rajbos/GHAzDo-widget",
+      "id": 47030911673,
+      "name": "CodeQL",
+      "workflow_id": 250326725,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-03T03:52:04Z",
+      "updated_at": "2026-12-03T03:52:07Z",
+      "html_url": "https://github.com/rajbos/GHAzDo-widget/actions/runs/47030911673",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "rajbos/GHAzDo-widget",
+      "id": 47030746414,
+      "name": "npm_and_yarn in /widgets for @vitest/mocker, @vitest/mocker, brace-expansion, brace-expansion, glob, ip-address, ip-address, ip-address, ip-address, ip-address, ip-address, minimatch, postcss-selector-parser, qs, source-map-js, tar, tar, undici, undici, undici, undici, undici, undici, undici, undici, vite, vite, vite, vite, vite, vite, vitest - Update #1750627370",
+      "workflow_id": 110249885,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T03:50:45Z",
+      "updated_at": "2026-12-03T03:52:11Z",
+      "html_url": "https://github.com/rajbos/GHAzDo-widget/actions/runs/47030746414",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "rajbos/GHAzDo-widget",
+      "id": 47030711907,
+      "name": "npm_and_yarn in /. for minimatch - Update #1750625664",
+      "workflow_id": 110249885,
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-03T03:50:29Z",
+      "updated_at": "2026-12-03T03:52:38Z",
+      "html_url": "https://github.com/rajbos/GHAzDo-widget/actions/runs/47030711907",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "rajbos/GHAzDo-widget",
+      "id": 47030711920,
+      "name": "npm_and_yarn in /dependencyReviewTask for @vitest/mocker, @vitest/mocker - Update #1750625679",
+      "workflow_id": 110249885,
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-03T03:50:29Z",
+      "updated_at": "2026-12-03T03:51:27Z",
+      "html_url": "https://github.com/rajbos/GHAzDo-widget/actions/runs/47030711920",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "rajbos/GHAzDo-widget",
+      "id": 47030712025,
+      "name": "npm_and_yarn in /widgets for @vitest/mocker, @vitest/mocker, brace-expansion, brace-expansion, glob, ip-address, ip-address, ip-address, ip-address, ip-address, ip-address, minimatch, postcss-selector-parser, qs, source-map-js, tar, undici, undici, undici, undici, undici, undici, undici, undici, vite, vite, vite, vite, vite, vite, vitest - Update #1750625674",
+      "workflow_id": 110249885,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T03:50:29Z",
+      "updated_at": "2026-12-03T03:52:15Z",
+      "html_url": "https://github.com/rajbos/GHAzDo-widget/actions/runs/47030712025",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 47030898261,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-03T03:51:58Z",
+      "updated_at": "2026-12-03T03:52:01Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/47030898261",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 47029441724,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T03:40:26Z",
+      "updated_at": "2026-12-03T03:41:45Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/47029441724",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "private-3c046468f175",
+      "id": 47030951332,
+      "name": "workflow-bbb791215434",
+      "workflow_id": "bbb791215434",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-03T03:52:22Z",
+      "updated_at": "2026-12-03T03:52:28Z",
+      "html_url": null,
+      "actor_login": "dependabot[bot]"
+    }
+  ]
+}
