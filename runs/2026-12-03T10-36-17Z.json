@@ -1,0 +1,93 @@
+{
+  "since": "2026-12-03T10:21:15Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "private-444139667e6c",
+      "id": 47086380810,
+      "name": "workflow-0ccb260a711a",
+      "workflow_id": "0ccb260a711a",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T10:28:25Z",
+      "updated_at": "2026-12-03T10:29:52Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-444139667e6c",
+      "id": 47085843002,
+      "name": "workflow-0ccb260a711a",
+      "workflow_id": "0ccb260a711a",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T10:25:10Z",
+      "updated_at": "2026-12-03T10:26:03Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 47087592820,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-03T10:35:38Z",
+      "updated_at": "2026-12-03T10:35:41Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/47087592820",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 47085450404,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T10:22:48Z",
+      "updated_at": "2026-12-03T10:24:01Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/47085450404",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "private-1a7f33577d77",
+      "id": 47085605376,
+      "name": "workflow-a19f6da367df",
+      "workflow_id": "a19f6da367df",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T10:23:43Z",
+      "updated_at": "2026-12-03T10:24:13Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-1a7f33577d77",
+      "id": 47085605457,
+      "name": "workflow-a8655d8468e7",
+      "workflow_id": "a8655d8468e7",
+      "status": "queued",
+      "conclusion": null,
+      "created_at": "2026-12-03T10:23:43Z",
+      "updated_at": "2026-12-03T10:36:46Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-8e6fe908487f",
+      "id": 47087176823,
+      "name": "workflow-58e4cda1b66d",
+      "workflow_id": "58e4cda1b66d",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-03T10:33:09Z",
+      "updated_at": "2026-12-03T10:33:16Z",
+      "html_url": null,
+      "actor_login": "dependabot[bot]"
+    }
+  ]
+}
