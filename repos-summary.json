@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-03T08:02:24Z",
+  "last_updated": "2026-12-03T08:29:00Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 15029,
+      "run_count": 15030,
       "total_minutes": 1570,
       "seen_run_ids": [
-        46525766624,
         46527822626,
         46530278631,
         46532667884,
@@ -206,7 +205,8 @@
         47054745437,
         47058256999,
         47060550188,
-        47062882827
+        47062882827,
+        47066797678
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -4700,7 +4700,7 @@
     "rajbos/github-copilot-model-notifier": {
       "full_name": "rajbos/github-copilot-model-notifier",
       "html_url": "https://github.com/rajbos/github-copilot-model-notifier",
-      "run_count": 129,
+      "run_count": 131,
       "total_minutes": 34,
       "seen_run_ids": [
         22616069515,
@@ -4831,7 +4831,9 @@
         44700109391,
         44700090718,
         46838856763,
-        46838818135
+        46838818135,
+        47064142952,
+        47064119293
       ]
     },
     "UnclesTavern/devdaytest": {
