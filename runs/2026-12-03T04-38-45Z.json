@@ -1,0 +1,81 @@
+{
+  "since": "2026-12-03T04:23:04Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 47036708503,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-03T04:38:11Z",
+      "updated_at": "2026-12-03T04:38:15Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/47036708503",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 47035025189,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T04:24:33Z",
+      "updated_at": "2026-12-03T04:25:45Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/47035025189",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "private-6f5c3bd14440",
+      "id": 47034986528,
+      "name": "workflow-9397e72dafec",
+      "workflow_id": "9397e72dafec",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-03T04:24:15Z",
+      "updated_at": "2026-12-03T04:25:20Z",
+      "html_url": null,
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "private-6f5c3bd14440",
+      "id": 47034986669,
+      "name": "CodeQL",
+      "workflow_id": "642b5ed86751",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T04:24:15Z",
+      "updated_at": "2026-12-03T04:28:01Z",
+      "html_url": null,
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "private-6f5c3bd14440",
+      "id": 47034954115,
+      "name": "workflow-9397e72dafec",
+      "workflow_id": "9397e72dafec",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-03T04:23:59Z",
+      "updated_at": "2026-12-03T04:25:22Z",
+      "html_url": null,
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "private-6f5c3bd14440",
+      "id": 47034954184,
+      "name": "CodeQL",
+      "workflow_id": "642b5ed86751",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T04:23:59Z",
+      "updated_at": "2026-12-03T04:27:44Z",
+      "html_url": null,
+      "actor_login": "dependabot[bot]"
+    }
+  ]
+}
