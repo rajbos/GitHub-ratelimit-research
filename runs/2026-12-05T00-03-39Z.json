@@ -1,0 +1,45 @@
+{
+  "since": "2026-12-04T23:44:12Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 47451501891,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-05T00:03:14Z",
+      "updated_at": "2026-12-05T00:03:17Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/47451501891",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 47449271879,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-04T23:45:34Z",
+      "updated_at": "2026-12-04T23:46:53Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/47449271879",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "private-3c046468f175",
+      "id": 47451439036,
+      "name": "workflow-b84662b69fa6",
+      "workflow_id": "b84662b69fa6",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-05T00:02:45Z",
+      "updated_at": "2026-12-05T00:02:59Z",
+      "html_url": null,
+      "actor_login": ""
+    }
+  ]
+}
