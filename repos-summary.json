@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-05T23:46:08Z",
+  "last_updated": "2026-12-06T00:03:56Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 15277,
+      "run_count": 15278,
       "total_minutes": 1570,
       "seen_run_ids": [
-        47199781169,
         47202167169,
         47205244607,
         47207737917,
@@ -206,7 +205,8 @@
         47580087560,
         47581468437,
         47582817531,
-        47584129087
+        47584129087,
+        47585685630
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -645,11 +645,9 @@
     "devops-actions/load-available-actions": {
       "full_name": "devops-actions/load-available-actions",
       "html_url": "https://github.com/devops-actions/load-available-actions",
-      "run_count": 464,
-      "total_minutes": 313,
+      "run_count": 466,
+      "total_minutes": 315,
       "seen_run_ids": [
-        43826051524,
-        43826051564,
         43826051439,
         43826051233,
         43826051620,
@@ -847,7 +845,9 @@
         46704773011,
         46704773762,
         46704933448,
-        46704932771
+        46704932771,
+        47585550662,
+        47585550628
       ]
     },
     "rajbos/GHAzDo-widget": {
