@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-07T05:32:27Z",
+  "last_updated": "2026-12-07T05:46:20Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 15394,
+      "run_count": 15395,
       "total_minutes": 1570,
       "seen_run_ids": [
-        47472464376,
         47473683659,
         47475016603,
         47476365706,
@@ -206,7 +205,8 @@
         47751522109,
         47753254044,
         47755430938,
-        47756979154
+        47756979154,
+        47758704356
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -3511,10 +3511,9 @@
     "devops-actions/variable-substitution": {
       "full_name": "devops-actions/variable-substitution",
       "html_url": "https://github.com/devops-actions/variable-substitution",
-      "run_count": 453,
+      "run_count": 454,
       "total_minutes": 124,
       "seen_run_ids": [
-        45015337049,
         45015337449,
         45015323355,
         45017484906,
@@ -3713,7 +3712,8 @@
         45633205887,
         45633205901,
         45633204826,
-        45633204960
+        45633204960,
+        47757917241
       ]
     },
     "actions-marketplace-validations/akiojin_clean-workspace-github-action": {
@@ -5316,8 +5316,8 @@
     "devops-actions/secure-action-inputs": {
       "full_name": "devops-actions/secure-action-inputs",
       "html_url": "https://github.com/devops-actions/secure-action-inputs",
-      "run_count": 169,
-      "total_minutes": 53,
+      "run_count": 170,
+      "total_minutes": 54,
       "seen_run_ids": [
         23454907907,
         23458483763,
@@ -5487,7 +5487,8 @@
         45479690258,
         45479689848,
         45479690092,
-        45479690317
+        45479690317,
+        47756954544
       ]
     },
     "devex-metrics/devex-metrics": {
