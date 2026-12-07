@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-07T16:01:44Z",
+  "last_updated": "2026-12-07T16:18:45Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 15434,
+      "run_count": 15435,
       "total_minutes": 1570,
       "seen_run_ids": [
-        47524032854,
         47525380788,
         47526736220,
         47528141013,
@@ -206,7 +205,8 @@
         47852085780,
         47854943621,
         47858009508,
-        47861145590
+        47861145590,
+        47864753890
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -7402,8 +7402,8 @@
     "xebia/github-universe-led-cap": {
       "full_name": "xebia/github-universe-led-cap",
       "html_url": "https://github.com/xebia/github-universe-led-cap",
-      "run_count": 52,
-      "total_minutes": 90,
+      "run_count": 56,
+      "total_minutes": 97,
       "seen_run_ids": [
         40640463710,
         40640344935,
@@ -7456,7 +7456,11 @@
         40790723297,
         40790448121,
         40790231565,
-        40790231489
+        40790231489,
+        47862138074,
+        47861939353,
+        47861939582,
+        47861939561
       ]
     },
     "githubpartners/microsoft-learn": {
