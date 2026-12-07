@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-07T09:02:45Z",
+  "last_updated": "2026-12-07T09:22:47Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 15406,
+      "run_count": 15407,
       "total_minutes": 1570,
       "seen_run_ids": [
-        47488671262,
         47489782311,
         47490666243,
         47491872360,
@@ -206,7 +205,8 @@
         47779891672,
         47781537055,
         47783360614,
-        47785906776
+        47785906776,
+        47789231378
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -7502,7 +7502,7 @@
     "rajbos/mistral-openapi-spec-checker": {
       "full_name": "rajbos/mistral-openapi-spec-checker",
       "html_url": "https://github.com/rajbos/mistral-openapi-spec-checker",
-      "run_count": 17,
+      "run_count": 18,
       "total_minutes": 8,
       "seen_run_ids": [
         42527712754,
@@ -7521,7 +7521,8 @@
         42713390339,
         42713171228,
         42713035865,
-        46388327000
+        46388327000,
+        47787493218
       ]
     },
     "GHAS-examples/WebGoat.NETCore": {
