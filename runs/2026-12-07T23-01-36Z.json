@@ -1,0 +1,69 @@
+{
+  "since": "2026-12-07T22:44:10Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 47940059670,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-07T23:00:55Z",
+      "updated_at": "2026-12-07T23:00:59Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/47940059670",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 47937459387,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-07T22:45:44Z",
+      "updated_at": "2026-12-07T22:46:57Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/47937459387",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "devex-metrics/repo-landscape-template",
+      "id": 47937339669,
+      "name": "Template checks",
+      "workflow_id": 366998218,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-07T22:45:03Z",
+      "updated_at": "2026-12-07T22:45:26Z",
+      "html_url": "https://github.com/devex-metrics/repo-landscape-template/actions/runs/47937339669",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "devex-metrics/repo-landscape-template",
+      "id": 47937321515,
+      "name": "Template checks",
+      "workflow_id": 366998218,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-07T22:44:57Z",
+      "updated_at": "2026-12-07T22:45:06Z",
+      "html_url": "https://github.com/devex-metrics/repo-landscape-template/actions/runs/47937321515",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "devex-metrics/repo-landscape-template",
+      "id": 47937228554,
+      "name": "github_actions in /. - Update #1767612994",
+      "workflow_id": 368554855,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-07T22:44:24Z",
+      "updated_at": "2026-12-07T22:45:05Z",
+      "html_url": "https://github.com/devex-metrics/repo-landscape-template/actions/runs/47937228554",
+      "actor_login": "dependabot[bot]"
+    }
+  ]
+}
