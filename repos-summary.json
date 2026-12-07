@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-07T15:01:49Z",
+  "last_updated": "2026-12-07T15:17:26Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 15430,
+      "run_count": 15431,
       "total_minutes": 1570,
       "seen_run_ids": [
-        47519128616,
         47520189244,
         47521377855,
         47522689455,
@@ -206,7 +205,8 @@
         47840263378,
         47842816541,
         47845716787,
-        47848823908
+        47848823908,
+        47852085780
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -1461,12 +1461,9 @@
     "devops-actions/github-copilot-pr-analysis": {
       "full_name": "devops-actions/github-copilot-pr-analysis",
       "html_url": "https://github.com/devops-actions/github-copilot-pr-analysis",
-      "run_count": 349,
-      "total_minutes": 140,
+      "run_count": 352,
+      "total_minutes": 142,
       "seen_run_ids": [
-        26342444974,
-        26342444940,
-        26342444962,
         26342444936,
         26342444371,
         26342383947,
@@ -1663,7 +1660,10 @@
         46448255561,
         46683560324,
         46683374809,
-        46682998745
+        46682998745,
+        47851710813,
+        47851608709,
+        47851560086
       ]
     },
     "actions-marketplace-validations/jessehouwing_actions-semver-checker": {
