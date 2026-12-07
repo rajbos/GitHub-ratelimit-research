@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-07T06:59:24Z",
+  "last_updated": "2026-12-07T07:17:25Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 15398,
+      "run_count": 15399,
       "total_minutes": 1570,
       "seen_run_ids": [
-        47477869120,
         47479032119,
         47480344158,
         47481628163,
@@ -206,7 +205,8 @@
         47758704356,
         47760786402,
         47764803578,
-        47768088161
+        47768088161,
+        47770540804
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -1253,11 +1253,9 @@
     "devops-actions/github-actions-marketplace-news": {
       "full_name": "devops-actions/github-actions-marketplace-news",
       "html_url": "https://github.com/devops-actions/github-actions-marketplace-news",
-      "run_count": 318,
-      "total_minutes": 872,
+      "run_count": 320,
+      "total_minutes": 873,
       "seen_run_ids": [
-        24630764704,
-        24639857231,
         24707668285,
         24748703785,
         24775138592,
@@ -1455,7 +1453,9 @@
         47663643939,
         47663643936,
         47712989031,
-        47712989062
+        47712989062,
+        47769290152,
+        47769290122
       ]
     },
     "devops-actions/github-copilot-pr-analysis": {
@@ -4120,17 +4120,9 @@
     "devops-actions/.github": {
       "full_name": "devops-actions/.github",
       "html_url": "https://github.com/devops-actions/.github",
-      "run_count": 424,
-      "total_minutes": 74,
+      "run_count": 432,
+      "total_minutes": 76,
       "seen_run_ids": [
-        35556933820,
-        35556933844,
-        35556933823,
-        35556931602,
-        35556868103,
-        35560041546,
-        36374237656,
-        36374237671,
         36374237666,
         36374237657,
         36374236462,
@@ -4322,7 +4314,15 @@
         46447686114,
         46447686067,
         46447677199,
-        47761262613
+        47761262613,
+        47770344322,
+        47770343988,
+        47770281734,
+        47770282053,
+        47770281875,
+        47770281922,
+        47770277709,
+        47769897167
       ]
     },
     "UnclesTavern/CopilotAdventures": {
