@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-09T09:36:09Z",
+  "last_updated": "2026-12-09T09:47:45Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 15597,
+      "run_count": 15598,
       "total_minutes": 1581,
       "seen_run_ids": [
-        47768088161,
         47770540804,
         47772689343,
         47774470501,
@@ -206,7 +205,8 @@
         48264111116,
         48266497910,
         48269947995,
-        48272311784
+        48272311784,
+        48274334526
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -5934,8 +5934,8 @@
     "devops-actions/load-dependents-count": {
       "full_name": "devops-actions/load-dependents-count",
       "html_url": "https://github.com/devops-actions/load-dependents-count",
-      "run_count": 145,
-      "total_minutes": 90,
+      "run_count": 149,
+      "total_minutes": 92,
       "seen_run_ids": [
         23757011128,
         23763827226,
@@ -6081,7 +6081,11 @@
         45479593652,
         45479593886,
         45479592907,
-        45479592053
+        45479592053,
+        48273557339,
+        48273548704,
+        48273547740,
+        48273547780
       ]
     },
     "rajbos/create-github-app-from-manifest": {
