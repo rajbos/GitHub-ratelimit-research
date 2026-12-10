@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-10T08:25:33Z",
+  "last_updated": "2026-12-10T08:41:05Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 15685,
-      "total_minutes": 1582,
+      "run_count": 15686,
+      "total_minutes": 1585,
       "seen_run_ids": [
-        47994825427,
         47996776133,
         47998946514,
         48002099260,
@@ -206,7 +205,8 @@
         48496829653,
         48498607716,
         48500777399,
-        48504366876
+        48504366876,
+        48506314336
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -7696,6 +7696,18 @@
         48477358855,
         48476932822,
         48476660286
+      ]
+    },
+    "xebia/switchboard-plugin-xke": {
+      "full_name": "xebia/switchboard-plugin-xke",
+      "html_url": "https://github.com/xebia/switchboard-plugin-xke",
+      "run_count": 4,
+      "total_minutes": 0,
+      "seen_run_ids": [
+        48505007597,
+        48504952067,
+        48504952002,
+        48504510118
       ]
     }
   }
