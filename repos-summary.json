@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-11T07:46:27Z",
+  "last_updated": "2026-12-11T08:02:03Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 15776,
+      "run_count": 15777,
       "total_minutes": 1585,
       "seen_run_ids": [
-        48227973987,
         48229697955,
         48231241073,
         48232791733,
@@ -206,7 +205,8 @@
         48733632196,
         48735714964,
         48737347538,
-        48739003284
+        48739003284,
+        48741162219
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -7728,12 +7728,14 @@
     "xebia/agentic-demo": {
       "full_name": "xebia/agentic-demo",
       "html_url": "https://github.com/xebia/agentic-demo",
-      "run_count": 3,
+      "run_count": 5,
       "total_minutes": 0,
       "seen_run_ids": [
         48732099740,
         48731863693,
-        48731857207
+        48731857207,
+        48739953455,
+        48739567482
       ]
     }
   }
