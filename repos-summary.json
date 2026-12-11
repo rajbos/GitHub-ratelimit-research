@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-11T14:01:55Z",
+  "last_updated": "2026-12-11T14:21:54Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 15801,
+      "run_count": 15802,
       "total_minutes": 1587,
       "seen_run_ids": [
-        48284466746,
         48287053854,
         48292341949,
         48290183028,
@@ -206,7 +205,8 @@
         48790947319,
         48793208174,
         48795290648,
-        48797911799
+        48797911799,
+        48801415768
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -5007,13 +5007,9 @@
     "rajbos/Jarvis": {
       "full_name": "rajbos/Jarvis",
       "html_url": "https://github.com/rajbos/Jarvis",
-      "run_count": 2447,
+      "run_count": 2451,
       "total_minutes": 2101,
       "seen_run_ids": [
-        48665721913,
-        48665492450,
-        48665492322,
-        48665492233,
         48665492239,
         48665432285,
         48665432216,
@@ -5209,7 +5205,11 @@
         48779078745,
         48779078663,
         48779078557,
-        48779074394
+        48779074394,
+        48801486796,
+        48801486548,
+        48801466822,
+        48801467963
       ]
     },
     "GH-Action-workshop/rob-skills-hello-github-actions": {
@@ -6577,18 +6577,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 18000,
-      "total_minutes": 16761,
+      "run_count": 18009,
+      "total_minutes": 16772,
       "seen_run_ids": [
-        48756947762,
-        48756947600,
-        48756947553,
-        48756947584,
-        48756947599,
-        48756947623,
-        48756947591,
-        48756947604,
-        48756947722,
         48756947608,
         48756909568,
         48755893071,
@@ -6779,7 +6770,16 @@
         48780364024,
         48780363830,
         48780363938,
-        48780314399
+        48780314399,
+        48800368511,
+        48798788608,
+        48798784949,
+        48798782406,
+        48798784898,
+        48798785456,
+        48798784801,
+        48798785091,
+        48798701719
       ]
     },
     "rajbos-actions/github-show-actions": {
