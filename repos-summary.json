@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-11T10:33:30Z",
+  "last_updated": "2026-12-11T10:46:33Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 15787,
+      "run_count": 15788,
       "total_minutes": 1587,
       "seen_run_ids": [
-        48251433166,
         48253163616,
         48254907443,
         48257084828,
@@ -206,7 +205,8 @@
         48757165165,
         48759600716,
         48762568809,
-        48764676159
+        48764676159,
+        48766743174
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -6577,23 +6577,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 17928,
-      "total_minutes": 16692,
+      "run_count": 17942,
+      "total_minutes": 16713,
       "seen_run_ids": [
-        48749799133,
-        48749780211,
-        48749777643,
-        48749777572,
-        48749775824,
-        48749766521,
-        48749041513,
-        48748986538,
-        48752836362,
-        48752830359,
-        48752830343,
-        48752830067,
-        48752830099,
-        48752830164,
         48752830127,
         48752830065,
         48752830066,
@@ -6779,7 +6765,21 @@
         48763368776,
         48763369078,
         48763367378,
-        48763017956
+        48763017956,
+        48766750169,
+        48765887473,
+        48765461846,
+        48765452603,
+        48765452569,
+        48765452344,
+        48765452419,
+        48765452430,
+        48765452535,
+        48765452228,
+        48765452244,
+        48765452414,
+        48765452456,
+        48765439653
       ]
     },
     "rajbos-actions/github-show-actions": {
@@ -7762,7 +7762,7 @@
     "gh-actions-governance/github-fork-updater": {
       "full_name": "gh-actions-governance/github-fork-updater",
       "html_url": "https://github.com/gh-actions-governance/github-fork-updater",
-      "run_count": 12,
+      "run_count": 15,
       "total_minutes": 0,
       "seen_run_ids": [
         48753540412,
@@ -7776,7 +7776,10 @@
         48761940908,
         48764755795,
         48764755742,
-        48764755850
+        48764755850,
+        48765533708,
+        48765533754,
+        48765533648
       ]
     }
   }
