@@ -1,0 +1,69 @@
+{
+  "since": "2026-12-11T13:44:39Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 48797911799,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-11T14:01:28Z",
+      "updated_at": "2026-12-11T14:01:31Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/48797911799",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 48795290648,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T13:46:00Z",
+      "updated_at": "2026-12-11T13:47:22Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/48795290648",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "private-002762a12abc",
+      "id": 48796076751,
+      "name": "workflow-d1cdd57c3b49",
+      "workflow_id": "d1cdd57c3b49",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T13:50:42Z",
+      "updated_at": "2026-12-11T13:50:49Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-8e071e760570",
+      "id": 48795939636,
+      "name": "workflow-7fa99f82b39b",
+      "workflow_id": "7fa99f82b39b",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T13:49:55Z",
+      "updated_at": "2026-12-11T13:50:04Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-d6276a86f2af",
+      "id": 48796281822,
+      "name": "workflow-7e6cfb400c71",
+      "workflow_id": "7e6cfb400c71",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T13:51:54Z",
+      "updated_at": "2026-12-11T13:52:06Z",
+      "html_url": null,
+      "actor_login": ""
+    }
+  ]
+}
