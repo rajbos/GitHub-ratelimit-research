@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-12T15:01:38Z",
+  "last_updated": "2026-12-12T15:17:33Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 15898,
+      "run_count": 15899,
       "total_minutes": 1594,
       "seen_run_ids": [
-        48538669507,
         48541386093,
         48545768905,
         48548671048,
@@ -206,7 +205,8 @@
         48984570095,
         48985876604,
         48987292900,
-        48988803404
+        48988803404,
+        48990436332
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,10 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1218,
-      "total_minutes": 1108,
+      "run_count": 1219,
+      "total_minutes": 1109,
       "seen_run_ids": [
-        46356155164,
         46358381545,
         46359510167,
         46360899600,
@@ -622,7 +621,8 @@
         48984116338,
         48985218133,
         48986465713,
-        48988134071
+        48988134071,
+        48989978359
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -1253,11 +1253,9 @@
     "devops-actions/github-actions-marketplace-news": {
       "full_name": "devops-actions/github-actions-marketplace-news",
       "html_url": "https://github.com/devops-actions/github-actions-marketplace-news",
-      "run_count": 336,
-      "total_minutes": 883,
+      "run_count": 338,
+      "total_minutes": 884,
       "seen_run_ids": [
-        24803515604,
-        24819396279,
         24819277504,
         24819255618,
         24820413527,
@@ -1455,7 +1453,9 @@
         48734333958,
         48734333953,
         48912192848,
-        48912192882
+        48912192882,
+        48989594563,
+        48989594561
       ]
     },
     "devops-actions/github-copilot-pr-analysis": {
