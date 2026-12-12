@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-12T01:02:58Z",
+  "last_updated": "2026-12-12T01:23:48Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 15843,
+      "run_count": 15844,
       "total_minutes": 1594,
       "seen_run_ids": [
-        48407353092,
         48409989003,
         48412776694,
         48415589944,
@@ -206,7 +205,8 @@
         48900511302,
         48902891206,
         48907582297,
-        48909834447
+        48909834447,
+        48912437670
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,12 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1158,
-      "total_minutes": 1037,
+      "run_count": 1161,
+      "total_minutes": 1055,
       "seen_run_ids": [
-        45946887513,
-        45951915182,
-        45951413996,
         45952665621,
         45952020520,
         45954022089,
@@ -622,7 +619,10 @@
         48909343243,
         48908400834,
         48907775216,
-        48907764176
+        48907764176,
+        48911888101,
+        48911329423,
+        48910245531
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -1253,11 +1253,9 @@
     "devops-actions/github-actions-marketplace-news": {
       "full_name": "devops-actions/github-actions-marketplace-news",
       "html_url": "https://github.com/devops-actions/github-actions-marketplace-news",
-      "run_count": 334,
-      "total_minutes": 882,
+      "run_count": 336,
+      "total_minutes": 883,
       "seen_run_ids": [
-        24800118779,
-        24801630079,
         24803515604,
         24819396279,
         24819277504,
@@ -1455,7 +1453,9 @@
         48573586969,
         48573586534,
         48734333958,
-        48734333953
+        48734333953,
+        48912192848,
+        48912192882
       ]
     },
     "devops-actions/github-copilot-pr-analysis": {
