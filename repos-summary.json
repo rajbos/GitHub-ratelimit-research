@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-12T19:31:29Z",
+  "last_updated": "2026-12-12T19:46:25Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 15916,
+      "run_count": 15917,
       "total_minutes": 1595,
       "seen_run_ids": [
-        48591210168,
         48594075578,
         48596795322,
         48599973040,
@@ -206,7 +205,8 @@
         49011965676,
         49013498773,
         49015040056,
-        49016557416
+        49016557416,
+        49018096911
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,10 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1264,
-      "total_minutes": 1191,
+      "run_count": 1265,
+      "total_minutes": 1197,
       "seen_run_ids": [
-        46810623404,
         46812091224,
         46813486428,
         46816041085,
@@ -622,7 +621,8 @@
         49011294596,
         49012826076,
         49014576135,
-        49015799391
+        49015799391,
+        49017187352
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -6583,32 +6583,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 19282,
-      "total_minutes": 18205,
+      "run_count": 19305,
+      "total_minutes": 18241,
       "seen_run_ids": [
-        49000447480,
-        49000447501,
-        49000447518,
-        49000447451,
-        49000442286,
-        49000411518,
-        49000289144,
-        49000286948,
-        49000286894,
-        49000286954,
-        49000286917,
-        49000287009,
-        49000286898,
-        49000286924,
-        49000286908,
-        49000286926,
-        49000286990,
-        49000286896,
-        49000270921,
-        49000268423,
-        49000268583,
-        49000268466,
-        49000268480,
         49000268517,
         49000268446,
         49000268445,
@@ -6785,7 +6762,30 @@
         49016619465,
         49016619493,
         49016619534,
-        49016618521
+        49016618521,
+        49018116717,
+        49017770981,
+        49017548245,
+        49017541742,
+        49017541858,
+        49017541726,
+        49017541753,
+        49017541869,
+        49017541691,
+        49017541744,
+        49017541636,
+        49017541813,
+        49017541811,
+        49017509779,
+        49017163504,
+        49016811573,
+        49016810000,
+        49016810107,
+        49016810098,
+        49016809637,
+        49016810082,
+        49016809656,
+        49016808446
       ]
     },
     "rajbos-actions/github-show-actions": {
