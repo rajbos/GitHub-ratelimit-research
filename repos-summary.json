@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-12T21:31:23Z",
+  "last_updated": "2026-12-12T21:46:26Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 15924,
+      "run_count": 15925,
       "total_minutes": 1595,
       "seen_run_ids": [
-        48615407538,
         48618317372,
         48620470828,
         48623091351,
@@ -206,7 +205,8 @@
         49024177672,
         49025721420,
         49027351534,
-        49028743710
+        49028743710,
+        49030240149
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,10 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1271,
+      "run_count": 1272,
       "total_minutes": 1206,
       "seen_run_ids": [
-        46824985538,
         46828970389,
         46828340379,
         46826994886,
@@ -622,7 +621,8 @@
         49023307612,
         49025060872,
         49026858650,
-        49028038791
+        49028038791,
+        49029352642
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -2803,23 +2803,9 @@
     "rajbos/github-azure-devops-marketplace-extension-news": {
       "full_name": "rajbos/github-azure-devops-marketplace-extension-news",
       "html_url": "https://github.com/rajbos/github-azure-devops-marketplace-extension-news",
-      "run_count": 272,
+      "run_count": 286,
       "total_minutes": 223,
       "seen_run_ids": [
-        29189440429,
-        29189345420,
-        29189275752,
-        29189275762,
-        29189275733,
-        29189275862,
-        29189275714,
-        29194580131,
-        29194577724,
-        29200364748,
-        30077579322,
-        30077260630,
-        30077160300,
-        30077158458,
         30077155466,
         30076915445,
         30076915096,
@@ -3005,7 +2991,21 @@
         49027555371,
         49027502002,
         49027501979,
-        49027500732
+        49027500732,
+        49030285483,
+        49030284968,
+        49030284995,
+        49030283075,
+        49030283659,
+        49030280118,
+        49030257596,
+        49030257051,
+        49030257079,
+        49030257169,
+        49030257121,
+        49030252692,
+        49030252674,
+        49030251491
       ]
     },
     "actions-marketplace-validations/devops-actions_azure-appservice-settings": {
@@ -6583,34 +6583,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 19531,
-      "total_minutes": 18351,
+      "run_count": 19556,
+      "total_minutes": 18361,
       "seen_run_ids": [
-        49018730300,
-        49018730392,
-        49018730390,
-        49018730316,
-        49018730411,
-        49018730523,
-        49018703133,
-        49021452523,
-        49021449807,
-        49021449832,
-        49021449788,
-        49021449814,
-        49021449826,
-        49021449791,
-        49021449775,
-        49021449808,
-        49021449915,
-        49021449842,
-        49021446009,
-        49021148458,
-        49021142887,
-        49021142686,
-        49021142655,
-        49021142625,
-        49021142915,
         49021142699,
         49021142696,
         49021142711,
@@ -6785,7 +6760,32 @@
         49027942537,
         49027787521,
         49027665608,
-        49027627798
+        49027627798,
+        49030095492,
+        49029916735,
+        49029912030,
+        49029911953,
+        49029912002,
+        49029912001,
+        49029912117,
+        49029912097,
+        49029912093,
+        49029911984,
+        49029911965,
+        49029912038,
+        49029905053,
+        49029904165,
+        49029609431,
+        49029606845,
+        49029606923,
+        49029606864,
+        49029606841,
+        49029606875,
+        49029605437,
+        49029436313,
+        49029366587,
+        49028951043,
+        49028899617
       ]
     },
     "rajbos-actions/github-show-actions": {
