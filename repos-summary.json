@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-12T20:18:41Z",
+  "last_updated": "2026-12-12T20:31:54Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 15919,
+      "run_count": 15920,
       "total_minutes": 1595,
       "seen_run_ids": [
-        48599973040,
         48602542534,
         48605397317,
         48608106083,
@@ -206,7 +205,8 @@
         49016557416,
         49018096911,
         49019627702,
-        49021374330
+        49021374330,
+        49022730607
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,10 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1266,
+      "run_count": 1267,
       "total_minutes": 1198,
       "seen_run_ids": [
-        46813486428,
         46816041085,
         46817525590,
         46819115638,
@@ -622,7 +621,8 @@
         49014576135,
         49015799391,
         49017187352,
-        49020907111
+        49020907111,
+        49022111341
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -1815,23 +1815,9 @@
     "devops-actions/alternative-github-actions-marketplace": {
       "full_name": "devops-actions/alternative-github-actions-marketplace",
       "html_url": "https://github.com/devops-actions/alternative-github-actions-marketplace",
-      "run_count": 926,
-      "total_minutes": 418,
+      "run_count": 940,
+      "total_minutes": 424,
       "seen_run_ids": [
-        45125961568,
-        45125961095,
-        45125936756,
-        45125936512,
-        45125936452,
-        45125936436,
-        45125936071,
-        45125911372,
-        45125911232,
-        45125910717,
-        45125911145,
-        45125911135,
-        45125865330,
-        45125865440,
         45125865352,
         45125865410,
         45125865387,
@@ -2017,7 +2003,21 @@
         48874473886,
         48874474074,
         48874472341,
-        48874473892
+        48874473892,
+        49022157967,
+        49022157882,
+        49022157918,
+        49022157848,
+        49022157045,
+        49021889927,
+        49021877503,
+        49021877737,
+        49021877081,
+        49021876973,
+        49021877048,
+        49021875507,
+        49021859447,
+        49021859491
       ]
     },
     "rajbos/github-fork-updater": {
@@ -6583,20 +6583,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 19364,
-      "total_minutes": 18269,
+      "run_count": 19375,
+      "total_minutes": 18280,
       "seen_run_ids": [
-        49001406013,
-        49001404647,
-        49001406074,
-        49001278435,
-        49001258343,
-        49003883016,
-        49003841937,
-        49003800485,
-        49003778000,
-        49003730358,
-        49003721585,
         49003717814,
         49003718021,
         49003717948,
@@ -6785,7 +6774,18 @@
         49021142666,
         49021113491,
         49020076774,
-        49020022483
+        49020022483,
+        49022450528,
+        49021974746,
+        49021976128,
+        49021974772,
+        49021974765,
+        49021974843,
+        49021974796,
+        49021974777,
+        49021973796,
+        49021969415,
+        49021701292
       ]
     },
     "rajbos-actions/github-show-actions": {
@@ -7786,6 +7786,17 @@
         48765533708,
         48765533754,
         48765533648
+      ]
+    },
+    "gh-actions-governance/github-actions-requests": {
+      "full_name": "gh-actions-governance/github-actions-requests",
+      "html_url": "https://github.com/gh-actions-governance/github-actions-requests",
+      "run_count": 3,
+      "total_minutes": 0,
+      "seen_run_ids": [
+        49022648964,
+        49022208990,
+        49022077251
       ]
     }
   }
