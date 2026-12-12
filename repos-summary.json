@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-12T02:02:28Z",
+  "last_updated": "2026-12-12T02:24:46Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 15847,
+      "run_count": 15848,
       "total_minutes": 1594,
       "seen_run_ids": [
-        48418530305,
         48421017462,
         48423631356,
         48426246954,
@@ -206,7 +205,8 @@
         48912437670,
         48913654140,
         48915227576,
-        48916596940
+        48916596940,
+        48918950572
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,11 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1163,
-      "total_minutes": 1055,
+      "run_count": 1165,
+      "total_minutes": 1056,
       "seen_run_ids": [
-        45954022089,
-        45953744070,
         45954920896,
         45957109417,
         45958212648,
@@ -622,7 +620,9 @@
         48911329423,
         48910245531,
         48913015978,
-        48914595576
+        48914595576,
+        48918524010,
+        48917416862
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -2803,10 +2803,9 @@
     "rajbos/github-azure-devops-marketplace-extension-news": {
       "full_name": "rajbos/github-azure-devops-marketplace-extension-news",
       "html_url": "https://github.com/rajbos/github-azure-devops-marketplace-extension-news",
-      "run_count": 265,
-      "total_minutes": 203,
+      "run_count": 266,
+      "total_minutes": 221,
       "seen_run_ids": [
-        25819475115,
         25819474144,
         26301023355,
         26733498349,
@@ -3005,7 +3004,8 @@
         48851499966,
         48851483834,
         48855494137,
-        48908006301
+        48908006301,
+        48917013593
       ]
     },
     "actions-marketplace-validations/devops-actions_azure-appservice-settings": {
