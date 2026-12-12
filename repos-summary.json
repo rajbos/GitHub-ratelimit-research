@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-12T09:46:17Z",
+  "last_updated": "2026-12-12T10:01:25Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 15877,
+      "run_count": 15878,
       "total_minutes": 1594,
       "seen_run_ids": [
-        48487989658,
         48491432561,
         48493065350,
         48495184484,
@@ -206,7 +205,8 @@
         48955376026,
         48956985839,
         48958176394,
-        48959439786
+        48959439786,
+        48960804649
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,10 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1196,
+      "run_count": 1197,
       "total_minutes": 1081,
       "seen_run_ids": [
-        46331490667,
         46330848180,
         46330422907,
         46330405680,
@@ -622,7 +621,8 @@
         48958555759,
         48958555783,
         48958521458,
-        48958521388
+        48958521388,
+        48960810310
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -4402,7 +4402,7 @@
     "rajbos/rajbos": {
       "full_name": "rajbos/rajbos",
       "html_url": "https://github.com/rajbos/rajbos",
-      "run_count": 86,
+      "run_count": 87,
       "total_minutes": 22,
       "seen_run_ids": [
         22569559140,
@@ -4490,7 +4490,8 @@
         45145652071,
         48959278214,
         48958946965,
-        48958634140
+        48958634140,
+        48959693437
       ]
     },
     "devops-actions/actionlint": {
@@ -6582,21 +6583,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 18623,
-      "total_minutes": 17529,
+      "run_count": 18635,
+      "total_minutes": 17547,
       "seen_run_ids": [
-        48875123019,
-        48875122986,
-        48875122916,
-        48875123043,
-        48875107948,
-        48879363772,
-        48879354333,
-        48879354139,
-        48879354138,
-        48879354056,
-        48879354005,
-        48879354033,
         48879354121,
         48879354006,
         48879350982,
@@ -6784,7 +6773,19 @@
         48958357966,
         48958357931,
         48958357055,
-        48958357851
+        48958357851,
+        48960723448,
+        48959964732,
+        48959648398,
+        48959647381,
+        48959647408,
+        48959647450,
+        48959647434,
+        48959647352,
+        48959647430,
+        48959647341,
+        48959646038,
+        48959642544
       ]
     },
     "rajbos-actions/github-show-actions": {
