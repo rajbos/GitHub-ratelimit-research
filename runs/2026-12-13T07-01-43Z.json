@@ -1,0 +1,69 @@
+{
+  "since": "2026-12-13T06:44:29Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "devops-actions/github-actions-marketplace-news",
+      "id": 49079213683,
+      "name": "Offline script regressions",
+      "workflow_id": 430964991,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-13T06:56:42Z",
+      "updated_at": "2026-12-13T06:56:49Z",
+      "html_url": "https://github.com/devops-actions/github-actions-marketplace-news/actions/runs/49079213683",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "devops-actions/github-actions-marketplace-news",
+      "id": 49079213690,
+      "name": "Deploy Hugo site to Pages",
+      "workflow_id": 65214408,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-13T06:56:42Z",
+      "updated_at": "2026-12-13T06:58:22Z",
+      "html_url": "https://github.com/devops-actions/github-actions-marketplace-news/actions/runs/49079213690",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "private-d1cd2fb0d2c2",
+      "id": 49079082788,
+      "name": "workflow-805c043a797f",
+      "workflow_id": "805c043a797f",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-13T06:55:10Z",
+      "updated_at": "2026-12-13T06:56:30Z",
+      "html_url": null,
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 49079586016,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-13T07:00:58Z",
+      "updated_at": "2026-12-13T07:01:01Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/49079586016",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 49078296267,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-13T06:45:54Z",
+      "updated_at": "2026-12-13T06:47:08Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/49078296267",
+      "actor_login": "rajbos"
+    }
+  ]
+}
