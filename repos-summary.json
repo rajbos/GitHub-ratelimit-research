@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-13T00:46:05Z",
+  "last_updated": "2026-12-13T01:08:54Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 15935,
+      "run_count": 15936,
       "total_minutes": 1595,
       "seen_run_ids": [
-        48646508005,
         48649797784,
         48652241688,
         48655001289,
@@ -206,7 +205,8 @@
         49040537816,
         49041924651,
         49043582535,
-        49047370072
+        49047370072,
+        49049453171
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,15 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1280,
-      "total_minutes": 1222,
+      "run_count": 1286,
+      "total_minutes": 1240,
       "seen_run_ids": [
-        48863487951,
-        48863473966,
-        48863474106,
-        48863473938,
-        48863474171,
-        48863474111,
         48863465812,
         48863465806,
         48862000777,
@@ -622,7 +616,13 @@
         49038707177,
         49039791054,
         49041120014,
-        49046945616
+        49046945616,
+        49049287460,
+        49048852191,
+        49048657350,
+        49048008250,
+        49047529736,
+        49047494504
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -2803,10 +2803,9 @@
     "rajbos/github-azure-devops-marketplace-extension-news": {
       "full_name": "rajbos/github-azure-devops-marketplace-extension-news",
       "html_url": "https://github.com/rajbos/github-azure-devops-marketplace-extension-news",
-      "run_count": 296,
-      "total_minutes": 224,
+      "run_count": 297,
+      "total_minutes": 232,
       "seen_run_ids": [
-        30086157726,
         30086040374,
         30086039966,
         30110743637,
@@ -3005,7 +3004,8 @@
         49030439139,
         49030391257,
         49030377655,
-        49031883185
+        49031883185,
+        49047683581
       ]
     },
     "actions-marketplace-validations/devops-actions_azure-appservice-settings": {
