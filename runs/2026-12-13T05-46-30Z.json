@@ -1,0 +1,45 @@
+{
+  "since": "2026-12-13T05:30:51Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 49073237388,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-13T05:45:50Z",
+      "updated_at": "2026-12-13T05:45:53Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/49073237388",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 49072115345,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-13T05:32:18Z",
+      "updated_at": "2026-12-13T05:33:31Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/49072115345",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 49072588015,
+      "name": "Update Mirrors",
+      "workflow_id": 220063788,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-13T05:38:05Z",
+      "updated_at": "2026-12-13T05:38:37Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/49072588015",
+      "actor_login": "rajbos"
+    }
+  ]
+}
