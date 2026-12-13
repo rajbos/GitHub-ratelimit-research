@@ -1,0 +1,69 @@
+{
+  "since": "2026-12-13T10:59:45Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "private-e07cdfbbe6f8",
+      "id": 49101841999,
+      "name": "workflow-8467ba0e0929",
+      "workflow_id": "8467ba0e0929",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2026-12-13T11:06:04Z",
+      "updated_at": "2026-12-13T11:06:13Z",
+      "html_url": null,
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "private-e07cdfbbe6f8",
+      "id": 49101842012,
+      "name": "workflow-e276f856270d",
+      "workflow_id": "e276f856270d",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-13T11:06:04Z",
+      "updated_at": "2026-12-13T11:06:14Z",
+      "html_url": null,
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "private-e07cdfbbe6f8",
+      "id": 49101712328,
+      "name": "workflow-09a6a1a5db0e",
+      "workflow_id": "09a6a1a5db0e",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-13T11:04:42Z",
+      "updated_at": "2026-12-13T11:06:00Z",
+      "html_url": null,
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 49102867963,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-13T11:17:00Z",
+      "updated_at": "2026-12-13T11:17:03Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/49102867963",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 49101372730,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-13T11:01:03Z",
+      "updated_at": "2026-12-13T11:02:22Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/49101372730",
+      "actor_login": "rajbos"
+    }
+  ]
+}
