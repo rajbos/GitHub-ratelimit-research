@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-14T13:01:57Z",
+  "last_updated": "2026-12-14T13:22:50Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 16074,
+      "run_count": 16075,
       "total_minutes": 1601,
       "seen_run_ids": [
-        48956985839,
         48958176394,
         48959439786,
         48960804649,
@@ -206,7 +205,8 @@
         49286064549,
         49288844851,
         49290747203,
-        49292186090
+        49292186090,
+        49296116869
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -2523,10 +2523,9 @@
     "devops-actions/load-used-actions": {
       "full_name": "devops-actions/load-used-actions",
       "html_url": "https://github.com/devops-actions/load-used-actions",
-      "run_count": 263,
+      "run_count": 264,
       "total_minutes": 165,
       "seen_run_ids": [
-        24286132090,
         24286132109,
         24286132100,
         24286132102,
@@ -2725,7 +2724,8 @@
         45479641349,
         45479640871,
         45479641386,
-        45479641307
+        45479641307,
+        49294068250
       ]
     },
     "actions-marketplace-validations/devops-actions_json-to-file": {
@@ -3065,10 +3065,9 @@
     "devops-actions/json-to-file": {
       "full_name": "devops-actions/json-to-file",
       "html_url": "https://github.com/devops-actions/json-to-file",
-      "run_count": 320,
-      "total_minutes": 83,
+      "run_count": 321,
+      "total_minutes": 84,
       "seen_run_ids": [
-        32021526592,
         32021526524,
         32244826495,
         32244826461,
@@ -3267,7 +3266,8 @@
         45479566709,
         45479567307,
         45479567716,
-        45479567827
+        45479567827,
+        49293348535
       ]
     },
     "actions-marketplace-validations/issue-ops_labeler": {
@@ -4120,17 +4120,9 @@
     "devops-actions/.github": {
       "full_name": "devops-actions/.github",
       "html_url": "https://github.com/devops-actions/.github",
-      "run_count": 451,
-      "total_minutes": 78,
+      "run_count": 459,
+      "total_minutes": 82,
       "seen_run_ids": [
-        38363626391,
-        38363618302,
-        38363618442,
-        38363611471,
-        38363611387,
-        38363211158,
-        38363211598,
-        38363211189,
         39193541917,
         39193541920,
         39193540377,
@@ -4322,7 +4314,15 @@
         48644049012,
         48644041699,
         49222127213,
-        49222126633
+        49222126633,
+        49295579974,
+        49295580426,
+        49295495681,
+        49295495402,
+        49295497468,
+        49295495517,
+        49295490078,
+        49294920283
       ]
     },
     "UnclesTavern/CopilotAdventures": {
