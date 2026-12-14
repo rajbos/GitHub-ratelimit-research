@@ -1,0 +1,93 @@
+{
+  "since": "2026-12-14T05:48:03Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/mistral-openapi-spec-checker",
+      "id": 49224057290,
+      "name": "CodeQL",
+      "workflow_id": 412649908,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-14T06:03:31Z",
+      "updated_at": "2026-12-14T06:03:34Z",
+      "html_url": "https://github.com/rajbos/mistral-openapi-spec-checker/actions/runs/49224057290",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "rajbos/mistral-openapi-spec-checker",
+      "id": 49224057286,
+      "name": "Dependency Review",
+      "workflow_id": 412649907,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-14T06:03:31Z",
+      "updated_at": "2026-12-14T06:03:46Z",
+      "html_url": "https://github.com/rajbos/mistral-openapi-spec-checker/actions/runs/49224057286",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "rajbos/mistral-openapi-spec-checker",
+      "id": 49224057222,
+      "name": "verify-lockfile",
+      "workflow_id": 412655266,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-14T06:03:31Z",
+      "updated_at": "2026-12-14T06:03:53Z",
+      "html_url": "https://github.com/rajbos/mistral-openapi-spec-checker/actions/runs/49224057222",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "rajbos/mistral-openapi-spec-checker",
+      "id": 49223803187,
+      "name": "pip in /. - Update #1787350928",
+      "workflow_id": 412650835,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-14T06:01:29Z",
+      "updated_at": "2026-12-14T06:02:24Z",
+      "html_url": "https://github.com/rajbos/mistral-openapi-spec-checker/actions/runs/49223803187",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "rajbos/mistral-openapi-spec-checker",
+      "id": 49223802955,
+      "name": "github_actions in /. - Update #1787350927",
+      "workflow_id": 412650835,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-14T06:01:29Z",
+      "updated_at": "2026-12-14T06:03:31Z",
+      "html_url": "https://github.com/rajbos/mistral-openapi-spec-checker/actions/runs/49223802955",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 49224055759,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-14T06:03:30Z",
+      "updated_at": "2026-12-14T06:03:34Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/49224055759",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 49222305602,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-14T05:49:28Z",
+      "updated_at": "2026-12-14T05:50:40Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/49222305602",
+      "actor_login": "rajbos"
+    }
+  ]
+}
