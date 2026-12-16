@@ -1,0 +1,33 @@
+{
+  "since": "2026-12-16T14:44:43Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 49826947479,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-16T15:01:02Z",
+      "updated_at": "2026-12-16T15:01:06Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/49826947479",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 49823638742,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-16T14:45:40Z",
+      "updated_at": "2026-12-16T14:47:30Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/49823638742",
+      "actor_login": "rajbos"
+    }
+  ]
+}
