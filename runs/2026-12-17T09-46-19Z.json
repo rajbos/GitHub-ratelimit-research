@@ -1,0 +1,93 @@
+{
+  "since": "2026-12-17T09:29:27Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "private-91998fcff7f7",
+      "id": 50022319406,
+      "name": "workflow-1ed6099c5b68",
+      "workflow_id": "1ed6099c5b68",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-17T09:36:50Z",
+      "updated_at": "2026-12-17T09:42:12Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-91998fcff7f7",
+      "id": 50022284678,
+      "name": "workflow-0a377bf14981",
+      "workflow_id": "0a377bf14981",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-17T09:36:39Z",
+      "updated_at": "2026-12-17T09:37:55Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-91998fcff7f7",
+      "id": 50022280060,
+      "name": "workflow-eb3665edbfe6",
+      "workflow_id": "eb3665edbfe6",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-17T09:36:38Z",
+      "updated_at": "2026-12-17T09:39:13Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 50023878150,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-17T09:45:35Z",
+      "updated_at": "2026-12-17T09:45:38Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/50023878150",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 50021220791,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-17T09:30:47Z",
+      "updated_at": "2026-12-17T09:32:10Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/50021220791",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "private-2fad886e7168",
+      "id": 50021065121,
+      "name": "workflow-c581ace9858e",
+      "workflow_id": "c581ace9858e",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-17T09:29:59Z",
+      "updated_at": "2026-12-17T09:30:08Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-2fad886e7168",
+      "id": 50021045033,
+      "name": "workflow-c581ace9858e",
+      "workflow_id": "c581ace9858e",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-17T09:29:52Z",
+      "updated_at": "2026-12-17T09:30:01Z",
+      "html_url": null,
+      "actor_login": ""
+    }
+  ]
+}
