@@ -1,0 +1,81 @@
+{
+  "since": "2026-12-19T19:14:33Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 50530109924,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-19T19:30:47Z",
+      "updated_at": "2026-12-19T19:31:05Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/50530109924",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 50528572355,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-19T19:15:38Z",
+      "updated_at": "2026-12-19T19:17:14Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/50528572355",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "private-147c7c57786f",
+      "id": 50528717104,
+      "name": "workflow-71ac873f81e7",
+      "workflow_id": "71ac873f81e7",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-19T19:17:03Z",
+      "updated_at": "2026-12-19T19:17:46Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-147c7c57786f",
+      "id": 50528712532,
+      "name": "workflow-71ac873f81e7",
+      "workflow_id": "71ac873f81e7",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-12-19T19:17:00Z",
+      "updated_at": "2026-12-19T19:17:04Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-147c7c57786f",
+      "id": 50528710608,
+      "name": "workflow-71ac873f81e7",
+      "workflow_id": "71ac873f81e7",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-12-19T19:16:59Z",
+      "updated_at": "2026-12-19T19:17:02Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-147c7c57786f",
+      "id": 50528690911,
+      "name": "workflow-9c5c25efd7c7",
+      "workflow_id": "9c5c25efd7c7",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-19T19:16:47Z",
+      "updated_at": "2026-12-19T19:16:59Z",
+      "html_url": null,
+      "actor_login": ""
+    }
+  ]
+}
