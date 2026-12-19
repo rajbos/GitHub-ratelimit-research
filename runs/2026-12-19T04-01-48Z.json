@@ -1,0 +1,69 @@
+{
+  "since": "2026-12-19T03:44:32Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 50440818752,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-19T04:01:00Z",
+      "updated_at": "2026-12-19T04:01:07Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/50440818752",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 50439423258,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-19T03:45:41Z",
+      "updated_at": "2026-12-19T03:47:13Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/50439423258",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "private-3c046468f175",
+      "id": 50440026683,
+      "name": "workflow-bbb791215434",
+      "workflow_id": "bbb791215434",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-19T03:52:11Z",
+      "updated_at": "2026-12-19T03:52:21Z",
+      "html_url": null,
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "private-70a9a4e76d22",
+      "id": 50440383977,
+      "name": "workflow-c5d6958acef3",
+      "workflow_id": "c5d6958acef3",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-19T03:56:08Z",
+      "updated_at": "2026-12-19T03:56:21Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-367605b5ecd5",
+      "id": 50440368506,
+      "name": "workflow-a92dbbecff11",
+      "workflow_id": "a92dbbecff11",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2026-12-19T03:55:58Z",
+      "updated_at": "2026-12-19T03:55:59Z",
+      "html_url": null,
+      "actor_login": ""
+    }
+  ]
+}
