@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-20T07:01:30Z",
+  "last_updated": "2026-12-20T07:16:30Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 16619,
+      "run_count": 16620,
       "total_minutes": 1648,
       "seen_run_ids": [
-        50227072947,
         50228922889,
         50230839181,
         50232769801,
@@ -206,7 +205,8 @@
         50590679387,
         50591837143,
         50592810955,
-        50594071459
+        50594071459,
+        50595444376
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -1253,11 +1253,9 @@
     "devops-actions/github-actions-marketplace-news": {
       "full_name": "devops-actions/github-actions-marketplace-news",
       "html_url": "https://github.com/devops-actions/github-actions-marketplace-news",
-      "run_count": 346,
-      "total_minutes": 889,
+      "run_count": 348,
+      "total_minutes": 891,
       "seen_run_ids": [
-        24874720209,
-        24893440045,
         24931915425,
         24941109616,
         24958017057,
@@ -1455,7 +1453,9 @@
         49125341385,
         49125341403,
         50245594132,
-        50245594178
+        50245594178,
+        50594456144,
+        50594456169
       ]
     },
     "devops-actions/github-copilot-pr-analysis": {
@@ -6623,26 +6623,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 26115,
+      "run_count": 26132,
       "total_minutes": 25154,
       "seen_run_ids": [
-        50552141043,
-        50552142074,
-        50552142027,
-        50552142083,
-        50552142086,
-        50552142085,
-        50552142118,
-        50551925827,
-        50551468137,
-        50551459731,
-        50551455420,
-        50551455270,
-        50551455309,
-        50551455245,
-        50551455279,
-        50551455299,
-        50551455341,
         50551455371,
         50551455282,
         50551455259,
@@ -6825,7 +6808,24 @@
         50560077565,
         50567969085,
         50573725211,
-        50585871477
+        50585871477,
+        50595520903,
+        50595513705,
+        50595509419,
+        50595509454,
+        50595509571,
+        50595509453,
+        50595509573,
+        50595509572,
+        50595509930,
+        50595509574,
+        50595509403,
+        50595509579,
+        50595510029,
+        50595503678,
+        50594924956,
+        50594925165,
+        50594925140
       ]
     },
     "rajbos-actions/github-show-actions": {
