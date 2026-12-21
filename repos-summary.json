@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-21T04:46:36Z",
+  "last_updated": "2026-12-21T05:01:55Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 16704,
+      "run_count": 16705,
       "total_minutes": 1651,
       "seen_run_ids": [
-        50430710448,
         50432020964,
         50433543781,
         50435040913,
@@ -206,7 +205,8 @@
         50725068342,
         50727128974,
         50728686745,
-        50730348523
+        50730348523,
+        50732066879
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -4120,17 +4120,9 @@
     "devops-actions/.github": {
       "full_name": "devops-actions/.github",
       "html_url": "https://github.com/devops-actions/.github",
-      "run_count": 459,
-      "total_minutes": 82,
+      "run_count": 467,
+      "total_minutes": 85,
       "seen_run_ids": [
-        39193541917,
-        39193541920,
-        39193540377,
-        39193540342,
-        39193540341,
-        39193540356,
-        39193537848,
-        41797299458,
         41797299523,
         41797298550,
         41797298184,
@@ -4322,7 +4314,15 @@
         49295497468,
         49295495517,
         49295490078,
-        49294920283
+        49294920283,
+        50731008465,
+        50731008989,
+        50730957421,
+        50730957356,
+        50730957380,
+        50730957446,
+        50730955076,
+        50730619499
       ]
     },
     "UnclesTavern/CopilotAdventures": {

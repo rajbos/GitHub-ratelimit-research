@@ -1,0 +1,153 @@
+{
+  "since": "2026-12-21T04:44:36Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "private-81134e8a5da1",
+      "id": 50731719895,
+      "name": "workflow-94b7f78ed2b1",
+      "workflow_id": "94b7f78ed2b1",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-21T04:58:04Z",
+      "updated_at": "2026-12-21T05:02:10Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "devops-actions/.github",
+      "id": 50732171576,
+      "name": "github_actions in /. - Update #1805755447",
+      "workflow_id": 110452565,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-21T05:01:58Z",
+      "updated_at": "2026-12-21T05:02:07Z",
+      "html_url": "https://github.com/devops-actions/.github/actions/runs/50732171576",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "devops-actions/.github",
+      "id": 50731008465,
+      "name": "Push on main",
+      "workflow_id": 243677150,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-21T04:51:39Z",
+      "updated_at": "2026-12-21T04:52:29Z",
+      "html_url": "https://github.com/devops-actions/.github/actions/runs/50731008465",
+      "actor_login": "automating-github-devops-actions[bot]"
+    },
+    {
+      "repo": "devops-actions/.github",
+      "id": 50731008989,
+      "name": "Submit Actions Dependencies",
+      "workflow_id": 213557047,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-21T04:51:39Z",
+      "updated_at": "2026-12-21T04:52:37Z",
+      "html_url": "https://github.com/devops-actions/.github/actions/runs/50731008989",
+      "actor_login": "automating-github-devops-actions[bot]"
+    },
+    {
+      "repo": "devops-actions/.github",
+      "id": 50730957421,
+      "name": "Dependency review",
+      "workflow_id": 50262264,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-21T04:51:11Z",
+      "updated_at": "2026-12-21T04:51:33Z",
+      "html_url": "https://github.com/devops-actions/.github/actions/runs/50730957421",
+      "actor_login": "automating-github-devops-actions[bot]"
+    },
+    {
+      "repo": "devops-actions/.github",
+      "id": 50730957356,
+      "name": "Validate Action Examples",
+      "workflow_id": 236261939,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-21T04:51:11Z",
+      "updated_at": "2026-12-21T04:51:27Z",
+      "html_url": "https://github.com/devops-actions/.github/actions/runs/50730957356",
+      "actor_login": "automating-github-devops-actions[bot]"
+    },
+    {
+      "repo": "devops-actions/.github",
+      "id": 50730957380,
+      "name": "Approve Dependabot PR's",
+      "workflow_id": 50025287,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-21T04:51:11Z",
+      "updated_at": "2026-12-21T04:51:54Z",
+      "html_url": "https://github.com/devops-actions/.github/actions/runs/50730957380",
+      "actor_login": "automating-github-devops-actions[bot]"
+    },
+    {
+      "repo": "devops-actions/.github",
+      "id": 50730957446,
+      "name": "Run Actionlint",
+      "workflow_id": 59296185,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-21T04:51:11Z",
+      "updated_at": "2026-12-21T04:51:32Z",
+      "html_url": "https://github.com/devops-actions/.github/actions/runs/50730957446",
+      "actor_login": "automating-github-devops-actions[bot]"
+    },
+    {
+      "repo": "devops-actions/.github",
+      "id": 50730955076,
+      "name": "PR #425",
+      "workflow_id": 243677150,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-21T04:51:10Z",
+      "updated_at": "2026-12-21T04:51:59Z",
+      "html_url": "https://github.com/devops-actions/.github/actions/runs/50730955076",
+      "actor_login": "automating-github-devops-actions[bot]"
+    },
+    {
+      "repo": "devops-actions/.github",
+      "id": 50730619499,
+      "name": "OpenSSF Scorecard Monitor",
+      "workflow_id": 51791078,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-21T04:48:11Z",
+      "updated_at": "2026-12-21T04:51:17Z",
+      "html_url": "https://github.com/devops-actions/.github/actions/runs/50730619499",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 50732066879,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-21T05:01:06Z",
+      "updated_at": "2026-12-21T05:01:14Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/50732066879",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 50730348523,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-21T04:45:48Z",
+      "updated_at": "2026-12-21T04:47:18Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/50730348523",
+      "actor_login": "rajbos"
+    }
+  ]
+}
