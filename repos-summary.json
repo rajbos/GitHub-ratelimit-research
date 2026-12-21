@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-21T07:01:47Z",
+  "last_updated": "2026-12-21T07:19:44Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 16712,
+      "run_count": 16713,
       "total_minutes": 1651,
       "seen_run_ids": [
-        50442334281,
         50443655829,
         50445036983,
         50446406315,
@@ -206,7 +205,8 @@
         50739765445,
         50743472604,
         50746552963,
-        50747655264
+        50747655264,
+        50750133375
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -5048,15 +5048,9 @@
     "rajbos/Jarvis": {
       "full_name": "rajbos/Jarvis",
       "html_url": "https://github.com/rajbos/Jarvis",
-      "run_count": 2729,
-      "total_minutes": 2453,
+      "run_count": 2735,
+      "total_minutes": 2458,
       "seen_run_ids": [
-        50471684332,
-        50471607895,
-        50471598620,
-        50471598532,
-        50471598585,
-        50471598612,
         50471594981,
         50471542600,
         50471534238,
@@ -5250,7 +5244,13 @@
         50682848824,
         50692099073,
         50692096888,
-        50714396341
+        50714396341,
+        50748724324,
+        50748520024,
+        50748520073,
+        50748520029,
+        50748520089,
+        50748517647
       ]
     },
     "GH-Action-workshop/rob-skills-hello-github-actions": {
@@ -6623,20 +6623,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 26375,
-      "total_minutes": 25396,
+      "run_count": 26386,
+      "total_minutes": 25406,
       "seen_run_ids": [
-        50676468225,
-        50676468281,
-        50676468240,
-        50676468309,
-        50676468327,
-        50676468311,
-        50676468206,
-        50676465854,
-        50676464136,
-        50679104500,
-        50679094001,
         50679091266,
         50679091297,
         50679091236,
@@ -6825,7 +6814,18 @@
         50742836715,
         50742118918,
         50744512561,
-        50744031808
+        50744031808,
+        50749162467,
+        50748824961,
+        50748825107,
+        50748823668,
+        50748413610,
+        50748410399,
+        50748410319,
+        50748410261,
+        50748410363,
+        50748410314,
+        50748409033
       ]
     },
     "rajbos-actions/github-show-actions": {
