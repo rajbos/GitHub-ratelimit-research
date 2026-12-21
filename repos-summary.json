@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-21T05:01:55Z",
+  "last_updated": "2026-12-21T05:18:33Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 16705,
+      "run_count": 16706,
       "total_minutes": 1651,
       "seen_run_ids": [
-        50432020964,
         50433543781,
         50435040913,
         50436568239,
@@ -206,7 +205,8 @@
         50727128974,
         50728686745,
         50730348523,
-        50732066879
+        50732066879,
+        50734149181
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -1815,14 +1815,9 @@
     "devops-actions/alternative-github-actions-marketplace": {
       "full_name": "devops-actions/alternative-github-actions-marketplace",
       "html_url": "https://github.com/devops-actions/alternative-github-actions-marketplace",
-      "run_count": 958,
-      "total_minutes": 434,
+      "run_count": 963,
+      "total_minutes": 439,
       "seen_run_ids": [
-        45468380074,
-        45468380091,
-        45467023138,
-        45467000959,
-        45467002883,
         45467001767,
         45467001499,
         45467000853,
@@ -2017,7 +2012,12 @@
         49218290476,
         49217997808,
         49217908053,
-        49217881712
+        49217881712,
+        50733985027,
+        50733701277,
+        50733677964,
+        50733647219,
+        50733626124
       ]
     },
     "rajbos/github-fork-updater": {
@@ -7642,8 +7642,8 @@
     "gh-actions-governance/actions-marketplace": {
       "full_name": "gh-actions-governance/actions-marketplace",
       "html_url": "https://github.com/gh-actions-governance/actions-marketplace",
-      "run_count": 59,
-      "total_minutes": 22,
+      "run_count": 60,
+      "total_minutes": 23,
       "seen_run_ids": [
         45089773687,
         45367402345,
@@ -7703,7 +7703,8 @@
         49626399957,
         49787874219,
         49985115813,
-        50228781795
+        50228781795,
+        50733632619
       ]
     },
     "devops-actions/actionlint-testing-repo": {
