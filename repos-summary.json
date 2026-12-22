@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-22T15:01:37Z",
+  "last_updated": "2026-12-22T15:18:01Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 16840,
+      "run_count": 16841,
       "total_minutes": 1663,
       "seen_run_ids": [
-        50625577076,
         50626918743,
         50628423360,
         50630063714,
@@ -206,7 +205,8 @@
         51079702779,
         51082898453,
         51086270661,
-        51089661883
+        51089661883,
+        51093422983
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -1045,10 +1045,9 @@
     "devops-actions/load-runner-info": {
       "full_name": "devops-actions/load-runner-info",
       "html_url": "https://github.com/devops-actions/load-runner-info",
-      "run_count": 446,
+      "run_count": 447,
       "total_minutes": 228,
       "seen_run_ids": [
-        38557681081,
         38557681094,
         38557681107,
         38557682195,
@@ -1247,7 +1246,8 @@
         50542042666,
         50542042910,
         50542528029,
-        51086430358
+        51086430358,
+        51090022467
       ]
     },
     "devops-actions/github-actions-marketplace-news": {
@@ -1461,11 +1461,9 @@
     "devops-actions/github-copilot-pr-analysis": {
       "full_name": "devops-actions/github-copilot-pr-analysis",
       "html_url": "https://github.com/devops-actions/github-copilot-pr-analysis",
-      "run_count": 368,
-      "total_minutes": 149,
+      "run_count": 370,
+      "total_minutes": 151,
       "seen_run_ids": [
-        29274129532,
-        29274128120,
         30304557947,
         30304558012,
         30304558009,
@@ -1663,7 +1661,9 @@
         50831425583,
         50831273324,
         50831272912,
-        50872366414
+        50872366414,
+        51092626837,
+        51092626832
       ]
     },
     "actions-marketplace-validations/jessehouwing_actions-semver-checker": {
