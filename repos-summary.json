@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-24T18:31:21Z",
+  "last_updated": "2026-12-24T18:46:25Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17044,
+      "run_count": 17045,
       "total_minutes": 1672,
       "seen_run_ids": [
-        51107244331,
         51110272272,
         51113655788,
         51117026053,
@@ -206,7 +205,8 @@
         51637254513,
         51639651435,
         51642253137,
-        51644261142
+        51644261142,
+        51646536044
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -4120,11 +4120,9 @@
     "devops-actions/.github": {
       "full_name": "devops-actions/.github",
       "html_url": "https://github.com/devops-actions/.github",
-      "run_count": 495,
-      "total_minutes": 93,
+      "run_count": 497,
+      "total_minutes": 94,
       "seen_run_ids": [
-        44264765548,
-        44264765420,
         44264766124,
         44264766034,
         44264765468,
@@ -4322,7 +4320,9 @@
         51640792208,
         51640792359,
         51640787994,
-        51640246089
+        51640246089,
+        51646074516,
+        51646074744
       ]
     },
     "UnclesTavern/CopilotAdventures": {
@@ -5986,8 +5986,8 @@
     "devops-actions/load-dependents-count": {
       "full_name": "devops-actions/load-dependents-count",
       "html_url": "https://github.com/devops-actions/load-dependents-count",
-      "run_count": 164,
-      "total_minutes": 96,
+      "run_count": 169,
+      "total_minutes": 97,
       "seen_run_ids": [
         23757011128,
         23763827226,
@@ -6152,7 +6152,12 @@
         51640786269,
         51640781510,
         51640777233,
-        51640777289
+        51640777289,
+        51646029242,
+        51646029201,
+        51646028588,
+        51646028406,
+        51646026097
       ]
     },
     "rajbos/create-github-app-from-manifest": {
