@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-24T16:46:28Z",
+  "last_updated": "2026-12-24T17:01:49Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17037,
+      "run_count": 17038,
       "total_minutes": 1672,
       "seen_run_ids": [
-        51082898453,
         51086270661,
         51089661883,
         51093422983,
@@ -206,7 +205,8 @@
         51620293650,
         51622909325,
         51625258832,
-        51627692177
+        51627692177,
+        51630118089
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -4120,19 +4120,9 @@
     "devops-actions/.github": {
       "full_name": "devops-actions/.github",
       "html_url": "https://github.com/devops-actions/.github",
-      "run_count": 479,
-      "total_minutes": 89,
+      "run_count": 489,
+      "total_minutes": 93,
       "seen_run_ids": [
-        42562737423,
-        42562733936,
-        42562734015,
-        42562733852,
-        42562733860,
-        42562731312,
-        42562660826,
-        42567653553,
-        43811738661,
-        44264924977,
         44264924721,
         44264917815,
         44264917936,
@@ -4322,7 +4312,17 @@
         51624146643,
         51624146549,
         51624141728,
-        51623912691
+        51623912691,
+        51630210386,
+        51630208598,
+        51630135414,
+        51630135514,
+        51630135437,
+        51630135541,
+        51630131358,
+        51629631674,
+        51629631896,
+        51629630465
       ]
     },
     "UnclesTavern/CopilotAdventures": {
@@ -8141,8 +8141,8 @@
     "devex-metrics/copilot-hidden-costs": {
       "full_name": "devex-metrics/copilot-hidden-costs",
       "html_url": "https://github.com/devex-metrics/copilot-hidden-costs",
-      "run_count": 41,
-      "total_minutes": 4,
+      "run_count": 53,
+      "total_minutes": 6,
       "seen_run_ids": [
         51625200011,
         51625200187,
@@ -8184,7 +8184,19 @@
         51625858243,
         51625852576,
         51625852688,
-        51625848029
+        51625848029,
+        51629781146,
+        51629781228,
+        51629781127,
+        51629780235,
+        51629778019,
+        51629778055,
+        51628917054,
+        51628915841,
+        51628916778,
+        51628916971,
+        51628914632,
+        51628914430
       ]
     }
   }
