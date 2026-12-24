@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-24T18:01:58Z",
+  "last_updated": "2026-12-24T18:18:29Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17042,
+      "run_count": 17043,
       "total_minutes": 1672,
       "seen_run_ids": [
-        51099921925,
         51103413699,
         51107244331,
         51110272272,
@@ -206,7 +205,8 @@
         51632498077,
         51634923400,
         51637254513,
-        51639651435
+        51639651435,
+        51642253137
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -4120,15 +4120,9 @@
     "devops-actions/.github": {
       "full_name": "devops-actions/.github",
       "html_url": "https://github.com/devops-actions/.github",
-      "run_count": 489,
+      "run_count": 495,
       "total_minutes": 93,
       "seen_run_ids": [
-        44264924721,
-        44264917815,
-        44264917936,
-        44264917796,
-        44264917661,
-        44264913695,
         44264765548,
         44264765420,
         44264766124,
@@ -4322,7 +4316,13 @@
         51630131358,
         51629631674,
         51629631896,
-        51629630465
+        51629630465,
+        51640792210,
+        51640792287,
+        51640792208,
+        51640792359,
+        51640787994,
+        51640246089
       ]
     },
     "UnclesTavern/CopilotAdventures": {
@@ -5986,8 +5986,8 @@
     "devops-actions/load-dependents-count": {
       "full_name": "devops-actions/load-dependents-count",
       "html_url": "https://github.com/devops-actions/load-dependents-count",
-      "run_count": 153,
-      "total_minutes": 94,
+      "run_count": 164,
+      "total_minutes": 96,
       "seen_run_ids": [
         23757011128,
         23763827226,
@@ -6141,7 +6141,18 @@
         49648705458,
         49648705607,
         49648704624,
-        49648704843
+        49648704843,
+        51640813354,
+        51640785785,
+        51640786194,
+        51640786170,
+        51640785771,
+        51640786159,
+        51640786177,
+        51640786269,
+        51640781510,
+        51640777233,
+        51640777289
       ]
     },
     "rajbos/create-github-app-from-manifest": {
