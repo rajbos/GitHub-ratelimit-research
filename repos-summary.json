@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-24T16:31:14Z",
+  "last_updated": "2026-12-24T16:46:28Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17036,
+      "run_count": 17037,
       "total_minutes": 1672,
       "seen_run_ids": [
-        51079702779,
         51082898453,
         51086270661,
         51089661883,
@@ -206,7 +205,8 @@
         51617790193,
         51620293650,
         51622909325,
-        51625258832
+        51625258832,
+        51627692177
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -645,16 +645,9 @@
     "devops-actions/load-available-actions": {
       "full_name": "devops-actions/load-available-actions",
       "html_url": "https://github.com/devops-actions/load-available-actions",
-      "run_count": 480,
-      "total_minutes": 334,
+      "run_count": 487,
+      "total_minutes": 337,
       "seen_run_ids": [
-        43826008701,
-        43826008848,
-        43826009433,
-        43826009345,
-        43826009312,
-        43826009382,
-        43826009525,
         43826009064,
         43825968816,
         43825969072,
@@ -847,7 +840,14 @@
         51624003063,
         51623998688,
         51623998747,
-        51623998300
+        51623998300,
+        51626149808,
+        51626149786,
+        51626149777,
+        51626149758,
+        51626149208,
+        51626149229,
+        51626149096
       ]
     },
     "rajbos/GHAzDo-widget": {
@@ -8141,8 +8141,8 @@
     "devex-metrics/copilot-hidden-costs": {
       "full_name": "devex-metrics/copilot-hidden-costs",
       "html_url": "https://github.com/devex-metrics/copilot-hidden-costs",
-      "run_count": 31,
-      "total_minutes": 3,
+      "run_count": 41,
+      "total_minutes": 4,
       "seen_run_ids": [
         51625200011,
         51625200187,
@@ -8174,7 +8174,17 @@
         51624347320,
         51624341262,
         51624341501,
-        51624336845
+        51624336845,
+        51625859619,
+        51625859397,
+        51625859342,
+        51625859435,
+        51625859429,
+        51625858420,
+        51625858243,
+        51625852576,
+        51625852688,
+        51625848029
       ]
     }
   }
