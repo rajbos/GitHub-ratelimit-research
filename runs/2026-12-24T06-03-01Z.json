@@ -1,0 +1,57 @@
+{
+  "since": "2026-12-24T05:44:14Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "private-19340b65bd27",
+      "id": 51521240595,
+      "name": "workflow-f75910ac039f",
+      "workflow_id": "f75910ac039f",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-24T05:51:02Z",
+      "updated_at": "2026-12-24T05:52:41Z",
+      "html_url": null,
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "gh-actions-governance/actions-marketplace",
+      "id": 51521157177,
+      "name": "Get available action data",
+      "workflow_id": 10263440,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-24T05:50:28Z",
+      "updated_at": "2026-12-24T05:51:25Z",
+      "html_url": "https://github.com/gh-actions-governance/actions-marketplace/actions/runs/51521157177",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 51522866189,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-24T06:02:12Z",
+      "updated_at": "2026-12-24T06:02:21Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/51522866189",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 51520471371,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-24T05:45:42Z",
+      "updated_at": "2026-12-24T05:46:56Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/51520471371",
+      "actor_login": "rajbos"
+    }
+  ]
+}
