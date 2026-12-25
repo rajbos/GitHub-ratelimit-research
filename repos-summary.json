@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-25T05:16:43Z",
+  "last_updated": "2026-12-25T05:31:32Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17086,
+      "run_count": 17087,
       "total_minutes": 1672,
       "seen_run_ids": [
-        51233546318,
         51236248841,
         51238344606,
         51240646565,
@@ -206,7 +205,8 @@
         51724988790,
         51726744097,
         51728589993,
-        51730518577
+        51730518577,
+        51732363813
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -6644,10 +6644,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 27740,
-      "total_minutes": 26682,
+      "run_count": 27741,
+      "total_minutes": 26683,
       "seen_run_ids": [
-        51062038404,
         51062038485,
         51062038506,
         51062038597,
@@ -6846,7 +6845,8 @@
         51581001428,
         51685785237,
         51706024359,
-        51714196194
+        51714196194,
+        51731846645
       ]
     },
     "rajbos-actions/github-show-actions": {
@@ -8161,7 +8161,7 @@
     "devex-metrics/copilot-hidden-costs": {
       "full_name": "devex-metrics/copilot-hidden-costs",
       "html_url": "https://github.com/devex-metrics/copilot-hidden-costs",
-      "run_count": 68,
+      "run_count": 69,
       "total_minutes": 8,
       "seen_run_ids": [
         51625200011,
@@ -8231,7 +8231,8 @@
         51649809452,
         51649804334,
         51649804028,
-        51649800239
+        51649800239,
+        51732434582
       ]
     }
   }
