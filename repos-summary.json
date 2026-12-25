@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-25T17:31:33Z",
+  "last_updated": "2026-12-25T17:46:28Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17135,
+      "run_count": 17136,
       "total_minutes": 1672,
       "seen_run_ids": [
-        51366300736,
         51369524142,
         51372716811,
         51376033198,
@@ -206,7 +205,8 @@
         51816714942,
         51818538829,
         51820399974,
-        51822243146
+        51822243146,
+        51824051242
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -645,10 +645,9 @@
     "devops-actions/load-available-actions": {
       "full_name": "devops-actions/load-available-actions",
       "html_url": "https://github.com/devops-actions/load-available-actions",
-      "run_count": 568,
-      "total_minutes": 440,
+      "run_count": 569,
+      "total_minutes": 441,
       "seen_run_ids": [
-        44477699868,
         44477697203,
         44477696702,
         44477696708,
@@ -847,7 +846,8 @@
         51664387182,
         51664387286,
         51664386694,
-        51664386735
+        51664386735,
+        51823410283
       ]
     },
     "rajbos/GHAzDo-widget": {
@@ -8162,7 +8162,7 @@
     "devex-metrics/copilot-hidden-costs": {
       "full_name": "devex-metrics/copilot-hidden-costs",
       "html_url": "https://github.com/devex-metrics/copilot-hidden-costs",
-      "run_count": 71,
+      "run_count": 80,
       "total_minutes": 11,
       "seen_run_ids": [
         51625200011,
@@ -8235,7 +8235,16 @@
         51649800239,
         51732434582,
         51779540205,
-        51779123169
+        51779123169,
+        51824108323,
+        51824108294,
+        51824108218,
+        51824107571,
+        51824108253,
+        51824107564,
+        51824105315,
+        51824104900,
+        51824101282
       ]
     }
   }
