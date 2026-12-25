@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-25T17:46:28Z",
+  "last_updated": "2026-12-25T18:01:49Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17136,
+      "run_count": 17137,
       "total_minutes": 1672,
       "seen_run_ids": [
-        51369524142,
         51372716811,
         51376033198,
         51379500538,
@@ -206,7 +205,8 @@
         51818538829,
         51820399974,
         51822243146,
-        51824051242
+        51824051242,
+        51825908046
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -645,10 +645,9 @@
     "devops-actions/load-available-actions": {
       "full_name": "devops-actions/load-available-actions",
       "html_url": "https://github.com/devops-actions/load-available-actions",
-      "run_count": 569,
-      "total_minutes": 441,
+      "run_count": 570,
+      "total_minutes": 442,
       "seen_run_ids": [
-        44477697203,
         44477696702,
         44477696708,
         44477697209,
@@ -847,7 +846,8 @@
         51664387286,
         51664386694,
         51664386735,
-        51823410283
+        51823410283,
+        51824946261
       ]
     },
     "rajbos/GHAzDo-widget": {
@@ -4120,20 +4120,9 @@
     "devops-actions/.github": {
       "full_name": "devops-actions/.github",
       "html_url": "https://github.com/devops-actions/.github",
-      "run_count": 517,
-      "total_minutes": 101,
+      "run_count": 528,
+      "total_minutes": 108,
       "seen_run_ids": [
-        44485035976,
-        44485005643,
-        44485005090,
-        44485005644,
-        44485005614,
-        44484828512,
-        44484828693,
-        44484828451,
-        44484828494,
-        44484824736,
-        44516862140,
         44516861052,
         44516802097,
         44516802198,
@@ -4322,7 +4311,18 @@
         51662576734,
         51662576745,
         51662576685,
-        51662570747
+        51662570747,
+        51825027936,
+        51825027477,
+        51824982268,
+        51824982165,
+        51824982255,
+        51824982127,
+        51824979865,
+        51824509192,
+        51824509851,
+        51824509817,
+        51824509808
       ]
     },
     "UnclesTavern/CopilotAdventures": {
@@ -8162,8 +8162,8 @@
     "devex-metrics/copilot-hidden-costs": {
       "full_name": "devex-metrics/copilot-hidden-costs",
       "html_url": "https://github.com/devex-metrics/copilot-hidden-costs",
-      "run_count": 80,
-      "total_minutes": 11,
+      "run_count": 103,
+      "total_minutes": 14,
       "seen_run_ids": [
         51625200011,
         51625200187,
@@ -8244,7 +8244,30 @@
         51824107564,
         51824105315,
         51824104900,
-        51824101282
+        51824101282,
+        51825963915,
+        51825874332,
+        51825873803,
+        51825874256,
+        51825873804,
+        51825874387,
+        51825873767,
+        51825873975,
+        51825543052,
+        51825543014,
+        51825542588,
+        51825542500,
+        51825543041,
+        51825542986,
+        51825538028,
+        51825537892,
+        51825534373,
+        51824728357,
+        51824727944,
+        51824728446,
+        51824728404,
+        51824726874,
+        51824727062
       ]
     }
   }
