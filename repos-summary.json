@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-25T11:31:23Z",
+  "last_updated": "2026-12-25T11:46:49Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17111,
+      "run_count": 17112,
       "total_minutes": 1672,
       "seen_run_ids": [
-        51295803334,
         51298483519,
         51301335912,
         51304200085,
@@ -206,7 +205,8 @@
         51772719598,
         51774471567,
         51776344296,
-        51778161672
+        51778161672,
+        51780000901
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -8162,8 +8162,8 @@
     "devex-metrics/copilot-hidden-costs": {
       "full_name": "devex-metrics/copilot-hidden-costs",
       "html_url": "https://github.com/devex-metrics/copilot-hidden-costs",
-      "run_count": 69,
-      "total_minutes": 8,
+      "run_count": 71,
+      "total_minutes": 11,
       "seen_run_ids": [
         51625200011,
         51625200187,
@@ -8233,7 +8233,9 @@
         51649804334,
         51649804028,
         51649800239,
-        51732434582
+        51732434582,
+        51779540205,
+        51779123169
       ]
     }
   }
