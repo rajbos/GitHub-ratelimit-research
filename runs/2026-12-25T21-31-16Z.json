@@ -1,0 +1,57 @@
+{
+  "since": "2026-12-25T21:14:21Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 51850862762,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-25T21:30:43Z",
+      "updated_at": "2026-12-25T21:30:49Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/51850862762",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 51849094955,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-25T21:15:34Z",
+      "updated_at": "2026-12-25T21:17:09Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/51849094955",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "devex-metrics/devex-metrics",
+      "id": 51849969687,
+      "name": "npm_and_yarn in /.github/workflows/dependencies/playwright - Update #1824330764",
+      "workflow_id": 259184725,
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-25T21:22:59Z",
+      "updated_at": "2026-12-25T21:23:59Z",
+      "html_url": "https://github.com/devex-metrics/devex-metrics/actions/runs/51849969687",
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "devex-metrics/devex-metrics",
+      "id": 51849860147,
+      "name": "github_actions in /. - Update #1824326536",
+      "workflow_id": 259184725,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-25T21:22:03Z",
+      "updated_at": "2026-12-25T21:22:53Z",
+      "html_url": "https://github.com/devex-metrics/devex-metrics/actions/runs/51849860147",
+      "actor_login": "dependabot[bot]"
+    }
+  ]
+}
