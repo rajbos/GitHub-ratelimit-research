@@ -1,0 +1,81 @@
+{
+  "since": "2026-12-26T12:29:30Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 51949279120,
+      "name": "AI description generation",
+      "workflow_id": 323640583,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-26T12:42:12Z",
+      "updated_at": "2026-12-26T12:42:19Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/51949279120",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 51949226652,
+      "name": "Running Copilot Code Review",
+      "workflow_id": 337139897,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-26T12:41:43Z",
+      "updated_at": "2026-12-26T12:46:16Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/51949226652",
+      "actor_login": "Copilot"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 51948595931,
+      "name": "Update Mirrors",
+      "workflow_id": 220063788,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-26T12:35:55Z",
+      "updated_at": "2026-12-26T12:44:23Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/51948595931",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 51948149360,
+      "name": "Running Copilot Code Review",
+      "workflow_id": 337139897,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-26T12:31:55Z",
+      "updated_at": "2026-12-26T12:36:07Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/51948149360",
+      "actor_login": "Copilot"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 51949662735,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-26T12:45:43Z",
+      "updated_at": "2026-12-26T12:45:50Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/51949662735",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 51948020187,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-26T12:30:49Z",
+      "updated_at": "2026-12-26T12:32:07Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/51948020187",
+      "actor_login": "rajbos"
+    }
+  ]
+}
