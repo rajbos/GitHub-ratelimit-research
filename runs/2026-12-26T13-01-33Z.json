@@ -1,0 +1,69 @@
+{
+  "since": "2026-12-26T12:44:26Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 51950775602,
+      "name": "Running Copilot Code Review",
+      "workflow_id": 337139897,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-26T12:55:56Z",
+      "updated_at": "2026-12-26T12:59:22Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/51950775602",
+      "actor_login": "Copilot"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 51950583680,
+      "name": "Get repo info",
+      "workflow_id": 215184281,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-26T12:54:09Z",
+      "updated_at": "2026-12-26T12:54:17Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/51950583680",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 51950240223,
+      "name": "Running Copilot Code Review",
+      "workflow_id": 337139897,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-26T12:50:58Z",
+      "updated_at": "2026-12-26T12:54:46Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/51950240223",
+      "actor_login": "Copilot"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 51951306437,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-26T13:00:49Z",
+      "updated_at": "2026-12-26T13:00:57Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/51951306437",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 51949662735,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-26T12:45:43Z",
+      "updated_at": "2026-12-26T12:47:03Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/51949662735",
+      "actor_login": "rajbos"
+    }
+  ]
+}
