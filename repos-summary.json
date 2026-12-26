@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-26T20:16:17Z",
+  "last_updated": "2026-12-26T20:31:30Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17241,
+      "run_count": 17242,
       "total_minutes": 1682,
       "seen_run_ids": [
-        51639651435,
         51642253137,
         51644261142,
         51646536044,
@@ -206,7 +205,8 @@
         51997410284,
         51999185138,
         52000914747,
-        52002715134
+        52002715134,
+        52004504967
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -6693,10 +6693,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 29030,
+      "run_count": 29031,
       "total_minutes": 28031,
       "seen_run_ids": [
-        51980847426,
         51979522181,
         51979421279,
         51979411695,
@@ -6895,7 +6894,8 @@
         52002617434,
         52002617446,
         52002610538,
-        52002388735
+        52002388735,
+        52003990252
       ]
     },
     "rajbos-actions/github-show-actions": {
@@ -8225,25 +8225,9 @@
     "devex-metrics/copilot-hidden-costs": {
       "full_name": "devex-metrics/copilot-hidden-costs",
       "html_url": "https://github.com/devex-metrics/copilot-hidden-costs",
-      "run_count": 264,
-      "total_minutes": 26,
+      "run_count": 280,
+      "total_minutes": 30,
       "seen_run_ids": [
-        51649809452,
-        51649804334,
-        51649804028,
-        51649800239,
-        51732434582,
-        51779540205,
-        51779123169,
-        51824108323,
-        51824108294,
-        51824108218,
-        51824107571,
-        51824108253,
-        51824107564,
-        51824105315,
-        51824104900,
-        51824101282,
         51825963915,
         51825874332,
         51825873803,
@@ -8427,7 +8411,23 @@
         51984405800,
         51984403810,
         51984403801,
-        51984400973
+        51984400973,
+        52004508681,
+        52004469447,
+        52004415943,
+        52004415940,
+        52004416068,
+        52004415025,
+        52004415345,
+        52004415525,
+        52004414857,
+        52004242958,
+        52004242970,
+        52004242979,
+        52004242274,
+        52004241941,
+        52004242262,
+        52004241939
       ]
     }
   }
