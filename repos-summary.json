@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-26T13:01:33Z",
+  "last_updated": "2026-12-26T13:16:10Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17212,
+      "run_count": 17213,
       "total_minutes": 1674,
       "seen_run_ids": [
-        51568531447,
         51570930953,
         51573407289,
         51575808844,
@@ -206,7 +205,8 @@
         51946622979,
         51948020187,
         51949662735,
-        51951306437
+        51951306437,
+        51952978429
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,20 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1330,
-      "total_minutes": 1297,
+      "run_count": 1341,
+      "total_minutes": 1302,
       "seen_run_ids": [
-        48874565149,
-        48874565310,
-        48874565212,
-        48874565312,
-        48874523564,
-        48874523222,
-        48874522981,
-        48874523204,
-        48874523285,
-        48874523104,
-        48874523126,
         48873630881,
         48876884428,
         48878686300,
@@ -622,7 +611,18 @@
         51948149360,
         51950775602,
         51950583680,
-        51950240223
+        51950240223,
+        51952864373,
+        51952847850,
+        51952847778,
+        51952847822,
+        51952304516,
+        51951530302,
+        51951517537,
+        51951517463,
+        51951517510,
+        51951517503,
+        51951514820
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -6200,15 +6200,9 @@
     "devops-actions/azure-appservice-settings": {
       "full_name": "devops-actions/azure-appservice-settings",
       "html_url": "https://github.com/devops-actions/azure-appservice-settings",
-      "run_count": 267,
-      "total_minutes": 25,
+      "run_count": 273,
+      "total_minutes": 27,
       "seen_run_ids": [
-        26343375637,
-        26343375651,
-        26356519615,
-        26356464177,
-        26356451916,
-        26356451948,
         26356451928,
         26356451950,
         26356451957,
@@ -6402,7 +6396,13 @@
         51942825123,
         51942825162,
         51942824212,
-        51942824806
+        51942824806,
+        51952442203,
+        51952442226,
+        51952442121,
+        51952442229,
+        51952441011,
+        51952442271
       ]
     },
     "rajbos/demo-actions": {
@@ -6644,23 +6644,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 28027,
-      "total_minutes": 26850,
+      "run_count": 28041,
+      "total_minutes": 26851,
       "seen_run_ids": [
-        51936393516,
-        51936284841,
-        51936281468,
-        51936281447,
-        51936281514,
-        51936281464,
-        51936281449,
-        51936281553,
-        51936281530,
-        51936281504,
-        51936281474,
-        51936281588,
-        51936281522,
-        51936281585,
         51936281455,
         51936273946,
         51936275290,
@@ -6846,7 +6832,21 @@
         51943448053,
         51943447018,
         51944992261,
-        51944918887
+        51944918887,
+        51952930609,
+        51952862522,
+        51952854174,
+        51952850910,
+        51952850302,
+        51952850318,
+        51952850370,
+        51952850314,
+        51952850377,
+        51952850345,
+        51952850344,
+        51952850352,
+        51952850317,
+        51952844711
       ]
     },
     "rajbos-actions/github-show-actions": {
