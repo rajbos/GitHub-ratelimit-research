@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-26T11:01:43Z",
+  "last_updated": "2026-12-26T11:16:28Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17204,
+      "run_count": 17205,
       "total_minutes": 1674,
       "seen_run_ids": [
-        51548540033,
         51550992251,
         51553630302,
         51556075766,
@@ -206,7 +205,8 @@
         51933319962,
         51934975805,
         51936586261,
-        51938162875
+        51938162875,
+        51939814385
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -645,17 +645,9 @@
     "devops-actions/load-available-actions": {
       "full_name": "devops-actions/load-available-actions",
       "html_url": "https://github.com/devops-actions/load-available-actions",
-      "run_count": 647,
-      "total_minutes": 498,
+      "run_count": 655,
+      "total_minutes": 500,
       "seen_run_ids": [
-        45472228429,
-        45472229068,
-        45472217729,
-        45472218608,
-        45472218136,
-        45600188632,
-        45600188721,
-        45600188191,
         45600188230,
         45600188813,
         45600187784,
@@ -847,7 +839,15 @@
         51937182894,
         51937183299,
         51937183176,
-        51937182679
+        51937182679,
+        51939756119,
+        51939756046,
+        51939756528,
+        51939756524,
+        51939756845,
+        51939756513,
+        51939755954,
+        51939755067
       ]
     },
     "rajbos/GHAzDo-widget": {
@@ -1045,21 +1045,9 @@
     "devops-actions/load-runner-info": {
       "full_name": "devops-actions/load-runner-info",
       "html_url": "https://github.com/devops-actions/load-runner-info",
-      "run_count": 488,
-      "total_minutes": 243,
+      "run_count": 500,
+      "total_minutes": 245,
       "seen_run_ids": [
-        44352800134,
-        44352802327,
-        44352802299,
-        44355658507,
-        44355310069,
-        44355310168,
-        44355309814,
-        44355309710,
-        44355309752,
-        44354713828,
-        44354632262,
-        44354628641,
         44354629335,
         44354629788,
         44354629380,
@@ -1247,7 +1235,19 @@
         51934123425,
         51934122548,
         51934123394,
-        51934123426
+        51934123426,
+        51939661841,
+        51939661536,
+        51939661902,
+        51939661839,
+        51939661858,
+        51939661855,
+        51939661879,
+        51939661539,
+        51939659083,
+        51939655114,
+        51939655054,
+        51939654893
       ]
     },
     "devops-actions/github-actions-marketplace-news": {
@@ -1815,14 +1815,9 @@
     "devops-actions/alternative-github-actions-marketplace": {
       "full_name": "devops-actions/alternative-github-actions-marketplace",
       "html_url": "https://github.com/devops-actions/alternative-github-actions-marketplace",
-      "run_count": 974,
-      "total_minutes": 445,
+      "run_count": 979,
+      "total_minutes": 448,
       "seen_run_ids": [
-        45473011590,
-        45473009012,
-        45473009622,
-        45471951206,
-        45471924535,
         45471925545,
         45471925066,
         45471926123,
@@ -2017,7 +2012,12 @@
         51937511331,
         51937509896,
         51937504435,
-        51937504371
+        51937504371,
+        51939137366,
+        51939137402,
+        51939137360,
+        51939136685,
+        51939137358
       ]
     },
     "rajbos/github-fork-updater": {
@@ -6644,37 +6644,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 27871,
-      "total_minutes": 26734,
+      "run_count": 27899,
+      "total_minutes": 26762,
       "seen_run_ids": [
-        51285543527,
-        51326363949,
-        51324827926,
-        51324819982,
-        51324819980,
-        51324820014,
-        51324819924,
-        51324820149,
-        51324820029,
-        51324820063,
-        51324819967,
-        51324819858,
-        51324819888,
-        51324797778,
-        51324794658,
-        51572358244,
-        51572354421,
-        51572353207,
-        51572353033,
-        51572353095,
-        51572351809,
-        51572351784,
-        51572351782,
-        51572351712,
-        51572351769,
-        51572351678,
-        51572351695,
-        51572351615,
         51572338624,
         51575476108,
         51575473051,
@@ -6846,7 +6818,35 @@
         51937420890,
         51937339020,
         51937014676,
-        51936757150
+        51936757150,
+        51939636208,
+        51939051664,
+        51939021668,
+        51939021689,
+        51939021685,
+        51939021741,
+        51939021632,
+        51939021737,
+        51939021731,
+        51938596863,
+        51938592294,
+        51938592281,
+        51938592292,
+        51938592321,
+        51938592304,
+        51938592286,
+        51938592271,
+        51938592332,
+        51938592267,
+        51938590820,
+        51938537701,
+        51938415622,
+        51938414437,
+        51938414492,
+        51938414491,
+        51938414479,
+        51938414530,
+        51938412566
       ]
     },
     "rajbos-actions/github-show-actions": {
@@ -8162,8 +8162,8 @@
     "devex-metrics/copilot-hidden-costs": {
       "full_name": "devex-metrics/copilot-hidden-costs",
       "html_url": "https://github.com/devex-metrics/copilot-hidden-costs",
-      "run_count": 104,
-      "total_minutes": 14,
+      "run_count": 106,
+      "total_minutes": 17,
       "seen_run_ids": [
         51625200011,
         51625200187,
@@ -8268,7 +8268,9 @@
         51824728404,
         51824726874,
         51824727062,
-        51916905011
+        51916905011,
+        51939084627,
+        51938730005
       ]
     }
   }
