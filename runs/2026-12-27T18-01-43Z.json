@@ -1,0 +1,141 @@
+{
+  "since": "2026-12-27T17:44:30Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "private-91998fcff7f7",
+      "id": 52148447429,
+      "name": "workflow-1ed6099c5b68",
+      "workflow_id": "1ed6099c5b68",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-27T17:55:48Z",
+      "updated_at": "2026-12-27T17:58:39Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-91998fcff7f7",
+      "id": 52148425722,
+      "name": "workflow-0a377bf14981",
+      "workflow_id": "0a377bf14981",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-27T17:55:37Z",
+      "updated_at": "2026-12-27T18:01:24Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-91998fcff7f7",
+      "id": 52148422970,
+      "name": "workflow-eb3665edbfe6",
+      "workflow_id": "eb3665edbfe6",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-27T17:55:36Z",
+      "updated_at": "2026-12-27T17:58:26Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 52147609567,
+      "name": "Running Copilot Code Review",
+      "workflow_id": 337139897,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-27T17:48:48Z",
+      "updated_at": "2026-12-27T17:59:31Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/52147609567",
+      "actor_login": "Copilot"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 52147594246,
+      "name": "Validate Node Versions",
+      "workflow_id": 217825870,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-27T17:48:40Z",
+      "updated_at": "2026-12-27T17:48:56Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/52147594246",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 52147594236,
+      "name": "Validate workflow PowerShell",
+      "workflow_id": 220484585,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-27T17:48:40Z",
+      "updated_at": "2026-12-27T17:49:16Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/52147594236",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 52147593938,
+      "name": "Validate Blob Token",
+      "workflow_id": 212330229,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-27T17:48:40Z",
+      "updated_at": "2026-12-27T17:49:22Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/52147593938",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 52147593908,
+      "name": "Run Pester tests",
+      "workflow_id": 41583831,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-27T17:48:40Z",
+      "updated_at": "2026-12-27T17:49:28Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/52147593908",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 52147590716,
+      "name": "Run Pester tests",
+      "workflow_id": 41583831,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-27T17:48:38Z",
+      "updated_at": "2026-12-27T17:49:34Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/52147590716",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 52149083149,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-27T18:01:02Z",
+      "updated_at": "2026-12-27T18:01:09Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/52149083149",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 52147234662,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-27T17:45:38Z",
+      "updated_at": "2026-12-27T17:47:12Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/52147234662",
+      "actor_login": "rajbos"
+    }
+  ]
+}
