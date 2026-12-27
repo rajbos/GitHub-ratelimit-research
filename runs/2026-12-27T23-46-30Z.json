@@ -1,0 +1,117 @@
+{
+  "since": "2026-12-27T23:29:31Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 52189616181,
+      "name": "Running Copilot Code Review",
+      "workflow_id": 337139897,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-27T23:41:12Z",
+      "updated_at": "2026-12-27T23:41:26Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/52189616181",
+      "actor_login": "Copilot"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 52189600415,
+      "name": "Validate Node Versions",
+      "workflow_id": 217825870,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-27T23:41:03Z",
+      "updated_at": "2026-12-27T23:41:22Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/52189600415",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 52189600367,
+      "name": "Validate workflow PowerShell",
+      "workflow_id": 220484585,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-27T23:41:03Z",
+      "updated_at": "2026-12-27T23:41:34Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/52189600367",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 52189600396,
+      "name": "Validate Blob Token",
+      "workflow_id": 212330229,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-27T23:41:03Z",
+      "updated_at": "2026-12-27T23:42:11Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/52189600396",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 52189600388,
+      "name": "Run Pester tests",
+      "workflow_id": 41583831,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-27T23:41:03Z",
+      "updated_at": "2026-12-27T23:42:00Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/52189600388",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 52189597493,
+      "name": "Run Pester tests",
+      "workflow_id": 41583831,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-27T23:41:02Z",
+      "updated_at": "2026-12-27T23:41:48Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/52189597493",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 52189033143,
+      "name": "Update Mirrors",
+      "workflow_id": 220063788,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-27T23:35:52Z",
+      "updated_at": "2026-12-27T23:45:40Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/52189033143",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 52190112072,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-27T23:45:38Z",
+      "updated_at": "2026-12-27T23:45:58Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/52190112072",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 52188431336,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-27T23:30:40Z",
+      "updated_at": "2026-12-27T23:32:13Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/52188431336",
+      "actor_login": "rajbos"
+    }
+  ]
+}
