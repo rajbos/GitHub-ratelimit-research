@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-27T09:46:25Z",
+  "last_updated": "2026-12-27T10:01:16Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17294,
+      "run_count": 17295,
       "total_minutes": 1685,
       "seen_run_ids": [
-        51747811374,
         51749782726,
         51751774374,
         51754101103,
@@ -206,7 +205,8 @@
         52085005605,
         52086715565,
         52088411125,
-        52090097342
+        52090097342,
+        52091759813
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -645,17 +645,9 @@
     "devops-actions/load-available-actions": {
       "full_name": "devops-actions/load-available-actions",
       "html_url": "https://github.com/devops-actions/load-available-actions",
-      "run_count": 681,
-      "total_minutes": 550,
+      "run_count": 689,
+      "total_minutes": 552,
       "seen_run_ids": [
-        51626149786,
-        51626149777,
-        51626149758,
-        51626149208,
-        51626149229,
-        51626149096,
-        51647626593,
-        51647602652,
         51647602684,
         51647602705,
         51647602699,
@@ -847,7 +839,15 @@
         52088504242,
         52088502969,
         52088503523,
-        52088503514
+        52088503514,
+        52090889079,
+        52090889084,
+        52090888693,
+        52090888630,
+        52090888725,
+        52090889114,
+        52090889185,
+        52090888150
       ]
     },
     "rajbos/GHAzDo-widget": {
@@ -8225,24 +8225,9 @@
     "devex-metrics/copilot-hidden-costs": {
       "full_name": "devex-metrics/copilot-hidden-costs",
       "html_url": "https://github.com/devex-metrics/copilot-hidden-costs",
-      "run_count": 317,
-      "total_minutes": 32,
+      "run_count": 332,
+      "total_minutes": 35,
       "seen_run_ids": [
-        51954508665,
-        51954508811,
-        51954505991,
-        51954505913,
-        51954502464,
-        51955175060,
-        51954845147,
-        51960972643,
-        51960824843,
-        51960825128,
-        51960825155,
-        51960825123,
-        51960824878,
-        51960823718,
-        51960823737,
         51960569667,
         51960569745,
         51960569742,
@@ -8427,7 +8412,22 @@
         52088800205,
         52088799744,
         52088799562,
-        52088798679
+        52088798679,
+        52091769671,
+        52091730104,
+        52091729994,
+        52091730100,
+        52091729601,
+        52091729184,
+        52091729600,
+        52091729178,
+        52091678294,
+        52091678328,
+        52091677747,
+        52091678331,
+        52091677989,
+        52091677042,
+        52091676704
       ]
     }
   }
