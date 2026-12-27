@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-27T10:31:18Z",
+  "last_updated": "2026-12-27T10:46:25Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17297,
+      "run_count": 17298,
       "total_minutes": 1685,
       "seen_run_ids": [
-        51754101103,
         51755618696,
         51757553655,
         51759491660,
@@ -206,7 +205,8 @@
         52090097342,
         52091759813,
         52093504634,
-        52095204821
+        52095204821,
+        52096907929
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -6693,17 +6693,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 29116,
-      "total_minutes": 28133,
+      "run_count": 29124,
+      "total_minutes": 28138,
       "seen_run_ids": [
-        51991331914,
-        51991325030,
-        51990917518,
-        51993314929,
-        51993302058,
-        51993296335,
-        51993296375,
-        51993296269,
         51993296326,
         51993296322,
         51993296308,
@@ -6895,7 +6887,15 @@
         52092431459,
         52092431532,
         52092426049,
-        52092424572
+        52092424572,
+        52096891376,
+        52096240081,
+        52096238420,
+        52096238409,
+        52096238411,
+        52096238456,
+        52096237686,
+        52096188952
       ]
     },
     "rajbos-actions/github-show-actions": {
