@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-27T11:17:29Z",
+  "last_updated": "2026-12-27T11:31:20Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17300,
+      "run_count": 17301,
       "total_minutes": 1685,
       "seen_run_ids": [
-        51759491660,
         51761505933,
         51763326954,
         51765223530,
@@ -206,7 +205,8 @@
         52095204821,
         52096907929,
         52098546528,
-        52100334392
+        52100334392,
+        52101928468
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,10 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1396,
-      "total_minutes": 1415,
+      "run_count": 1397,
+      "total_minutes": 1417,
       "seen_run_ids": [
-        48960810310,
         48961902250,
         48962967017,
         48964092922,
@@ -622,7 +621,8 @@
         52097799283,
         52097799212,
         52097799258,
-        52099745823
+        52099745823,
+        52100994991
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -8225,10 +8225,9 @@
     "devex-metrics/copilot-hidden-costs": {
       "full_name": "devex-metrics/copilot-hidden-costs",
       "html_url": "https://github.com/devex-metrics/copilot-hidden-costs",
-      "run_count": 335,
+      "run_count": 336,
       "total_minutes": 35,
       "seen_run_ids": [
-        51960569864,
         51960569229,
         51960569247,
         51960566749,
@@ -8427,7 +8426,8 @@
         52091676704,
         52091909772,
         52098024629,
-        52100206680
+        52100206680,
+        52100789754
       ]
     }
   }
