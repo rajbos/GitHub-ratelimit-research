@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-27T10:01:16Z",
+  "last_updated": "2026-12-27T10:16:29Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17295,
+      "run_count": 17296,
       "total_minutes": 1685,
       "seen_run_ids": [
-        51749782726,
         51751774374,
         51754101103,
         51755618696,
@@ -206,7 +205,8 @@
         52086715565,
         52088411125,
         52090097342,
-        52091759813
+        52091759813,
+        52093504634
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -3530,18 +3530,9 @@
     "devops-actions/variable-substitution": {
       "full_name": "devops-actions/variable-substitution",
       "html_url": "https://github.com/devops-actions/variable-substitution",
-      "run_count": 481,
-      "total_minutes": 156,
+      "run_count": 490,
+      "total_minutes": 159,
       "seen_run_ids": [
-        45019333643,
-        45019333713,
-        45019333446,
-        45019321170,
-        45019321485,
-        45019321491,
-        45019321230,
-        45019126091,
-        45019126145,
         45019126118,
         45019125858,
         45019126279,
@@ -3732,7 +3723,16 @@
         52088806658,
         52088804838,
         52088802855,
-        52088802836
+        52088802836,
+        52091998200,
+        52091998263,
+        52091998202,
+        52091998205,
+        52091997890,
+        52091997081,
+        52091997857,
+        52091905536,
+        52091905611
       ]
     },
     "actions-marketplace-validations/akiojin_clean-workspace-github-action": {
@@ -6693,23 +6693,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 29102,
-      "total_minutes": 28129,
+      "run_count": 29116,
+      "total_minutes": 28133,
       "seen_run_ids": [
-        51989664403,
-        51989660079,
-        51989007921,
-        51991356216,
-        51991338003,
-        51991332049,
-        51991331892,
-        51991331909,
-        51991332001,
-        51991331836,
-        51991331880,
-        51991331868,
-        51991331845,
-        51991331905,
         51991331914,
         51991325030,
         51990917518,
@@ -6895,7 +6881,21 @@
         52088897515,
         52088897545,
         52088895562,
-        52088834219
+        52088834219,
+        52092541113,
+        52092437336,
+        52092431452,
+        52092431429,
+        52092431456,
+        52092431503,
+        52092431569,
+        52092431515,
+        52092431511,
+        52092431500,
+        52092431459,
+        52092431532,
+        52092426049,
+        52092424572
       ]
     },
     "rajbos-actions/github-show-actions": {
@@ -8225,10 +8225,9 @@
     "devex-metrics/copilot-hidden-costs": {
       "full_name": "devex-metrics/copilot-hidden-costs",
       "html_url": "https://github.com/devex-metrics/copilot-hidden-costs",
-      "run_count": 332,
+      "run_count": 333,
       "total_minutes": 35,
       "seen_run_ids": [
-        51960569667,
         51960569745,
         51960569742,
         51960569864,
@@ -8427,7 +8426,8 @@
         52091678331,
         52091677989,
         52091677042,
-        52091676704
+        52091676704,
+        52091909772
       ]
     }
   }
