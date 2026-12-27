@@ -1,0 +1,69 @@
+{
+  "since": "2026-12-27T00:53:57Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 52035146859,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-27T01:01:00Z",
+      "updated_at": "2026-12-27T01:01:06Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/52035146859",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "private-8e071e760570",
+      "id": 52034424615,
+      "name": "workflow-247603ddb52b",
+      "workflow_id": "247603ddb52b",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-27T00:54:15Z",
+      "updated_at": "2026-12-27T00:54:34Z",
+      "html_url": null,
+      "actor_login": "github-actions[bot]"
+    },
+    {
+      "repo": "private-8e071e760570",
+      "id": 52034422079,
+      "name": "workflow-2590f5b92f7e",
+      "workflow_id": "2590f5b92f7e",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-27T00:54:14Z",
+      "updated_at": "2026-12-27T00:55:09Z",
+      "html_url": null,
+      "actor_login": "github-actions[bot]"
+    },
+    {
+      "repo": "private-8e071e760570",
+      "id": 52034391589,
+      "name": "workflow-7fa99f82b39b",
+      "workflow_id": "7fa99f82b39b",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-27T00:53:57Z",
+      "updated_at": "2026-12-27T00:54:18Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-d6276a86f2af",
+      "id": 52034488621,
+      "name": "workflow-7e6cfb400c71",
+      "workflow_id": "7e6cfb400c71",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-27T00:54:52Z",
+      "updated_at": "2026-12-27T00:55:03Z",
+      "html_url": null,
+      "actor_login": ""
+    }
+  ]
+}
