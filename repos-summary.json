@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-27T18:31:29Z",
+  "last_updated": "2026-12-27T18:46:20Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17329,
+      "run_count": 17330,
       "total_minutes": 1687,
       "seen_run_ids": [
-        51813060209,
         51814876192,
         51816714942,
         51818538829,
@@ -206,7 +205,8 @@
         52147234662,
         52149083149,
         52150984740,
-        52152772180
+        52152772180,
+        52154592128
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,11 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1544,
-      "total_minutes": 1643,
+      "run_count": 1546,
+      "total_minutes": 1651,
       "seen_run_ids": [
-        51953875231,
-        51953723215,
         51955247582,
         51954965198,
         51954965152,
@@ -622,7 +620,9 @@
         52151389254,
         52151389223,
         52151382724,
-        52151241840
+        52151241840,
+        52154188913,
+        52153438182
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
