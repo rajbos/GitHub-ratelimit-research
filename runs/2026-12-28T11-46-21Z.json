@@ -1,0 +1,81 @@
+{
+  "since": "2026-12-28T11:29:24Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 52288164792,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-28T11:45:35Z",
+      "updated_at": "2026-12-28T11:45:47Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/52288164792",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 52285842821,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-28T11:30:37Z",
+      "updated_at": "2026-12-28T11:32:01Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/52285842821",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "private-d385f75653e7",
+      "id": 52286676693,
+      "name": "workflow-16284ffd5a3d",
+      "workflow_id": "16284ffd5a3d",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-28T11:35:51Z",
+      "updated_at": "2026-12-28T11:39:00Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-d385f75653e7",
+      "id": 52286022779,
+      "name": "workflow-cdd5277efc55",
+      "workflow_id": "cdd5277efc55",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-28T11:31:43Z",
+      "updated_at": "2026-12-28T11:35:23Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-d385f75653e7",
+      "id": 52285656737,
+      "name": "workflow-cdd5277efc55",
+      "workflow_id": "cdd5277efc55",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-28T11:29:29Z",
+      "updated_at": "2026-12-28T11:29:50Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 52286708965,
+      "name": "Update Mirrors",
+      "workflow_id": 220063788,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-28T11:36:03Z",
+      "updated_at": "2026-12-28T11:46:11Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/52286708965",
+      "actor_login": "rajbos"
+    }
+  ]
+}
