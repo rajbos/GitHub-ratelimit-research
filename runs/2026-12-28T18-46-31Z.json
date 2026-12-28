@@ -1,0 +1,105 @@
+{
+  "since": "2026-12-28T18:30:03Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/github-azure-devops-marketplace-extension-news",
+      "id": 52360544854,
+      "name": "Fix NU1004 Errors",
+      "workflow_id": 201127890,
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2026-12-28T18:41:33Z",
+      "updated_at": "2026-12-28T18:41:35Z",
+      "html_url": "https://github.com/rajbos/github-azure-devops-marketplace-extension-news/actions/runs/52360544854",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/github-azure-devops-marketplace-extension-news",
+      "id": 52360257528,
+      "name": "Dependency Review",
+      "workflow_id": 53051484,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-28T18:39:56Z",
+      "updated_at": "2026-12-28T18:40:15Z",
+      "html_url": "https://github.com/rajbos/github-azure-devops-marketplace-extension-news/actions/runs/52360257528",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/github-azure-devops-marketplace-extension-news",
+      "id": 52360258364,
+      "name": "Approve Dependabot PR's",
+      "workflow_id": 53054634,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-28T18:39:56Z",
+      "updated_at": "2026-12-28T18:40:37Z",
+      "html_url": "https://github.com/rajbos/github-azure-devops-marketplace-extension-news/actions/runs/52360258364",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/github-azure-devops-marketplace-extension-news",
+      "id": 52360257621,
+      "name": "CI Build",
+      "workflow_id": 24406002,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-28T18:39:56Z",
+      "updated_at": "2026-12-28T18:41:31Z",
+      "html_url": "https://github.com/rajbos/github-azure-devops-marketplace-extension-news/actions/runs/52360257621",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/github-azure-devops-marketplace-extension-news",
+      "id": 52360257520,
+      "name": "CodeQL",
+      "workflow_id": 2800599,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-28T18:39:56Z",
+      "updated_at": "2026-12-28T18:42:04Z",
+      "html_url": "https://github.com/rajbos/github-azure-devops-marketplace-extension-news/actions/runs/52360257520",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/github-azure-devops-marketplace-extension-news",
+      "id": 52360245273,
+      "name": "Automatic Dependency Submission (NuGet)",
+      "workflow_id": 178477994,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-28T18:39:52Z",
+      "updated_at": "2026-12-28T18:40:41Z",
+      "html_url": "https://github.com/rajbos/github-azure-devops-marketplace-extension-news/actions/runs/52360245273",
+      "actor_login": "github-advanced-security[bot]"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 52361264223,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-28T18:45:39Z",
+      "updated_at": "2026-12-28T18:45:47Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/52361264223",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 52358733697,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-28T18:31:10Z",
+      "updated_at": "2026-12-28T18:32:50Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/52358733697",
+      "actor_login": "rajbos"
+    }
+  ]
+}
