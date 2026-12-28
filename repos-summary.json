@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-28T14:01:49Z",
+  "last_updated": "2026-12-28T14:17:52Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17405,
+      "run_count": 17406,
       "total_minutes": 1687,
       "seen_run_ids": [
-        51941420465,
         51943045858,
         51944709936,
         51946622979,
@@ -206,7 +205,8 @@
         52303145419,
         52305309457,
         52307854029,
-        52310436468
+        52310436468,
+        52313351684
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,23 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1818,
-      "total_minutes": 2019,
+      "run_count": 1832,
+      "total_minutes": 2026,
       "seen_run_ids": [
-        52195595840,
-        52194233224,
-        52194217834,
-        52194217736,
-        52194217715,
-        52194217707,
-        52194213828,
-        52198046014,
-        52197641736,
-        52196792210,
-        52196615531,
-        52196597509,
-        52196597520,
-        52196597612,
         52196597672,
         52196593968,
         52196272214,
@@ -622,7 +608,21 @@
         52308244489,
         52308244539,
         52308244506,
-        52308244351
+        52308244351,
+        52312571649,
+        52312509201,
+        52312477379,
+        52312477305,
+        52312477395,
+        52312477325,
+        52312477266,
+        52312473322,
+        52312473186,
+        52312101211,
+        52312071795,
+        52312071806,
+        52312071962,
+        52312060362
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -7655,7 +7655,7 @@
     "rajbos/mistral-openapi-spec-checker": {
       "full_name": "rajbos/mistral-openapi-spec-checker",
       "html_url": "https://github.com/rajbos/mistral-openapi-spec-checker",
-      "run_count": 19,
+      "run_count": 29,
       "total_minutes": 8,
       "seen_run_ids": [
         42527712754,
@@ -7676,7 +7676,17 @@
         42713035865,
         46388327000,
         47787493218,
-        49251917445
+        49251917445,
+        52313500156,
+        52313500121,
+        52312735333,
+        52312727675,
+        52312718683,
+        52312514324,
+        52312514426,
+        52312193910,
+        52312193839,
+        52312165712
       ]
     },
     "GHAS-examples/WebGoat.NETCore": {
