@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-28T11:01:47Z",
+  "last_updated": "2026-12-28T11:16:09Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17393,
+      "run_count": 17394,
       "total_minutes": 1687,
       "seen_run_ids": [
-        51922078889,
         51923673435,
         51925248563,
         51926876687,
@@ -206,7 +205,8 @@
         52273918025,
         52276303259,
         52278659197,
-        52281017188
+        52281017188,
+        52283422790
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,10 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1772,
+      "run_count": 1773,
       "total_minutes": 1945,
       "seen_run_ids": [
-        52180610645,
         52180591951,
         52180591889,
         52180591874,
@@ -622,7 +621,8 @@
         52277719555,
         52277719626,
         52277203883,
-        52279998124
+        52279998124,
+        52282709450
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -6694,31 +6694,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 29570,
-      "total_minutes": 28653,
+      "run_count": 29592,
+      "total_minutes": 28678,
       "seen_run_ids": [
-        52178219302,
-        52178219334,
-        52178219310,
-        52178219438,
-        52178170964,
-        52206346602,
-        52214273329,
-        52223165306,
-        52223165150,
-        52223164760,
-        52223132270,
-        52222432229,
-        52222379623,
-        52221730274,
-        52221730325,
-        52221730352,
-        52221730292,
-        52221730281,
-        52221730391,
-        52221730257,
-        52221730315,
-        52221730278,
         52221730424,
         52221723578,
         52221665229,
@@ -6896,7 +6874,29 @@
         52276551217,
         52276544758,
         52280569599,
-        52279556089
+        52279556089,
+        52282912228,
+        52282909528,
+        52282909635,
+        52282909524,
+        52282909569,
+        52282909645,
+        52282909558,
+        52282907114,
+        52282892260,
+        52281653151,
+        52281647070,
+        52281646914,
+        52281647076,
+        52281646781,
+        52281646962,
+        52281646956,
+        52281647062,
+        52281646866,
+        52281647210,
+        52281646917,
+        52281568222,
+        52281509073
       ]
     },
     "rajbos-actions/github-show-actions": {
