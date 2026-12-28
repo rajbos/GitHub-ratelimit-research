@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-28T09:33:25Z",
+  "last_updated": "2026-12-28T09:46:13Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17387,
+      "run_count": 17388,
       "total_minutes": 1687,
       "seen_run_ids": [
-        51912651067,
         51914271070,
         51915803813,
         51917352944,
@@ -206,7 +205,8 @@
         52259468945,
         52261971275,
         52264903316,
-        52266978054
+        52266978054,
+        52269041611
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,23 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1676,
-      "total_minutes": 1824,
+      "run_count": 1690,
+      "total_minutes": 1835,
       "seen_run_ids": [
-        52138987889,
-        52138987917,
-        52138987979,
-        52138973576,
-        52138612933,
-        52141440623,
-        52141427978,
-        52141427984,
-        52141427990,
-        52141428002,
-        52141422961,
-        52140883303,
-        52142708127,
-        52142652523,
         52142638230,
         52142638228,
         52142638186,
@@ -622,7 +608,21 @@
         52267014638,
         52267014651,
         52267014630,
-        52265877285
+        52265877285,
+        52268289996,
+        52268289950,
+        52268278473,
+        52268075544,
+        52268075443,
+        52268068451,
+        52267702210,
+        52267491443,
+        52267471829,
+        52267471707,
+        52267471787,
+        52267471734,
+        52267468638,
+        52267468661
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -4547,10 +4547,9 @@
     "devops-actions/actionlint": {
       "full_name": "devops-actions/actionlint",
       "html_url": "https://github.com/devops-actions/actionlint",
-      "run_count": 482,
+      "run_count": 483,
       "total_minutes": 83,
       "seen_run_ids": [
-        45255729282,
         45255728797,
         45255728545,
         45255726140,
@@ -4749,7 +4748,8 @@
         52088679830,
         52088678394,
         52088678198,
-        52097867693
+        52097867693,
+        52268461808
       ]
     },
     "rajbos/github-copilot-model-notifier": {
@@ -5386,7 +5386,7 @@
     "devops-actions/secure-action-inputs": {
       "full_name": "devops-actions/secure-action-inputs",
       "html_url": "https://github.com/devops-actions/secure-action-inputs",
-      "run_count": 185,
+      "run_count": 186,
       "total_minutes": 77,
       "seen_run_ids": [
         23454907907,
@@ -5573,7 +5573,8 @@
         51982570964,
         51982570971,
         51982570970,
-        51982569723
+        51982569723,
+        52268708836
       ]
     },
     "devex-metrics/devex-metrics": {
