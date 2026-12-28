@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-28T12:22:50Z",
+  "last_updated": "2026-12-28T12:35:00Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17398,
+      "run_count": 17399,
       "total_minutes": 1687,
       "seen_run_ids": [
-        51930108379,
         51931701950,
         51933319962,
         51934975805,
@@ -206,7 +205,8 @@
         52285842821,
         52288164792,
         52290688955,
-        52293977389
+        52293977389,
+        52295999257
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,11 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1782,
-      "total_minutes": 1965,
+      "run_count": 1784,
+      "total_minutes": 1967,
       "seen_run_ids": [
-        52183496470,
-        52183481021,
         52183481018,
         52183481075,
         52183481014,
@@ -622,7 +620,9 @@
         52293586531,
         52293586591,
         52293578409,
-        52293074594
+        52293074594,
+        52295024081,
+        52294277599
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -6694,15 +6694,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 29593,
-      "total_minutes": 28678,
+      "run_count": 29599,
+      "total_minutes": 28685,
       "seen_run_ids": [
-        52221723578,
-        52221665229,
-        52232085668,
-        52231879544,
-        52231047233,
-        52240300392,
         52238687770,
         52237305600,
         52241266078,
@@ -6896,7 +6890,13 @@
         52281646917,
         52281568222,
         52281509073,
-        52283800624
+        52283800624,
+        52295545919,
+        52294448779,
+        52294443163,
+        52294442886,
+        52294442896,
+        52294440869
       ]
     },
     "rajbos-actions/github-show-actions": {
