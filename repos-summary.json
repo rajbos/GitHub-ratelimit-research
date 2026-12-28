@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-28T00:37:16Z",
+  "last_updated": "2026-12-28T00:55:13Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17352,
+      "run_count": 17353,
       "total_minutes": 1687,
       "seen_run_ids": [
-        51854310785,
         51856057047,
         51857758111,
         51859454951,
@@ -206,7 +205,8 @@
         52188431336,
         52190112072,
         52192079211,
-        52196108596
+        52196108596,
+        52198259716
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,19 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1625,
-      "total_minutes": 1770,
+      "run_count": 1635,
+      "total_minutes": 1784,
       "seen_run_ids": [
-        52135295198,
-        52135295025,
-        52135289573,
-        52135289553,
-        52138159675,
-        52138159634,
-        52137082052,
-        52137061590,
-        52137061700,
-        52137061628,
         52137057581,
         52136961478,
         52136610426,
@@ -622,7 +612,17 @@
         52194217736,
         52194217715,
         52194217707,
-        52194213828
+        52194213828,
+        52198046014,
+        52197641736,
+        52196792210,
+        52196615531,
+        52196597509,
+        52196597520,
+        52196597612,
+        52196597672,
+        52196593968,
+        52196272214
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -2822,10 +2822,9 @@
     "rajbos/github-azure-devops-marketplace-extension-news": {
       "full_name": "rajbos/github-azure-devops-marketplace-extension-news",
       "html_url": "https://github.com/rajbos/github-azure-devops-marketplace-extension-news",
-      "run_count": 358,
-      "total_minutes": 316,
+      "run_count": 359,
+      "total_minutes": 331,
       "seen_run_ids": [
-        45705651484,
         45705651598,
         45705638780,
         45705522091,
@@ -3024,7 +3023,8 @@
         52179344697,
         52179313542,
         52179313475,
-        52179311750
+        52179311750,
+        52196454114
       ]
     },
     "actions-marketplace-validations/devops-actions_azure-appservice-settings": {
