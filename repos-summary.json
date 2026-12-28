@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-28T19:18:28Z",
+  "last_updated": "2026-12-28T19:31:33Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17426,
+      "run_count": 17427,
       "total_minutes": 1689,
       "seen_run_ids": [
-        51977456340,
         51982906171,
         51981115315,
         51979283796,
@@ -206,7 +205,8 @@
         52358733697,
         52361264223,
         52363879143,
-        52366523853
+        52366523853,
+        52369160943
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,21 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1873,
-      "total_minutes": 2082,
+      "run_count": 1885,
+      "total_minutes": 2104,
       "seen_run_ids": [
-        52267014651,
-        52267014630,
-        52265877285,
-        52268289996,
-        52268289950,
-        52268278473,
-        52268075544,
-        52268075443,
-        52268068451,
-        52267702210,
-        52267491443,
-        52267471829,
         52267471707,
         52267471787,
         52267471734,
@@ -622,7 +610,19 @@
         52341534435,
         52344357896,
         52346566424,
-        52349043357
+        52349043357,
+        52368026385,
+        52368026466,
+        52368026465,
+        52368026685,
+        52368026391,
+        52367655242,
+        52367259754,
+        52367232826,
+        52367232916,
+        52367232860,
+        52367215951,
+        52367216133
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -2833,16 +2833,9 @@
     "rajbos/github-azure-devops-marketplace-extension-news": {
       "full_name": "rajbos/github-azure-devops-marketplace-extension-news",
       "html_url": "https://github.com/rajbos/github-azure-devops-marketplace-extension-news",
-      "run_count": 423,
-      "total_minutes": 395,
+      "run_count": 430,
+      "total_minutes": 407,
       "seen_run_ids": [
-        48848428290,
-        48848348919,
-        48848144213,
-        48848142474,
-        48848142314,
-        48848096880,
-        48848094596,
         48849802015,
         48849802595,
         48849802202,
@@ -3035,7 +3028,14 @@
         52360245273,
         52364273683,
         52364273710,
-        52364272058
+        52364272058,
+        52369020044,
+        52369016778,
+        52368460985,
+        52368461009,
+        52368460292,
+        52368441712,
+        52368442704
       ]
     },
     "actions-marketplace-validations/devops-actions_azure-appservice-settings": {
@@ -4150,11 +4150,9 @@
     "devops-actions/.github": {
       "full_name": "devops-actions/.github",
       "html_url": "https://github.com/devops-actions/.github",
-      "run_count": 580,
-      "total_minutes": 136,
+      "run_count": 582,
+      "total_minutes": 138,
       "seen_run_ids": [
-        45281327347,
-        45281327540,
         45281317156,
         45455859276,
         45455859141,
@@ -4352,7 +4350,9 @@
         52241165877,
         52241165895,
         52241165887,
-        52241164268
+        52241164268,
+        52367530965,
+        52367530979
       ]
     },
     "UnclesTavern/CopilotAdventures": {
@@ -5080,17 +5080,9 @@
     "rajbos/Jarvis": {
       "full_name": "rajbos/Jarvis",
       "html_url": "https://github.com/rajbos/Jarvis",
-      "run_count": 2850,
-      "total_minutes": 2583,
+      "run_count": 2858,
+      "total_minutes": 2603,
       "seen_run_ids": [
-        50498917274,
-        50498783327,
-        50498768955,
-        50498768958,
-        50498768918,
-        50498768849,
-        50498767604,
-        50498298736,
         50498137480,
         50498126171,
         50498126282,
@@ -5282,7 +5274,15 @@
         52316271614,
         52316241374,
         52335058355,
-        52335055717
+        52335055717,
+        52368369416,
+        52368367511,
+        52368105319,
+        52367460293,
+        52367459986,
+        52367460058,
+        52367460052,
+        52367454002
       ]
     },
     "GH-Action-workshop/rob-skills-hello-github-actions": {
