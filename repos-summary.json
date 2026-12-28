@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-28T06:32:40Z",
+  "last_updated": "2026-12-28T06:57:28Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17375,
+      "run_count": 17376,
       "total_minutes": 1687,
       "seen_run_ids": [
-        51893868973,
         51895562077,
         51897031611,
         51898582049,
@@ -206,7 +205,8 @@
         52232165776,
         52234097551,
         52236198270,
-        52240136168
+        52240136168,
+        52243561651
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -4139,14 +4139,9 @@
     "devops-actions/.github": {
       "full_name": "devops-actions/.github",
       "html_url": "https://github.com/devops-actions/.github",
-      "run_count": 575,
-      "total_minutes": 129,
+      "run_count": 580,
+      "total_minutes": 136,
       "seen_run_ids": [
-        45281922379,
-        45281664197,
-        45281663983,
-        45281327368,
-        45281327495,
         45281327347,
         45281327540,
         45281317156,
@@ -4341,7 +4336,12 @@
         52232636432,
         52232636491,
         52232636512,
-        52232632894
+        52232632894,
+        52241165867,
+        52241165877,
+        52241165895,
+        52241165887,
+        52241164268
       ]
     },
     "UnclesTavern/CopilotAdventures": {
@@ -6693,11 +6693,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 29401,
+      "run_count": 29403,
       "total_minutes": 28467,
       "seen_run_ids": [
-        52129894609,
-        52129693494,
         52129690067,
         52129691000,
         52129691025,
@@ -6895,7 +6893,9 @@
         52231047233,
         52240300392,
         52238687770,
-        52237305600
+        52237305600,
+        52241266078,
+        52240797202
       ]
     },
     "rajbos-actions/github-show-actions": {
