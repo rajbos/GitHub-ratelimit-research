@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-29T21:46:11Z",
+  "last_updated": "2026-12-29T22:01:26Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17529,
+      "run_count": 17530,
       "total_minutes": 1696,
       "seen_run_ids": [
-        52154592128,
         52156399417,
         52158260451,
         52160051450,
@@ -206,7 +205,8 @@
         52612823529,
         52615402826,
         52617990394,
-        52620519476
+        52620519476,
+        52623013859
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -645,23 +645,9 @@
     "devops-actions/load-available-actions": {
       "full_name": "devops-actions/load-available-actions",
       "html_url": "https://github.com/devops-actions/load-available-actions",
-      "run_count": 723,
+      "run_count": 737,
       "total_minutes": 562,
       "seen_run_ids": [
-        51646898486,
-        51646898290,
-        51646897945,
-        51649800528,
-        51649780342,
-        51649780541,
-        51649780462,
-        51649780372,
-        51649780382,
-        51649779107,
-        51649779154,
-        51649780503,
-        51649772977,
-        51649769404,
         51649768950,
         51649769374,
         51649295570,
@@ -847,7 +833,21 @@
         52619562129,
         52619562503,
         52619561905,
-        52619559528
+        52619559528,
+        52622337360,
+        52622337852,
+        52622337801,
+        52622334758,
+        52622335401,
+        52622335213,
+        52622336281,
+        52622325474,
+        52622324415,
+        52622325811,
+        52622325809,
+        52622290919,
+        52622290986,
+        52622290812
       ]
     },
     "rajbos/GHAzDo-widget": {
@@ -2847,14 +2847,9 @@
     "rajbos/github-azure-devops-marketplace-extension-news": {
       "full_name": "rajbos/github-azure-devops-marketplace-extension-news",
       "html_url": "https://github.com/rajbos/github-azure-devops-marketplace-extension-news",
-      "run_count": 545,
-      "total_minutes": 468,
+      "run_count": 550,
+      "total_minutes": 469,
       "seen_run_ids": [
-        52179516548,
-        52179516526,
-        52179516529,
-        52179516471,
-        52179511413,
         52179511455,
         52179509635,
         52179506872,
@@ -3049,7 +3044,12 @@
         52619928224,
         52619927617,
         52619927582,
-        52619919359
+        52619919359,
+        52622156369,
+        52621892319,
+        52621892217,
+        52621891754,
+        52621878028
       ]
     },
     "actions-marketplace-validations/devops-actions_azure-appservice-settings": {
@@ -4164,14 +4164,9 @@
     "devops-actions/.github": {
       "full_name": "devops-actions/.github",
       "html_url": "https://github.com/devops-actions/.github",
-      "run_count": 582,
+      "run_count": 587,
       "total_minutes": 138,
       "seen_run_ids": [
-        45281317156,
-        45455859276,
-        45455859141,
-        45455832840,
-        45455833607,
         45455813994,
         45455813250,
         45455814038,
@@ -4366,7 +4361,12 @@
         52241165887,
         52241164268,
         52367530965,
-        52367530979
+        52367530979,
+        52622451514,
+        52622451398,
+        52622451409,
+        52622451824,
+        52622447160
       ]
     },
     "UnclesTavern/CopilotAdventures": {
@@ -6720,23 +6720,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 30157,
-      "total_minutes": 29261,
+      "run_count": 30171,
+      "total_minutes": 29286,
       "seen_run_ids": [
-        52568340853,
-        52568340919,
-        52568340674,
-        52568340894,
-        52568340724,
-        52568340753,
-        52568340958,
-        52568340945,
-        52568328008,
-        52568021604,
-        52568018831,
-        52568018792,
-        52568018879,
-        52568018849,
         52568018865,
         52568018988,
         52568018832,
@@ -6922,7 +6908,21 @@
         52593312489,
         52593312515,
         52593312523,
-        52593312457
+        52593312457,
+        52621362890,
+        52621354210,
+        52621354182,
+        52621354332,
+        52621354275,
+        52621354459,
+        52621354466,
+        52621354607,
+        52621354304,
+        52621354424,
+        52621354485,
+        52621354560,
+        52621354528,
+        52621344316
       ]
     },
     "rajbos-actions/github-show-actions": {
