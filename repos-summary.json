@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-29T10:32:19Z",
+  "last_updated": "2026-12-29T10:47:51Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17484,
+      "run_count": 17485,
       "total_minutes": 1695,
       "seen_run_ids": [
-        52075393483,
         52076920347,
         52078512526,
         52080345655,
@@ -206,7 +205,8 @@
         52494097455,
         52496541150,
         52499098576,
-        52501606267
+        52501606267,
+        52504123702
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -853,8 +853,8 @@
     "rajbos/GHAzDo-widget": {
       "full_name": "rajbos/GHAzDo-widget",
       "html_url": "https://github.com/rajbos/GHAzDo-widget",
-      "run_count": 188,
-      "total_minutes": 114,
+      "run_count": 193,
+      "total_minutes": 115,
       "seen_run_ids": [
         22520138797,
         22520138796,
@@ -1043,7 +1043,12 @@
         52363906170,
         52366197015,
         52501443744,
-        52501443832
+        52501443832,
+        52502869560,
+        52502618205,
+        52502618111,
+        52502419951,
+        52502176514
       ]
     },
     "actions-marketplace-validations/lpm0073_aws-ecr-create": {
@@ -5082,23 +5087,9 @@
     "rajbos/Jarvis": {
       "full_name": "rajbos/Jarvis",
       "html_url": "https://github.com/rajbos/Jarvis",
-      "run_count": 2884,
-      "total_minutes": 2629,
+      "run_count": 2898,
+      "total_minutes": 2645,
       "seen_run_ids": [
-        50541851975,
-        50541851972,
-        50541848067,
-        50546604064,
-        50546603304,
-        50546038647,
-        50545882420,
-        50545871567,
-        50545871466,
-        50545871546,
-        50545871530,
-        50545866774,
-        50590864249,
-        50604952153,
         50680226835,
         50680092343,
         50680072414,
@@ -5284,7 +5275,21 @@
         52498843292,
         52498843268,
         52498841723,
-        52497094610
+        52497094610,
+        52503476629,
+        52503260156,
+        52503260259,
+        52503260011,
+        52503260172,
+        52503255512,
+        52503204326,
+        52503204435,
+        52503204433,
+        52503201097,
+        52503081152,
+        52503081241,
+        52503081209,
+        52503077267
       ]
     },
     "GH-Action-workshop/rob-skills-hello-github-actions": {
@@ -8252,10 +8257,9 @@
     "devex-metrics/copilot-hidden-costs": {
       "full_name": "devex-metrics/copilot-hidden-costs",
       "html_url": "https://github.com/devex-metrics/copilot-hidden-costs",
-      "run_count": 443,
+      "run_count": 444,
       "total_minutes": 49,
       "seen_run_ids": [
-        51984608706,
         51984608735,
         51984605707,
         51984537363,
@@ -8454,7 +8458,8 @@
         52500840943,
         52500837436,
         52500837716,
-        52500832984
+        52500832984,
+        52501869469
       ]
     }
   }
