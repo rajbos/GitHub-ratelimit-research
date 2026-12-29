@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-29T08:36:05Z",
+  "last_updated": "2026-12-29T08:46:39Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17476,
+      "run_count": 17477,
       "total_minutes": 1695,
       "seen_run_ids": [
-        52063096540,
         52064584649,
         52066214072,
         52068220822,
@@ -206,7 +205,8 @@
         52475495574,
         52477724881,
         52480503873,
-        52482260820
+        52482260820,
+        52484495435
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -1264,11 +1264,9 @@
     "devops-actions/github-actions-marketplace-news": {
       "full_name": "devops-actions/github-actions-marketplace-news",
       "html_url": "https://github.com/devops-actions/github-actions-marketplace-news",
-      "run_count": 352,
-      "total_minutes": 895,
+      "run_count": 354,
+      "total_minutes": 897,
       "seen_run_ids": [
-        25021964633,
-        25080118145,
         25191265189,
         25234739172,
         25245354676,
@@ -1466,7 +1464,9 @@
         52419611529,
         52419611607,
         52447990685,
-        52447990740
+        52447990740,
+        52483177099,
+        52483176923
       ]
     },
     "devops-actions/github-copilot-pr-analysis": {
@@ -6706,10 +6706,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 29768,
-      "total_minutes": 28835,
+      "run_count": 29769,
+      "total_minutes": 28839,
       "seen_run_ids": [
-        52280569599,
         52279556089,
         52282912228,
         52282909528,
@@ -6908,7 +6907,8 @@
         52470395856,
         52470396550,
         52472565859,
-        52480921380
+        52480921380,
+        52483155686
       ]
     },
     "rajbos-actions/github-show-actions": {
