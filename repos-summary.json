@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-29T09:46:21Z",
+  "last_updated": "2026-12-29T10:01:39Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17481,
+      "run_count": 17482,
       "total_minutes": 1695,
       "seen_run_ids": [
-        52070764530,
         52072245278,
         52073839048,
         52075393483,
@@ -206,7 +205,8 @@
         52486830918,
         52489515535,
         52491639484,
-        52494097455
+        52494097455,
+        52496541150
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -2833,21 +2833,9 @@
     "rajbos/github-azure-devops-marketplace-extension-news": {
       "full_name": "rajbos/github-azure-devops-marketplace-extension-news",
       "html_url": "https://github.com/rajbos/github-azure-devops-marketplace-extension-news",
-      "run_count": 489,
-      "total_minutes": 426,
+      "run_count": 501,
+      "total_minutes": 439,
       "seen_run_ids": [
-        49030544023,
-        49030540491,
-        49030527247,
-        49030439139,
-        49030391257,
-        49030377655,
-        49031883185,
-        49047683581,
-        49054520628,
-        49087022792,
-        49133623849,
-        49318106469,
         49317779216,
         49317776576,
         49317776983,
@@ -3035,7 +3023,19 @@
         52492577986,
         52492577286,
         52492576981,
-        52492566560
+        52492566560,
+        52496727788,
+        52496727803,
+        52496729091,
+        52496719549,
+        52496716629,
+        52494593930,
+        52494345151,
+        52494345206,
+        52494343559,
+        52494330095,
+        52494330237,
+        52494328465
       ]
     },
     "actions-marketplace-validations/devops-actions_azure-appservice-settings": {
@@ -5080,19 +5080,9 @@
     "rajbos/Jarvis": {
       "full_name": "rajbos/Jarvis",
       "html_url": "https://github.com/rajbos/Jarvis",
-      "run_count": 2865,
-      "total_minutes": 2616,
+      "run_count": 2875,
+      "total_minutes": 2625,
       "seen_run_ids": [
-        50499885901,
-        50499873905,
-        50499873903,
-        50499873975,
-        50499873994,
-        50499871210,
-        50502137065,
-        50501983755,
-        50501969660,
-        50501969716,
         50501969612,
         50501968232,
         50501969627,
@@ -5282,7 +5272,17 @@
         52494116041,
         52494116076,
         52494116057,
-        52494112643
+        52494112643,
+        52496409385,
+        52496410605,
+        52496034159,
+        52496034216,
+        52496034093,
+        52496034119,
+        52496028566,
+        52494540704,
+        52494542093,
+        52494402079
       ]
     },
     "GH-Action-workshop/rob-skills-hello-github-actions": {
@@ -8250,17 +8250,9 @@
     "devex-metrics/copilot-hidden-costs": {
       "full_name": "devex-metrics/copilot-hidden-costs",
       "html_url": "https://github.com/devex-metrics/copilot-hidden-costs",
-      "run_count": 417,
-      "total_minutes": 46,
+      "run_count": 425,
+      "total_minutes": 48,
       "seen_run_ids": [
-        51973545275,
-        51973545592,
-        51973546294,
-        51973546298,
-        51973544951,
-        51973545584,
-        51973546169,
-        51975680930,
         51977154157,
         51977154119,
         51977153663,
@@ -8452,7 +8444,15 @@
         52494211066,
         52494206359,
         52494206326,
-        52494204319
+        52494204319,
+        52494522428,
+        52494388611,
+        52494388063,
+        52494388250,
+        52494388587,
+        52494387173,
+        52494388653,
+        52494387256
       ]
     }
   }
