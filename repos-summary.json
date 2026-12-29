@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-29T10:17:02Z",
+  "last_updated": "2026-12-29T10:32:19Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17483,
+      "run_count": 17484,
       "total_minutes": 1695,
       "seen_run_ids": [
-        52073839048,
         52075393483,
         52076920347,
         52078512526,
@@ -206,7 +205,8 @@
         52491639484,
         52494097455,
         52496541150,
-        52499098576
+        52499098576,
+        52501606267
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -853,7 +853,7 @@
     "rajbos/GHAzDo-widget": {
       "full_name": "rajbos/GHAzDo-widget",
       "html_url": "https://github.com/rajbos/GHAzDo-widget",
-      "run_count": 186,
+      "run_count": 188,
       "total_minutes": 114,
       "seen_run_ids": [
         22520138797,
@@ -1041,7 +1041,9 @@
         52339273193,
         52339255592,
         52363906170,
-        52366197015
+        52366197015,
+        52501443744,
+        52501443832
       ]
     },
     "actions-marketplace-validations/lpm0073_aws-ecr-create": {
@@ -2833,20 +2835,9 @@
     "rajbos/github-azure-devops-marketplace-extension-news": {
       "full_name": "rajbos/github-azure-devops-marketplace-extension-news",
       "html_url": "https://github.com/rajbos/github-azure-devops-marketplace-extension-news",
-      "run_count": 509,
-      "total_minutes": 442,
+      "run_count": 520,
+      "total_minutes": 461,
       "seen_run_ids": [
-        49323345744,
-        49322991234,
-        49322991055,
-        49322987693,
-        49322853996,
-        49324412409,
-        49334402723,
-        49431921772,
-        49443814609,
-        52140049731,
-        52139950563,
         52139640960,
         52139467036,
         52139466969,
@@ -3035,7 +3026,18 @@
         52497376498,
         52497374649,
         52497020397,
-        52496998406
+        52496998406,
+        52501230580,
+        52500807346,
+        52500806008,
+        52500807402,
+        52500807334,
+        52500363945,
+        52499973248,
+        52499590731,
+        52499590922,
+        52499590638,
+        52499589473
       ]
     },
     "actions-marketplace-validations/devops-actions_azure-appservice-settings": {
@@ -8250,27 +8252,9 @@
     "devex-metrics/copilot-hidden-costs": {
       "full_name": "devex-metrics/copilot-hidden-costs",
       "html_url": "https://github.com/devex-metrics/copilot-hidden-costs",
-      "run_count": 425,
-      "total_minutes": 48,
+      "run_count": 443,
+      "total_minutes": 49,
       "seen_run_ids": [
-        51977154157,
-        51977154119,
-        51977153663,
-        51977153722,
-        51977154177,
-        51977154051,
-        51977150268,
-        51977150049,
-        51977148308,
-        51976948480,
-        51976510882,
-        51976024189,
-        51984612242,
-        51984612234,
-        51984612281,
-        51984612305,
-        51984611810,
-        51984611706,
         51984608706,
         51984608735,
         51984605707,
@@ -8452,7 +8436,25 @@
         52494388587,
         52494387173,
         52494388653,
-        52494387256
+        52494387256,
+        52501722449,
+        52501722827,
+        52501134710,
+        52501134719,
+        52501133757,
+        52501134050,
+        52501134219,
+        52501133310,
+        52501134768,
+        52500842078,
+        52500841778,
+        52500841846,
+        52500841861,
+        52500840988,
+        52500840943,
+        52500837436,
+        52500837716,
+        52500832984
       ]
     }
   }
