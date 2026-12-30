@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-30T09:31:25Z",
+  "last_updated": "2026-12-30T09:46:06Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17575,
+      "run_count": 17576,
       "total_minutes": 1698,
       "seen_run_ids": [
-        52243561651,
         52245102280,
         52246931720,
         52248471502,
@@ -206,7 +205,8 @@
         52714610355,
         52716913483,
         52719497222,
-        52721646934
+        52721646934,
+        52724052727
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -2860,14 +2860,9 @@
     "rajbos/github-azure-devops-marketplace-extension-news": {
       "full_name": "rajbos/github-azure-devops-marketplace-extension-news",
       "html_url": "https://github.com/rajbos/github-azure-devops-marketplace-extension-news",
-      "run_count": 566,
-      "total_minutes": 492,
+      "run_count": 571,
+      "total_minutes": 493,
       "seen_run_ids": [
-        52208624638,
-        52208482855,
-        52206738069,
-        52209020893,
-        52271562610,
         52271561599,
         52271562599,
         52271341966,
@@ -3062,7 +3057,12 @@
         52654602814,
         52659690789,
         52663410466,
-        52663410513
+        52663410513,
+        52723119314,
+        52722874070,
+        52722873026,
+        52722873160,
+        52722860748
       ]
     },
     "actions-marketplace-validations/devops-actions_azure-appservice-settings": {
@@ -3568,10 +3568,9 @@
     "devops-actions/variable-substitution": {
       "full_name": "devops-actions/variable-substitution",
       "html_url": "https://github.com/devops-actions/variable-substitution",
-      "run_count": 515,
+      "run_count": 516,
       "total_minutes": 170,
       "seen_run_ids": [
-        45028856728,
         45028856725,
         45028856398,
         45028856390,
@@ -3770,7 +3769,8 @@
         52636779511,
         52636780003,
         52636779564,
-        52636779860
+        52636779860,
+        52723972122
       ]
     },
     "actions-marketplace-validations/akiojin_clean-workspace-github-action": {
@@ -4585,29 +4585,9 @@
     "devops-actions/actionlint": {
       "full_name": "devops-actions/actionlint",
       "html_url": "https://github.com/devops-actions/actionlint",
-      "run_count": 483,
-      "total_minutes": 83,
+      "run_count": 503,
+      "total_minutes": 85,
       "seen_run_ids": [
-        45255728797,
-        45255728545,
-        45255726140,
-        45260315956,
-        45260316262,
-        45260316256,
-        45260310434,
-        45260310151,
-        45260310453,
-        45260307531,
-        45259864746,
-        45259864391,
-        45259864920,
-        45259864325,
-        45259864776,
-        45259864976,
-        45259865081,
-        45259864444,
-        45259864264,
-        45259852478,
         45259851744,
         45259851532,
         45258240467,
@@ -4787,7 +4767,27 @@
         52088678394,
         52088678198,
         52097867693,
-        52268461808
+        52268461808,
+        52723473099,
+        52723473097,
+        52723472400,
+        52723472506,
+        52723337952,
+        52723336995,
+        52723336873,
+        52723338182,
+        52723065214,
+        52723065050,
+        52723064456,
+        52723064461,
+        52723065162,
+        52723065096,
+        52723065155,
+        52723064576,
+        52723061301,
+        52723055993,
+        52723055548,
+        52723053102
       ]
     },
     "rajbos/github-copilot-model-notifier": {
