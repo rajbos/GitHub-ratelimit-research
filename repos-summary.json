@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-30T00:03:48Z",
+  "last_updated": "2026-12-30T00:33:53Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17538,
+      "run_count": 17539,
       "total_minutes": 1698,
       "seen_run_ids": [
-        52170786358,
         52172619239,
         52174420939,
         52176191209,
@@ -206,7 +205,8 @@
         52634955257,
         52637268838,
         52639531107,
-        52642146436
+        52642146436,
+        52646720852
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -1278,11 +1278,9 @@
     "devops-actions/github-actions-marketplace-news": {
       "full_name": "devops-actions/github-actions-marketplace-news",
       "html_url": "https://github.com/devops-actions/github-actions-marketplace-news",
-      "run_count": 362,
+      "run_count": 364,
       "total_minutes": 898,
       "seen_run_ids": [
-        25443640483,
-        25943942272,
         25973392618,
         26017549148,
         26080267661,
@@ -1480,7 +1478,9 @@
         52519810425,
         52519810420,
         52580688464,
-        52580688394
+        52580688394,
+        52644903552,
+        52644903521
       ]
     },
     "devops-actions/github-copilot-pr-analysis": {
@@ -2860,11 +2860,9 @@
     "rajbos/github-azure-devops-marketplace-extension-news": {
       "full_name": "rajbos/github-azure-devops-marketplace-extension-news",
       "html_url": "https://github.com/rajbos/github-azure-devops-marketplace-extension-news",
-      "run_count": 558,
+      "run_count": 560,
       "total_minutes": 484,
       "seen_run_ids": [
-        52196454114,
-        52208997290,
         52208631066,
         52208630960,
         52208631046,
@@ -3062,7 +3060,9 @@
         52629053822,
         52629024589,
         52629022292,
-        52629024543
+        52629024543,
+        52644921296,
+        52644921263
       ]
     },
     "actions-marketplace-validations/devops-actions_azure-appservice-settings": {
