@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-30T10:31:32Z",
+  "last_updated": "2026-12-30T10:46:29Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17579,
+      "run_count": 17580,
       "total_minutes": 1698,
       "seen_run_ids": [
-        52250539582,
         52252844438,
         52255861540,
         52257587799,
@@ -206,7 +205,8 @@
         52724052727,
         52726475167,
         52728900584,
-        52731299524
+        52731299524,
+        52733679560
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -1278,13 +1278,9 @@
     "devops-actions/github-actions-marketplace-news": {
       "full_name": "devops-actions/github-actions-marketplace-news",
       "html_url": "https://github.com/devops-actions/github-actions-marketplace-news",
-      "run_count": 372,
-      "total_minutes": 899,
+      "run_count": 376,
+      "total_minutes": 900,
       "seen_run_ids": [
-        26272324032,
-        26334907133,
-        26342440482,
-        26342440440,
         26343153511,
         26386881052,
         26495038784,
@@ -1480,26 +1476,19 @@
         52725059561,
         52725060291,
         52725060273,
-        52725059604
+        52725059604,
+        52733575598,
+        52733575685,
+        52733087153,
+        52733087103
       ]
     },
     "devops-actions/github-copilot-pr-analysis": {
       "full_name": "devops-actions/github-copilot-pr-analysis",
       "html_url": "https://github.com/devops-actions/github-copilot-pr-analysis",
-      "run_count": 426,
-      "total_minutes": 196,
+      "run_count": 437,
+      "total_minutes": 197,
       "seen_run_ids": [
-        34197572526,
-        34197572544,
-        34197572591,
-        34197572546,
-        34197571411,
-        34860966515,
-        34864332932,
-        35618028397,
-        35621107231,
-        35745899563,
-        36308749874,
         36308749888,
         36308749849,
         36308749862,
@@ -1688,7 +1677,18 @@
         52728514329,
         52728515836,
         52728514497,
-        52728516239
+        52728516239,
+        52733116948,
+        52733116953,
+        52733116916,
+        52733116871,
+        52733116807,
+        52733116872,
+        52733116356,
+        52733110637,
+        52733110388,
+        52733107419,
+        52733107441
       ]
     },
     "actions-marketplace-validations/jessehouwing_actions-semver-checker": {
@@ -2860,11 +2860,9 @@
     "rajbos/github-azure-devops-marketplace-extension-news": {
       "full_name": "rajbos/github-azure-devops-marketplace-extension-news",
       "html_url": "https://github.com/rajbos/github-azure-devops-marketplace-extension-news",
-      "run_count": 579,
+      "run_count": 581,
       "total_minutes": 501,
       "seen_run_ids": [
-        52270902864,
-        52274237255,
         52274036779,
         52273750316,
         52273749866,
@@ -3062,7 +3060,9 @@
         52724286156,
         52724285413,
         52724285545,
-        52724279073
+        52724279073,
+        52733599400,
+        52733599529
       ]
     },
     "actions-marketplace-validations/devops-actions_azure-appservice-settings": {
@@ -5107,14 +5107,9 @@
     "rajbos/Jarvis": {
       "full_name": "rajbos/Jarvis",
       "html_url": "https://github.com/rajbos/Jarvis",
-      "run_count": 2979,
-      "total_minutes": 2749,
+      "run_count": 2984,
+      "total_minutes": 2750,
       "seen_run_ids": [
-        51958608272,
-        51958608315,
-        51958608245,
-        51958604531,
-        51967191371,
         51967190400,
         51967154761,
         52273112364,
@@ -5309,7 +5304,12 @@
         52625928029,
         52625924022,
         52662827537,
-        52716909886
+        52716909886,
+        52733756708,
+        52733756604,
+        52733756560,
+        52733756603,
+        52733752413
       ]
     },
     "GH-Action-workshop/rob-skills-hello-github-actions": {
@@ -6733,24 +6733,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 30334,
-      "total_minutes": 29456,
+      "run_count": 30349,
+      "total_minutes": 29466,
       "seen_run_ids": [
-        52589389234,
-        52589389259,
-        52589389180,
-        52589386186,
-        52589372517,
-        52589374011,
-        52589366135,
-        52589366119,
-        52589366111,
-        52589366161,
-        52589366036,
-        52589366129,
-        52589366117,
-        52589366212,
-        52589364849,
         52589349896,
         52593312512,
         52593312643,
@@ -6935,7 +6920,22 @@
         52702400600,
         52703839518,
         52711027240,
-        52713299869
+        52713299869,
+        52733338801,
+        52733330278,
+        52733330365,
+        52733330381,
+        52733330252,
+        52733330231,
+        52733330300,
+        52733330262,
+        52733330277,
+        52733330270,
+        52733330165,
+        52733330304,
+        52733330418,
+        52733324691,
+        52733317648
       ]
     },
     "rajbos-actions/github-show-actions": {
