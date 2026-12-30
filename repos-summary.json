@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-30T09:46:06Z",
+  "last_updated": "2026-12-30T10:01:39Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17576,
+      "run_count": 17577,
       "total_minutes": 1698,
       "seen_run_ids": [
-        52245102280,
         52246931720,
         52248471502,
         52250539582,
@@ -206,7 +205,8 @@
         52716913483,
         52719497222,
         52721646934,
-        52724052727
+        52724052727,
+        52726475167
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -1278,13 +1278,9 @@
     "devops-actions/github-actions-marketplace-news": {
       "full_name": "devops-actions/github-actions-marketplace-news",
       "html_url": "https://github.com/devops-actions/github-actions-marketplace-news",
-      "run_count": 368,
+      "run_count": 372,
       "total_minutes": 899,
       "seen_run_ids": [
-        26179551453,
-        26179026504,
-        26178973003,
-        26195494145,
         26272324032,
         26334907133,
         26342440482,
@@ -1480,38 +1476,19 @@
         52654571474,
         52654571446,
         52663391185,
-        52663391074
+        52663391074,
+        52725059561,
+        52725060291,
+        52725060273,
+        52725059604
       ]
     },
     "devops-actions/github-copilot-pr-analysis": {
       "full_name": "devops-actions/github-copilot-pr-analysis",
       "html_url": "https://github.com/devops-actions/github-copilot-pr-analysis",
-      "run_count": 396,
-      "total_minutes": 193,
+      "run_count": 419,
+      "total_minutes": 194,
       "seen_run_ids": [
-        30475316294,
-        30475315565,
-        30475313003,
-        30555675179,
-        32022739886,
-        32022739929,
-        32022739920,
-        32022739911,
-        32022739046,
-        32022709633,
-        32022709786,
-        32022709632,
-        32022709662,
-        33366951301,
-        33366951363,
-        33366951817,
-        33366951443,
-        33366950861,
-        33366950140,
-        33480671578,
-        33480542661,
-        33480542583,
-        33480542690,
         33480542558,
         33480541803,
         33769423349,
@@ -1688,7 +1665,30 @@
         52323466555,
         52323466151,
         52549796421,
-        52549792960
+        52549792960,
+        52726638558,
+        52726637504,
+        52726638389,
+        52726638357,
+        52726638397,
+        52726638184,
+        52726638250,
+        52726638488,
+        52726632212,
+        52726632224,
+        52726631260,
+        52726631251,
+        52726297045,
+        52726297043,
+        52726297030,
+        52726297129,
+        52726297020,
+        52726296775,
+        52726297074,
+        52726291005,
+        52726291398,
+        52726288028,
+        52726288117
       ]
     },
     "actions-marketplace-validations/jessehouwing_actions-semver-checker": {
@@ -2860,17 +2860,9 @@
     "rajbos/github-azure-devops-marketplace-extension-news": {
       "full_name": "rajbos/github-azure-devops-marketplace-extension-news",
       "html_url": "https://github.com/rajbos/github-azure-devops-marketplace-extension-news",
-      "run_count": 571,
-      "total_minutes": 493,
+      "run_count": 579,
+      "total_minutes": 501,
       "seen_run_ids": [
-        52271561599,
-        52271562599,
-        52271341966,
-        52271284848,
-        52270914625,
-        52270914303,
-        52270914283,
-        52270904417,
         52270902864,
         52274237255,
         52274036779,
@@ -3062,7 +3054,15 @@
         52722874070,
         52722873026,
         52722873160,
-        52722860748
+        52722860748,
+        52724911968,
+        52724911869,
+        52724909763,
+        52724543883,
+        52724286156,
+        52724285413,
+        52724285545,
+        52724279073
       ]
     },
     "actions-marketplace-validations/devops-actions_azure-appservice-settings": {
@@ -4585,15 +4585,9 @@
     "devops-actions/actionlint": {
       "full_name": "devops-actions/actionlint",
       "html_url": "https://github.com/devops-actions/actionlint",
-      "run_count": 503,
-      "total_minutes": 85,
+      "run_count": 509,
+      "total_minutes": 87,
       "seen_run_ids": [
-        45259851744,
-        45259851532,
-        45258240467,
-        45258240580,
-        45258239492,
-        45258240322,
         45258236065,
         45258236231,
         45262456038,
@@ -4787,7 +4781,13 @@
         52723061301,
         52723055993,
         52723055548,
-        52723053102
+        52723053102,
+        52725110565,
+        52725110400,
+        52725110403,
+        52725109731,
+        52725106949,
+        52725107284
       ]
     },
     "rajbos/github-copilot-model-notifier": {
