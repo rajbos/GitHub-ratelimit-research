@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-30T10:01:39Z",
+  "last_updated": "2026-12-30T10:16:24Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17577,
+      "run_count": 17578,
       "total_minutes": 1698,
       "seen_run_ids": [
-        52246931720,
         52248471502,
         52250539582,
         52252844438,
@@ -206,7 +205,8 @@
         52719497222,
         52721646934,
         52724052727,
-        52726475167
+        52726475167,
+        52728900584
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -1486,16 +1486,9 @@
     "devops-actions/github-copilot-pr-analysis": {
       "full_name": "devops-actions/github-copilot-pr-analysis",
       "html_url": "https://github.com/devops-actions/github-copilot-pr-analysis",
-      "run_count": 419,
-      "total_minutes": 194,
+      "run_count": 426,
+      "total_minutes": 196,
       "seen_run_ids": [
-        33480542558,
-        33480541803,
-        33769423349,
-        33888458610,
-        33888317233,
-        34137208315,
-        34197571874,
         34197572526,
         34197572544,
         34197572591,
@@ -1688,7 +1681,14 @@
         52726291005,
         52726291398,
         52726288028,
-        52726288117
+        52726288117,
+        52728516449,
+        52728516506,
+        52728516298,
+        52728514329,
+        52728515836,
+        52728514497,
+        52728516239
       ]
     },
     "actions-marketplace-validations/jessehouwing_actions-semver-checker": {
@@ -4585,15 +4585,9 @@
     "devops-actions/actionlint": {
       "full_name": "devops-actions/actionlint",
       "html_url": "https://github.com/devops-actions/actionlint",
-      "run_count": 509,
+      "run_count": 515,
       "total_minutes": 87,
       "seen_run_ids": [
-        45258236065,
-        45258236231,
-        45262456038,
-        45262455875,
-        45262454751,
-        45262454646,
         45262454626,
         45262454672,
         45262454730,
@@ -4787,7 +4781,13 @@
         52725110403,
         52725109731,
         52725106949,
-        52725107284
+        52725107284,
+        52728764654,
+        52728764468,
+        52728763702,
+        52728763592,
+        52728763807,
+        52728760655
       ]
     },
     "rajbos/github-copilot-model-notifier": {
