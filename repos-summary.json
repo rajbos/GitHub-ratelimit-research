@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-31T19:46:31Z",
+  "last_updated": "2026-12-31T20:01:33Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17711,
+      "run_count": 17712,
       "total_minutes": 1699,
       "seen_run_ids": [
-        52575401937,
         52578160927,
         52580894312,
         52584204019,
@@ -206,7 +205,8 @@
         53021578844,
         53023687572,
         53027736731,
-        53025728329
+        53025728329,
+        53029724210
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,15 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1923,
-      "total_minutes": 2225,
+      "run_count": 1929,
+      "total_minutes": 2246,
       "seen_run_ids": [
-        52275375901,
-        52275375742,
-        52275051697,
-        52275051698,
-        52275051634,
-        52275051701,
         52275051673,
         52275051721,
         52275051781,
@@ -622,7 +616,13 @@
         53022643358,
         53022631822,
         53026449746,
-        53024567624
+        53024567624,
+        53028471115,
+        53028471091,
+        53028471174,
+        53028471304,
+        53028471140,
+        53028471156
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -1840,14 +1840,9 @@
     "devops-actions/alternative-github-actions-marketplace": {
       "full_name": "devops-actions/alternative-github-actions-marketplace",
       "html_url": "https://github.com/devops-actions/alternative-github-actions-marketplace",
-      "run_count": 1089,
-      "total_minutes": 475,
+      "run_count": 1094,
+      "total_minutes": 480,
       "seen_run_ids": [
-        48852958191,
-        48858780409,
-        48858780073,
-        48861868239,
-        48861868821,
         48861868896,
         48861863524,
         48861895399,
@@ -2042,7 +2037,12 @@
         53022652181,
         53022647571,
         53022634776,
-        53022634645
+        53022634645,
+        53028418436,
+        53028418555,
+        53028418394,
+        53028418078,
+        53028418483
       ]
     },
     "rajbos/github-fork-updater": {
@@ -4459,8 +4459,8 @@
     "rajbos/rajbos": {
       "full_name": "rajbos/rajbos",
       "html_url": "https://github.com/rajbos/rajbos",
-      "run_count": 125,
-      "total_minutes": 31,
+      "run_count": 127,
+      "total_minutes": 32,
       "seen_run_ids": [
         22569559140,
         22600061274,
@@ -4586,7 +4586,9 @@
         53022969535,
         53022969359,
         53022270127,
-        53022269097
+        53022269097,
+        53028358654,
+        53028358227
       ]
     },
     "devops-actions/actionlint": {
