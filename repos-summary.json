@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-31T22:46:26Z",
+  "last_updated": "2026-12-31T23:01:31Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17723,
+      "run_count": 17724,
       "total_minutes": 1700,
       "seen_run_ids": [
-        52607630169,
         52610227362,
         52612823529,
         52615402826,
@@ -206,7 +205,8 @@
         53043330003,
         53047006671,
         53048810928,
-        53050576224
+        53050576224,
+        53052306743
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,10 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 1955,
+      "run_count": 1956,
       "total_minutes": 2264,
       "seen_run_ids": [
-        52274342306,
         52274342479,
         52274342534,
         52274342407,
@@ -622,7 +621,8 @@
         53042110420,
         53046378456,
         53047799747,
-        53049416092
+        53049416092,
+        53051577402
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -1278,13 +1278,9 @@
     "devops-actions/github-actions-marketplace-news": {
       "full_name": "devops-actions/github-actions-marketplace-news",
       "html_url": "https://github.com/devops-actions/github-actions-marketplace-news",
-      "run_count": 390,
+      "run_count": 394,
       "total_minutes": 911,
       "seen_run_ids": [
-        27480823712,
-        27491071307,
-        27503354934,
-        27655178764,
         27673510704,
         27724972670,
         27771165818,
@@ -1480,7 +1476,11 @@
         53041816568,
         53041816093,
         53041816094,
-        53041816510
+        53041816510,
+        53051296553,
+        53051296206,
+        53051296534,
+        53051296196
       ]
     },
     "devops-actions/github-copilot-pr-analysis": {
@@ -2106,21 +2106,9 @@
     "devops-actions/issue-comment-tag": {
       "full_name": "devops-actions/issue-comment-tag",
       "html_url": "https://github.com/devops-actions/issue-comment-tag",
-      "run_count": 226,
-      "total_minutes": 144,
+      "run_count": 238,
+      "total_minutes": 147,
       "seen_run_ids": [
-        23814432110,
-        23814432311,
-        24280559416,
-        24280559418,
-        24280559457,
-        24280559388,
-        24280559402,
-        24280559432,
-        24280499342,
-        24280499317,
-        24280499332,
-        26342451011,
         26342451002,
         26342451003,
         26342451008,
@@ -2308,7 +2296,19 @@
         53048965921,
         53048965691,
         53048965255,
-        53048965273
+        53048965273,
+        53050806279,
+        53050806269,
+        53050806293,
+        53050806263,
+        53050806230,
+        53050805762,
+        53050806299,
+        53050801970,
+        53050799324,
+        53050799364,
+        53050799141,
+        53050799080
       ]
     },
     "actions-marketplace-validations/natescherer_changelog-management-action": {
@@ -3568,22 +3568,9 @@
     "devops-actions/variable-substitution": {
       "full_name": "devops-actions/variable-substitution",
       "html_url": "https://github.com/devops-actions/variable-substitution",
-      "run_count": 537,
-      "total_minutes": 216,
+      "run_count": 550,
+      "total_minutes": 219,
       "seen_run_ids": [
-        45029758071,
-        45029757660,
-        45029757746,
-        45029750092,
-        45029750390,
-        45029750090,
-        45029750350,
-        45040157450,
-        45040157401,
-        45040157219,
-        45040157417,
-        45040157218,
-        45040157433,
         45041144148,
         45041144052,
         45041144168,
@@ -3770,7 +3757,20 @@
         53048977665,
         53048976222,
         53048977104,
-        53048977214
+        53048977214,
+        53051393717,
+        53051393924,
+        53051393648,
+        53051393341,
+        53051393693,
+        53051393626,
+        53051393669,
+        53051393351,
+        53051390449,
+        53051387312,
+        53051387057,
+        53051387225,
+        53051386991
       ]
     },
     "actions-marketplace-validations/akiojin_clean-workspace-github-action": {
@@ -5439,29 +5439,9 @@
     "devops-actions/secure-action-inputs": {
       "full_name": "devops-actions/secure-action-inputs",
       "html_url": "https://github.com/devops-actions/secure-action-inputs",
-      "run_count": 201,
+      "run_count": 221,
       "total_minutes": 83,
       "seen_run_ids": [
-        23458483763,
-        23459739275,
-        23459738450,
-        23459663842,
-        23459662375,
-        23459596859,
-        23459595837,
-        23460545441,
-        23460543765,
-        23461387244,
-        23461380649,
-        23461368892,
-        23461360458,
-        23462129244,
-        23462128875,
-        23462340440,
-        23462310779,
-        23462310346,
-        23462310379,
-        23462310129,
         23462309086,
         23462780357,
         23462780367,
@@ -5641,7 +5621,27 @@
         53043779032,
         53043777212,
         53043777213,
-        53043776255
+        53043776255,
+        53051940873,
+        53051940926,
+        53051940882,
+        53051940893,
+        53051940885,
+        53051938844,
+        53051937856,
+        53051937965,
+        53051710412,
+        53051705488,
+        53051701140,
+        53051699276,
+        53051699267,
+        53051699282,
+        53051699260,
+        53051699250,
+        53051699224,
+        53051695705,
+        53051694829,
+        53051694842
       ]
     },
     "devex-metrics/devex-metrics": {
@@ -5879,15 +5879,9 @@
     "devops-actions/action-get-tag": {
       "full_name": "devops-actions/action-get-tag",
       "html_url": "https://github.com/devops-actions/action-get-tag",
-      "run_count": 377,
-      "total_minutes": 125,
+      "run_count": 383,
+      "total_minutes": 126,
       "seen_run_ids": [
-        46683660551,
-        46683660274,
-        46683969329,
-        46683969368,
-        46683968320,
-        46683968220,
         46683969755,
         46683968413,
         46683969076,
@@ -6081,29 +6075,21 @@
         53048958792,
         53048958877,
         53048957757,
-        53048958868
+        53048958868,
+        53052039411,
+        53052039062,
+        53052039361,
+        53052038128,
+        53052039548,
+        53052039568
       ]
     },
     "devops-actions/load-dependents-count": {
       "full_name": "devops-actions/load-dependents-count",
       "html_url": "https://github.com/devops-actions/load-dependents-count",
-      "run_count": 195,
-      "total_minutes": 141,
+      "run_count": 214,
+      "total_minutes": 142,
       "seen_run_ids": [
-        23757011128,
-        23763827226,
-        23763825917,
-        23763808774,
-        23763808247,
-        23763289328,
-        23763287406,
-        23763182868,
-        23763180468,
-        23763138604,
-        23763136275,
-        23764548833,
-        23764548991,
-        23764548971,
         23764455571,
         23764454906,
         23764090360,
@@ -6284,7 +6270,26 @@
         53043921160,
         53043921338,
         53043920778,
-        53043919615
+        53043919615,
+        53052201550,
+        53052200801,
+        53052201539,
+        53052201534,
+        53052200731,
+        53052200380,
+        53052194951,
+        53052193540,
+        53052193284,
+        53052167549,
+        53052167577,
+        53052167495,
+        53052167638,
+        53052167477,
+        53052167555,
+        53052164208,
+        53052164283,
+        53052164293,
+        53052162281
       ]
     },
     "rajbos/create-github-app-from-manifest": {
@@ -6324,19 +6329,9 @@
     "devops-actions/azure-appservice-settings": {
       "full_name": "devops-actions/azure-appservice-settings",
       "html_url": "https://github.com/devops-actions/azure-appservice-settings",
-      "run_count": 306,
+      "run_count": 316,
       "total_minutes": 102,
       "seen_run_ids": [
-        30306089499,
-        31040945832,
-        31040945969,
-        31040945954,
-        31040945594,
-        31040945706,
-        31040712381,
-        31040710776,
-        31040710887,
-        32021521173,
         32021521212,
         32021521211,
         32021520797,
@@ -6526,7 +6521,17 @@
         53048986056,
         53048985185,
         53048985440,
-        53048986035
+        53048986035,
+        53051823495,
+        53051823542,
+        53051823457,
+        53051823493,
+        53051823437,
+        53051823521,
+        53051823146,
+        53051820599,
+        53051820527,
+        53051821038
       ]
     },
     "rajbos/demo-actions": {
@@ -6768,10 +6773,9 @@
     "rajbos/ai-engineering-fluency": {
       "full_name": "rajbos/ai-engineering-fluency",
       "html_url": "https://github.com/rajbos/ai-engineering-fluency",
-      "run_count": 30821,
+      "run_count": 30822,
       "total_minutes": 29877,
       "seen_run_ids": [
-        52949301909,
         52949302003,
         52949301935,
         52949301913,
@@ -6970,7 +6974,8 @@
         53049370158,
         53049370203,
         53049370197,
-        53049360411
+        53049360411,
+        53051463104
       ]
     },
     "rajbos-actions/github-show-actions": {
