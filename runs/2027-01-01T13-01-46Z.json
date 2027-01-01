@@ -1,0 +1,57 @@
+{
+  "since": "2027-01-01T12:44:26Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 53142012719,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2027-01-01T13:00:50Z",
+      "updated_at": "2027-01-01T13:01:12Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/53142012719",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 53140379916,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-01T12:45:37Z",
+      "updated_at": "2027-01-01T12:47:10Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/53140379916",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/ai-engineering-fluency",
+      "id": 53140882450,
+      "name": "AI security scan",
+      "workflow_id": 459236388,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-01T12:50:16Z",
+      "updated_at": "2027-01-01T12:54:42Z",
+      "html_url": "https://github.com/rajbos/ai-engineering-fluency/actions/runs/53140882450",
+      "actor_login": "github-advanced-security[bot]"
+    },
+    {
+      "repo": "devex-metrics/copilot-hidden-costs",
+      "id": 53141579991,
+      "name": "Copilot cost report",
+      "workflow_id": 464579259,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2027-01-01T12:56:48Z",
+      "updated_at": "2027-01-01T13:02:05Z",
+      "html_url": "https://github.com/devex-metrics/copilot-hidden-costs/actions/runs/53141579991",
+      "actor_login": "rajbos"
+    }
+  ]
+}
