@@ -1,13 +1,12 @@
 {
-  "last_updated": "2027-01-01T20:31:09Z",
+  "last_updated": "2027-01-01T20:46:35Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17809,
+      "run_count": 17810,
       "total_minutes": 1700,
       "seen_run_ids": [
-        52811303183,
         52813768202,
         52816217835,
         52818816133,
@@ -206,7 +205,8 @@
         53190003254,
         53191803560,
         53193612985,
-        53195403013
+        53195403013,
+        53197210199
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,10 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 2010,
-      "total_minutes": 2321,
+      "run_count": 2011,
+      "total_minutes": 2326,
       "seen_run_ids": [
-        52308244455,
         52308244583,
         52308244423,
         52308244326,
@@ -622,7 +621,8 @@
         53187175070,
         53188852703,
         53193043282,
-        53194413457
+        53194413457,
+        53196068262
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -6140,15 +6140,9 @@
     "devops-actions/load-dependents-count": {
       "full_name": "devops-actions/load-dependents-count",
       "html_url": "https://github.com/devops-actions/load-dependents-count",
-      "run_count": 244,
+      "run_count": 250,
       "total_minutes": 148,
       "seen_run_ids": [
-        26356216978,
-        26356215996,
-        26356216008,
-        26418686267,
-        28335895887,
-        28335896149,
         28335896164,
         30348884338,
         30473223968,
@@ -6342,7 +6336,13 @@
         53185350714,
         53185335155,
         53185335090,
-        53185335105
+        53185335105,
+        53197276827,
+        53197276844,
+        53197276831,
+        53197276888,
+        53197276646,
+        53197275843
       ]
     },
     "rajbos/create-github-app-from-manifest": {
@@ -6382,11 +6382,9 @@
     "devops-actions/azure-appservice-settings": {
       "full_name": "devops-actions/azure-appservice-settings",
       "html_url": "https://github.com/devops-actions/azure-appservice-settings",
-      "run_count": 341,
+      "run_count": 343,
       "total_minutes": 133,
       "seen_run_ids": [
-        33958768885,
-        33959071092,
         33959071097,
         33959071115,
         33959071099,
@@ -6584,7 +6582,9 @@
         53183991046,
         53183986087,
         53183987274,
-        53183986257
+        53183986257,
+        53196357562,
+        53196317817
       ]
     },
     "rajbos/demo-actions": {
