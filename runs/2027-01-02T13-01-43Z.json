@@ -1,0 +1,69 @@
+{
+  "since": "2027-01-02T12:44:26Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 53300869455,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2027-01-02T13:00:50Z",
+      "updated_at": "2027-01-02T13:01:09Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/53300869455",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 53299267410,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T12:45:37Z",
+      "updated_at": "2027-01-02T12:47:14Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/53299267410",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "private-74b08c216fc9",
+      "id": 53299369779,
+      "name": "workflow-a8e3447bc16f",
+      "workflow_id": "a8e3447bc16f",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T12:46:35Z",
+      "updated_at": "2027-01-02T12:46:36Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "private-74b08c216fc9",
+      "id": 53299368930,
+      "name": "workflow-a8e3447bc16f",
+      "workflow_id": "a8e3447bc16f",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-02T12:46:34Z",
+      "updated_at": "2027-01-02T12:46:36Z",
+      "html_url": null,
+      "actor_login": ""
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 53300181976,
+      "name": "Get repo info",
+      "workflow_id": 215184281,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2027-01-02T12:54:17Z",
+      "updated_at": "2027-01-02T12:54:20Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/53300181976",
+      "actor_login": "rajbos"
+    }
+  ]
+}
