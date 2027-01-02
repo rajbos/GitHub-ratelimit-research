@@ -1,0 +1,81 @@
+{
+  "since": "2027-01-02T00:59:45Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "private-26d7aff4b441",
+      "id": 53227830430,
+      "name": "workflow-ad916e7f8d29",
+      "workflow_id": "ad916e7f8d29",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2027-01-02T01:12:25Z",
+      "updated_at": "2027-01-02T01:13:22Z",
+      "html_url": null,
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "private-26d7aff4b441",
+      "id": 53227631518,
+      "name": "workflow-6e131e5a46e5",
+      "workflow_id": "6e131e5a46e5",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T01:10:38Z",
+      "updated_at": "2027-01-02T01:12:26Z",
+      "html_url": null,
+      "actor_login": "dependabot[bot]"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 53228198025,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2027-01-02T01:15:46Z",
+      "updated_at": "2027-01-02T01:15:49Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/53228198025",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 53226581403,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T01:01:04Z",
+      "updated_at": "2027-01-02T01:02:34Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/53226581403",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 53227723485,
+      "name": "Analyze",
+      "workflow_id": 42674550,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2027-01-02T01:11:28Z",
+      "updated_at": "2027-01-02T01:13:30Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/53227723485",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 53227301507,
+      "name": "Validate Blob Token",
+      "workflow_id": 212330229,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T01:07:36Z",
+      "updated_at": "2027-01-02T01:08:22Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/53227301507",
+      "actor_login": "rajbos"
+    }
+  ]
+}
