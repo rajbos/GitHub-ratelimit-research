@@ -1,0 +1,45 @@
+{
+  "since": "2027-01-02T02:17:21Z",
+  "repos_planned": 20,
+  "repos_checked": 20,
+  "truncated": [],
+  "errors": [],
+  "runs": [
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 53236156546,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2027-01-02T02:30:50Z",
+      "updated_at": "2027-01-02T02:30:53Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/53236156546",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/GitHub-ratelimit-research",
+      "id": 53234874927,
+      "name": "Check GitHub Rate Limit",
+      "workflow_id": 239218135,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-02T02:18:41Z",
+      "updated_at": "2027-01-02T02:19:56Z",
+      "html_url": "https://github.com/rajbos/GitHub-ratelimit-research/actions/runs/53234874927",
+      "actor_login": "rajbos"
+    },
+    {
+      "repo": "rajbos/actions-marketplace-checks",
+      "id": 53235576322,
+      "name": "Refresh release/tag version info",
+      "workflow_id": 320929370,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2027-01-02T02:25:19Z",
+      "updated_at": "2027-01-02T02:25:22Z",
+      "html_url": "https://github.com/rajbos/actions-marketplace-checks/actions/runs/53235576322",
+      "actor_login": "rajbos"
+    }
+  ]
+}
