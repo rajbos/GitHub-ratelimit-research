@@ -1,13 +1,12 @@
 {
-  "last_updated": "2027-01-02T00:32:33Z",
+  "last_updated": "2027-01-02T00:50:15Z",
   "repos": {
     "rajbos/GitHub-ratelimit-research": {
       "full_name": "rajbos/GitHub-ratelimit-research",
       "html_url": "https://github.com/rajbos/GitHub-ratelimit-research",
-      "run_count": 17824,
+      "run_count": 17825,
       "total_minutes": 1700,
       "seen_run_ids": [
-        52848698608,
         52851123061,
         52853468417,
         52855743733,
@@ -206,7 +205,8 @@
         53216602849,
         53218274085,
         53220172791,
-        53223358749
+        53223358749,
+        53225330098
       ]
     },
     "rajbos/github-copilot-token-usage": {
@@ -420,13 +420,9 @@
     "rajbos/actions-marketplace-checks": {
       "full_name": "rajbos/actions-marketplace-checks",
       "html_url": "https://github.com/rajbos/actions-marketplace-checks",
-      "run_count": 2051,
-      "total_minutes": 2379,
+      "run_count": 2055,
+      "total_minutes": 2396,
       "seen_run_ids": [
-        52314725573,
-        52314725636,
-        52314725563,
-        52314725632,
         52314541558,
         52314120349,
         52314105257,
@@ -622,7 +618,11 @@
         53215647449,
         53217163774,
         53223415560,
-        53222845535
+        53222845535,
+        53225186935,
+        53224753264,
+        53223986181,
+        53223555332
       ]
     },
     "rajbos/openssf-scorecard-monitor": {
@@ -1278,11 +1278,9 @@
     "devops-actions/github-actions-marketplace-news": {
       "full_name": "devops-actions/github-actions-marketplace-news",
       "html_url": "https://github.com/devops-actions/github-actions-marketplace-news",
-      "run_count": 405,
-      "total_minutes": 922,
+      "run_count": 407,
+      "total_minutes": 923,
       "seen_run_ids": [
-        28326246116,
-        28335947847,
         28337979096,
         29163617038,
         29170590760,
@@ -1480,7 +1478,9 @@
         53177786315,
         53177786288,
         53186057099,
-        53186056946
+        53186056946,
+        53223823315,
+        53223823355
       ]
     },
     "devops-actions/github-copilot-pr-analysis": {
@@ -2860,12 +2860,9 @@
     "rajbos/github-azure-devops-marketplace-extension-news": {
       "full_name": "rajbos/github-azure-devops-marketplace-extension-news",
       "html_url": "https://github.com/rajbos/github-azure-devops-marketplace-extension-news",
-      "run_count": 602,
-      "total_minutes": 514,
+      "run_count": 605,
+      "total_minutes": 520,
       "seen_run_ids": [
-        52271815755,
-        52271816534,
-        52271815831,
         52271803384,
         52271805857,
         52275378952,
@@ -3062,7 +3059,10 @@
         53203822198,
         53203822165,
         53203822176,
-        53203820662
+        53203820662,
+        53223843195,
+        53223843138,
+        53223718357
       ]
     },
     "actions-marketplace-validations/devops-actions_azure-appservice-settings": {
